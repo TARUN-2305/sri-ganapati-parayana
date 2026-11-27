@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="kn" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7A1A12">
+<meta name="description" content="Śrī Gaṇeśa Aṣṭottara-śata-nāmāvalī and Śrī Gaṇapati Atharvaśīrṣa in Kannada script with IAST, ಸರಳ and ಶುದ್ಧ spellings, svara marks, meanings and study notes.">
+<title>ಶ್ರೀ ಗಣಪತಿ ಪಾರಾಯಣ · Śrī Gaṇapati Pārāyaṇa</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ಗಣಪತಿ">
+<style>
+/* =====================================================================
+   Śrī Gaṇapati Pārāyaṇa · the Arcana Tray
+   Frame: kumkuma-lacquer rail with a brass inlay. Reading surface: a
+   sandal-paste leaf in a brass rim. State is shown by ritual marks, never
+   decoration: akṣate grain = recited, kumkuma dot = here, dūrvā = studying.
+   ===================================================================== */
+:root {
+  --lacquer: #7A1A12; --lacquer-2: #62140E; --on-lacquer: #F8EBD0; --on-lacquer-2: #E6CDA2;
+  --ground: #E6D3AC; --leaf: #F2E6CB; --leaf-tint: #EBDCBB; --rule: rgba(122, 90, 28, .32);
+  --ink: #2B1E14; --ink-2: #5A4632; --ink-3: #6E5A44;
+  --kumkuma: #B3261C; --haridra: #E0A126; --grain: #F3D27A;
+  --brass: #A57A2A; --brass-lt: #D9B866; --brass-ink: #7A5A1C; --durva: #4C7A38;
+  --kn-scale: 1; --lh-kn: 2.05; --lh-rm: 1.7;
+  --mast-h: 3.75rem; --rail-w: 18.5rem;
+  --kn-font: "Noto Serif Kannada", "Tunga", "Nirmala UI", "Noto Sans Kannada", "Kannada Sangam MN", "Kannada MN", serif;
+  --dev-font: "Noto Serif Devanagari", "Nirmala UI", "Mangal", "Kohinoor Devanagari", serif;
+  --rm-font: "Palatino Linotype", "Book Antiqua", Palatino, "Iowan Old Style", "Charis SIL", "Noto Serif", Cambria, Georgia, serif;
+  --ui-font: system-ui, -apple-system, "Segoe UI", "Nirmala UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+[data-theme="sepia"] { --ground: #D8C092; --leaf: #E9D6B0; --leaf-tint: #E0CA9F; --ink: #2E2114; --ink-2: #57432C; --ink-3: #6A5338; }
+[data-theme="dark"] {
+  --lacquer: #3A120D; --lacquer-2: #2A0D09; --on-lacquer: #F3E3C4; --on-lacquer-2: #D8BF93;
+  --ground: #140B08; --leaf: #22150F; --leaf-tint: #2E1C14; --rule: rgba(217, 184, 102, .22);
+  --ink: #EFE0C2; --ink-2: #D3BD94; --ink-3: #BCA47C;
+  --kumkuma: #E5553F; --brass: #C9A04A; --brass-ink: #D9B866; --durva: #7DB061; --grain: #F3D27A;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--mast-h) + 1.2rem); }  /* the one offset for every jump */
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--ui-font); line-height: 1.5; }
+::selection { background: rgba(224, 161, 38, .45); color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--kumkuma); outline-offset: 2px; border-radius: 4px; }
+[hidden] { display: none !important; }
+.icon { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.nowrap { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html { scrollbar-color: var(--brass) var(--ground); }
+
+/* ---------- page frame ---------- */
+.app { display: grid; grid-template-columns: var(--rail-w) minmax(0, 1fr); min-height: 100vh; }
+
+/* ---------- rail: kumkuma lacquer with a brass inlay ---------- */
+.rail {
+  position: sticky; top: 0; height: 100vh; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--lacquer); color: var(--on-lacquer); padding: 1.6rem 1.4rem 1.2rem;
+  display: flex; flex-direction: column; gap: 1.4rem;
+  box-shadow: inset -1px 0 0 var(--brass), inset -4px 0 0 var(--lacquer), inset -5px 0 0 var(--brass-lt);
+  scrollbar-color: var(--brass) var(--lacquer);
+}
+.brand { display: flex; gap: .9rem; align-items: center; }
+.mark { width: 3.4rem; height: 3.4rem; flex: none; }
+.brand h1 { margin: 0; font-family: var(--kn-font); font-size: 1.35rem; line-height: 1.35; font-weight: 700; color: #FFF3DA; }
+.brand p { margin: .15rem 0 0; font-family: var(--rm-font); font-size: .86rem; color: var(--on-lacquer-2); letter-spacing: .02em; }
+.rail h2 { margin: 0 0 .45rem; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brass-lt); font-weight: 600; }
+.toc { list-style: none; margin: 0; padding: 0; }
+.toc li + li { border-top: 1px solid rgba(217, 184, 102, .25); }
+.toc button { width: 100%; display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .1rem .6rem; padding: .62rem .2rem; background: none; border: 0; text-align: left; color: var(--on-lacquer); border-radius: 6px; }
+.toc button:hover { background: rgba(255, 240, 210, .07); }
+.toc .t-kn { font-family: var(--kn-font); font-size: 1.02rem; line-height: 1.45; }
+.toc .t-n { font-family: var(--kn-font); font-size: .82rem; color: var(--on-lacquer-2); }
+.toc .t-rm { grid-column: 1 / -1; font-family: var(--rm-font); font-size: .78rem; color: var(--on-lacquer-2); }
+.toc button[aria-current="true"] .t-kn::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: var(--haridra); margin-right: .5rem; vertical-align: .12em; }
+.toc .sub button { padding: .38rem .2rem .38rem 1.1rem; }
+.toc .sub .t-kn { font-size: .92rem; }
+.plate-box { display: flex; flex-direction: column; align-items: center; gap: .55rem; }
+.plate { width: 10.5rem; height: 10.5rem; }
+.plate .rim-a { fill: #8A5E1E; } .plate .rim-b { fill: #C9A04A; } .plate .well { fill: #B58A36; }
+.plate .g { fill: #6E4A14; opacity: .5; transition: opacity .5s ease-out, fill .5s ease-out; }   /* empty socket */
+.plate .g.on { opacity: 1; fill: #FFF4D2; }                 /* a grain offered: recited */
+.plate .g.now { fill: #B3261C; opacity: 1; }                 /* kumkuma: here */
+.plate text { font-family: var(--kn-font); fill: #3A250E; }
+.plate .dot { fill: var(--kumkuma); opacity: 0; transition: opacity .6s ease-out; }
+.plate.done .dot { opacity: 1; }
+.progress-text { margin: 0; text-align: center; font-size: .84rem; color: var(--on-lacquer-2); line-height: 1.55; }
+.progress-text strong { color: var(--on-lacquer); font-weight: 600; }
+.btn-lacquer { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .85rem; border-radius: 999px; border: 1px solid var(--brass-lt); background: rgba(255, 240, 210, .06); color: var(--on-lacquer); font-size: .9rem; }
+.btn-lacquer:hover { background: rgba(255, 240, 210, .13); }
+.rail-foot { margin-top: auto; display: flex; flex-direction: column; gap: 1.6rem; align-items: flex-start; }
+.btn-quiet { background: none; border: 0; padding: .2rem 0; color: var(--on-lacquer-2); font-size: .86rem; text-decoration: underline; text-underline-offset: .22em; text-decoration-color: rgba(217, 184, 102, .55); }
+.btn-quiet:hover { color: var(--on-lacquer); }
+.reset { border: 1px solid rgba(217, 184, 102, .45); border-radius: 6px; padding: .45rem .7rem; text-decoration: none; }
+
+/* ---------- masthead ---------- */
+.stage { min-width: 0; display: flex; flex-direction: column; }
+.masthead {
+  position: sticky; top: 0; z-index: 20; height: var(--mast-h); display: flex; align-items: center; gap: .7rem;
+  padding: 0 clamp(.75rem, 2.4vw, 2.2rem); background: var(--ground);
+  border-bottom: 1px solid var(--rule);
+}
+.menu-btn { display: none; }
+.loc { flex: 1; min-width: 0; font-family: var(--kn-font); font-size: .98rem; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.loc b { color: var(--ink); font-weight: 600; }
+.seg { display: inline-flex; padding: 3px; border: 1px solid var(--brass); border-radius: 999px; background: var(--leaf); flex: none; }
+.seg button { border: 0; background: none; padding: .32rem .8rem; border-radius: 999px; font-family: var(--kn-font); font-size: .95rem; line-height: 1.35; color: var(--ink-2); display: flex; flex-direction: column; align-items: center; }
+.seg button small { font-family: var(--ui-font); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.1; opacity: .85; }
+.seg button[aria-pressed="true"] { background: var(--kumkuma); color: #FFF4DE; }
+.seg.lipi button[aria-pressed="true"] { background: var(--ink); color: var(--leaf); }
+.icon-btn { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--brass); background: var(--leaf); color: var(--ink-2); display: grid; place-items: center; flex: none; }
+.icon-btn:hover { color: var(--ink); border-color: var(--brass-ink); }
+.icon-btn:disabled { opacity: .4; cursor: default; }
+.tools { display: flex; gap: .45rem; }
+
+.resume-bar { margin: 1rem clamp(.75rem, 3vw, 2.75rem) 0; display: flex; align-items: center; gap: .8rem; justify-content: space-between; flex-wrap: wrap;
+  background: var(--leaf); border: 1px solid var(--brass); border-radius: 10px; padding: .6rem .8rem .6rem 1rem; font-size: .95rem; }
+.resume-bar .kn-in { font-family: var(--kn-font); }
+.btn-ink { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .95rem; border-radius: 999px; border: 0; background: var(--kumkuma); color: #FFF4DE; font-size: .92rem; }
+.btn-ink:hover { background: #9C1F16; }
+
+/* ---------- the tray: sandal leaf in a brass rim ---------- */
+.workspace { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 1.6rem clamp(.75rem, 3vw, 2.75rem) 3rem; }
+.leaf {
+  background: var(--leaf); border-radius: 26px 26px 14px 14px; min-width: 0;
+  padding: clamp(1.4rem, 4vw, 3.4rem) clamp(1rem, 4.5vw, 3.6rem) 2.5rem;
+  box-shadow: 0 0 0 1px var(--brass), 0 0 0 5px var(--ground), 0 0 0 6px var(--brass-lt), 0 0 0 7px var(--brass), 0 26px 44px -26px rgba(0, 0, 0, .32);
+  max-width: 54rem; margin: 0 auto; width: 100%;
+}
+[data-theme="dark"] .leaf { box-shadow: 0 0 0 1px var(--brass), 0 0 0 5px var(--ground), 0 0 0 6px rgba(217,184,102,.55), 0 0 0 7px var(--brass), 0 26px 44px -26px rgba(0,0,0,.7); }
+
+/* text opener */
+.opener { text-align: center; margin: 0 0 2rem; }
+.opener + .unit, .opener + .group { margin-top: 0; }
+.text-sep { height: 4.5rem; }
+.rule { display: flex; align-items: center; justify-content: center; gap: .7rem; margin: .9rem 0 0; }
+.rule i { width: min(9rem, 28vw); height: 1px; background: var(--brass); }
+.rule b { width: .5rem; height: .5rem; border-radius: 50%; background: var(--kumkuma); }
+.opener h2 { margin: 0; font-family: var(--kn-font); font-weight: 700; font-size: min(calc(1.75rem * var(--kn-scale)), 8.4vw); line-height: 1.45; color: var(--lacquer); text-wrap: balance; overflow-wrap: anywhere; }
+[data-theme="dark"] .opener h2 { color: #F1C9A8; }
+.opener .o-rm { margin: .25rem 0 0; font-family: var(--rm-font); font-size: 1rem; letter-spacing: .04em; color: var(--brass-ink); }
+.opener .o-note { display: none; max-width: 38rem; margin: 1.1rem auto 0; font-family: var(--rm-font); font-size: .98rem; line-height: 1.65; color: var(--ink-2); text-align: left; }
+.opener .o-note p { margin: 0 0 .6rem; }
+.opener .o-note .kn-p { font-family: var(--kn-font); }
+[data-mode="study"] .opener .o-note { display: block; }
+
+/* units */
+.unit { position: relative; display: grid; grid-template-columns: 4.1rem minmax(0, 1fr); column-gap: .95rem; padding: .55rem .4rem .55rem 0; border-radius: 10px; transition: background-color .6s ease-out, opacity .3s ease-out; }
+.ath .unit { padding: 1rem .4rem 1rem 0; }
+.unit .num { position: relative; align-self: start; text-align: right; padding-right: 1.55rem; padding-top: .05em; font-family: var(--kn-font); font-size: calc(1.05rem * var(--kn-scale)); line-height: calc(1.5rem * var(--kn-scale) * var(--lh-kn)); color: var(--brass-ink); }
+.unit .num i { position: absolute; display: block; top: 50%; }
+.unit.labeled .num { grid-row: 2; }                /* marks sit on the first recited line, not the label */
+/* akṣate grain: recited. Grain and dot share one slot, between the number and the text. */
+.unit.passed .num i.grain { right: .5rem; width: .3rem; height: .62rem; margin-top: -.31rem; border-radius: 50%; background: var(--haridra); transform: rotate(18deg); }
+/* kumkuma dot: here */
+.unit.current .num { color: var(--kumkuma); }
+.unit.current .num i.dot { right: .4rem; width: .54rem; height: .54rem; margin-top: -.27rem; border-radius: 50%; background: var(--kumkuma); }
+/* dūrvā: studying */
+.unit .num svg.durva { display: none; position: absolute; right: 1.45rem; top: calc(100% - .15rem); width: 1.15rem; height: 1.15rem; color: var(--durva); }
+[data-mode="study"] .unit.selected .num svg.durva { display: block; }
+[data-mode="study"] .unit.selected { background: var(--leaf-tint); }
+[data-mode="study"] .unit { cursor: pointer; }
+[data-mode="study"] .unit:hover:not(.selected) { background: color-mix(in srgb, var(--leaf-tint) 55%, transparent); }
+.unit.flash { background: rgba(224, 161, 38, .3); transition: none; }
+.focus .leaf .unit:not(.current) { opacity: .42; }
+.focus .leaf .unit:hover { opacity: 1; }
+.u-label { grid-column: 2; margin: 0 0 .25rem; font-family: var(--kn-font); font-size: .9rem; color: var(--brass-ink); letter-spacing: .02em; }
+.lines { grid-column: 2; min-width: 0; }
+.kn { font-family: var(--kn-font); font-size: calc(1.5rem * var(--kn-scale)); line-height: var(--lh-kn); color: var(--ink); overflow-wrap: anywhere; }
+.ath .kn { line-height: calc(var(--lh-kn) + .12); }
+.kn .ln, .dev .ln, .rm .ln { display: block; padding-left: 1.4em; text-indent: -1.4em; }
+.dev { margin-top: .35rem; font-family: var(--dev-font); font-size: calc(1.25rem * var(--kn-scale)); line-height: calc(var(--lh-kn) - .05); color: var(--ink-2); display: none;  overflow-wrap: anywhere; }
+.show-dev .dev { display: block; }
+.rm { margin-top: .3rem; font-family: var(--rm-font); font-size: calc(1.02rem * var(--kn-scale)); line-height: var(--lh-rm); color: var(--ink-2); overflow-wrap: anywhere; }
+.no-iast .rm { display: none; }
+.ash .unit { grid-template-columns: 4.1rem minmax(0, 1fr); }
+.ash .unit .kn { font-size: calc(1.55rem * var(--kn-scale)); }
+.tick { grid-column: 1 / -1; height: 1.5rem; display: flex; align-items: center; padding-left: 5.05rem; }
+.tick i { width: 2.2rem; height: 1px; background: var(--rule); }
+.colophon { text-align: center; margin: 2.2rem 0 0; font-family: var(--kn-font); color: var(--ink-2); }
+
+/* ---------- study panel (wide) and inline notes (narrow) ---------- */
+.study { display: none; }
+.study-head { display: flex; align-items: center; gap: .45rem; padding: .85rem 1rem; background: var(--lacquer); color: var(--on-lacquer); border-radius: 14px 14px 0 0; box-shadow: inset 0 -1px 0 var(--brass-lt); }
+.study-head .s-title { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.study-head .s-kn { font-family: var(--kn-font); font-size: 1.05rem; }
+.study-head .s-rm { font-family: var(--rm-font); font-size: .8rem; color: var(--on-lacquer-2); }
+.study-head .icon-btn { width: 2.15rem; height: 2.15rem; background: rgba(255, 240, 210, .08); color: var(--on-lacquer); border-color: rgba(217, 184, 102, .6); }
+.study-body { padding: 1.1rem 1.2rem 1.3rem; }
+.s-sec + .s-sec { margin-top: 1.25rem; padding-top: 1.05rem; border-top: 1px solid var(--rule); }
+.s-sec h3 { margin: 0 0 .5rem; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brass-ink); font-weight: 600; }
+.s-sec h3 .h-kn { font-family: var(--kn-font); font-size: .92rem; letter-spacing: 0; text-transform: none; margin-right: .45rem; color: var(--ink-2); }
+.s-en { margin: 0; font-family: var(--rm-font); font-size: 1.02rem; line-height: 1.7; }
+.s-knm { margin: .6rem 0 0; font-family: var(--kn-font); font-size: 1.02rem; line-height: 1.85; }
+.words { margin: 0; display: grid; gap: .55rem; }
+.word { display: grid; gap: .05rem; }
+.word dt { font-family: var(--kn-font); font-size: 1.06rem; line-height: 1.5; }
+.word dt .w-rm { font-family: var(--rm-font); font-size: .86rem; color: var(--ink-3); margin-left: .45rem; }
+.word dd { margin: 0; font-family: var(--kn-font); font-size: .95rem; line-height: 1.6; color: var(--ink-2); }
+.note { margin: 0 0 .7rem; }
+.note .k { display: block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--durva); font-weight: 600; }
+.note.editorial .k { color: var(--brass-ink); }
+.note p { margin: .15rem 0 0; font-family: var(--rm-font); font-size: .95rem; line-height: 1.65; }
+.reading p { margin: .2rem 0 0; font-family: var(--rm-font); font-size: .93rem; line-height: 1.6; }
+.reading .kn-in { font-family: var(--kn-font); }
+.study-nav { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: 1.4rem; }
+.btn-leaf { display: flex; align-items: center; gap: .5rem; padding: .55rem .75rem; border: 1px solid var(--brass); border-radius: 10px; background: var(--leaf); color: var(--ink); text-align: left; }
+.btn-leaf small { display: block; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.btn-leaf span span { font-family: var(--kn-font); }
+.btn-leaf.nav-next { justify-content: flex-end; text-align: right; grid-column: 2; }
+.btn-leaf:hover { border-color: var(--kumkuma); }
+.inline-study { grid-column: 1 / -1; margin: .9rem 0 .3rem; background: var(--leaf); border: 1px solid var(--brass); border-radius: 14px; overflow: hidden; cursor: auto; }
+.inline-study .study-head { border-radius: 0; }
+
+@media (min-width: 900px) {
+  [data-mode="study"] .workspace { grid-template-columns: minmax(0, 1fr) 24rem; align-items: start; }
+  [data-mode="study"] .leaf { max-width: 46rem; }
+  [data-mode="study"] .study { display: block; position: sticky; top: calc(var(--mast-h) + 1.2rem); max-height: calc(100vh - var(--mast-h) - 2.4rem); overflow-y: auto; overscroll-behavior: contain;
+    background: var(--leaf); border-radius: 14px; box-shadow: 0 0 0 1px var(--brass), 0 0 0 4px var(--ground), 0 0 0 5px var(--brass-lt), 0 20px 40px -26px rgba(0, 0, 0, .32); scrollbar-color: var(--brass) var(--leaf); }
+  [data-mode="study"] .study .study-head { position: sticky; top: 0; z-index: 1; }
+  .inline-study { display: none; }
+}
+
+/* ---------- sources & notes ---------- */
+.notes { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; font-size: .95rem; line-height: 1.65; color: var(--ink-2); }
+.notes summary { cursor: pointer; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brass-ink); font-weight: 600; padding: .4rem 0; }
+.notes h3 { margin: 1.6rem 0 .5rem; font-size: 1rem; color: var(--ink); font-family: var(--rm-font); }
+.notes p, .notes li { font-family: var(--rm-font); }
+.notes .kn-in { font-family: var(--kn-font); }
+.notes table { width: 100%; border-collapse: collapse; font-size: .88rem; margin: .4rem 0 1rem; display: block; overflow-x: auto; }
+.notes th, .notes td { text-align: left; vertical-align: top; padding: .45rem .55rem; border-bottom: 1px solid var(--rule); }
+.notes th { font-family: var(--ui-font); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--brass-ink); }
+.notes a { color: var(--kumkuma); text-underline-offset: .18em; overflow-wrap: anywhere; }
+
+/* ---------- popovers ---------- */
+.pop { position: fixed; z-index: 40; top: calc(var(--mast-h) + .4rem); right: clamp(.5rem, 2.4vw, 2.2rem); width: min(26rem, calc(100vw - 1rem));
+  max-height: calc(100vh - var(--mast-h) - 1.2rem); overflow-y: auto; background: var(--leaf); color: var(--ink); border-radius: 14px; padding: 1.1rem 1.15rem 1.2rem;
+  box-shadow: 0 0 0 1px var(--brass), 0 0 0 4px var(--leaf), 0 0 0 5px var(--brass-lt), 0 24px 48px -20px rgba(0, 0, 0, .4); }
+.pop h2 { margin: 0 0 .75rem; font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--brass-ink); font-weight: 600; }
+.pop h2 .kn-in { font-family: var(--kn-font); font-size: .95rem; letter-spacing: 0; text-transform: none; color: var(--ink-2); margin-right: .4rem; }
+.field { width: 100%; height: 2.75rem; padding: 0 .85rem; border-radius: 10px; border: 1px solid var(--brass); background: var(--ground); color: var(--ink); font-family: var(--kn-font); font-size: 1.05rem; }
+.field:focus { outline: none; border-color: var(--kumkuma); box-shadow: 0 0 0 3px rgba(179, 38, 28, .18); }
+.field::placeholder { color: var(--ink-3); opacity: 1; }
+.hint { margin: .5rem 0 0; font-size: .82rem; color: var(--ink-3); }
+.results { list-style: none; margin: .7rem 0 0; padding: 0; }
+.results button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 0 .8rem; padding: .55rem .5rem; border: 0; background: none; border-radius: 8px; text-align: left; }
+.results button:hover, .results button:focus-visible { background: var(--leaf-tint); }
+.results .r-kn { font-family: var(--kn-font); font-size: 1.08rem; }
+.results .r-ref { font-size: .8rem; color: var(--brass-ink); text-align: right; font-family: var(--kn-font); }
+.results .r-rm { grid-column: 1 / -1; font-family: var(--rm-font); font-size: .86rem; color: var(--ink-3); }
+.results .empty { padding: .5rem; color: var(--ink-3); font-size: .9rem; }
+.set-group + .set-group { margin-top: 1rem; }
+.set-lipi { display: none; }
+.pop .seg.lipi button { font-family: var(--kn-font); font-size: .98rem; padding: .3rem 1rem; }
+.pop .seg.lipi button small { display: block; }
+.set-label { display: block; font-size: .82rem; color: var(--ink-2); margin-bottom: .35rem; }
+.pop .seg { background: var(--ground); }
+.pop .seg button { font-family: var(--ui-font); font-size: .88rem; }
+.size-val { align-self: center; min-width: 3.2rem; text-align: center; font-size: .88rem; color: var(--ink-2); }
+.swatch { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; margin-right: .35rem; vertical-align: -.08em; box-shadow: 0 0 0 1px var(--brass); }
+.toggle { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .45rem 0; font-size: .93rem; cursor: pointer; }
+.toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--kumkuma); }
+.kbd { font-size: .8rem; color: var(--ink-3); }
+@media (hover: none) { .set-group.kbd { display: none; } }
+.kbd kbd { font-family: var(--ui-font); border: 1px solid var(--brass); border-radius: 4px; padding: 0 .3rem; background: var(--ground); }
+.scrim { position: fixed; inset: 0; z-index: 30; background: rgba(30, 12, 6, .45); }
+
+/* ---------- narrower screens ---------- */
+@media (max-width: 1023px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: fixed; z-index: 35; left: 0; top: 0; width: min(var(--rail-w), 88vw); transform: translateX(-102%); transition: transform .32s cubic-bezier(.2, .8, .2, 1); }
+  .rail-open .rail { transform: none; }
+  .menu-btn { display: grid; }
+}
+@media (max-width: 640px) {
+  :root { --mast-h: 3.6rem; }
+  .masthead { gap: .4rem; }
+  .loc { display: none; }
+  .masthead .spacer { flex: 1; }
+  .masthead .seg.lipi { display: none; }          /* on phones the spelling switch lives in Reading settings */
+  .set-lipi { display: block; }
+  .seg button { padding: .3rem .55rem; font-size: .9rem; }
+  .seg button small { display: none; }
+  .icon-btn { width: 2.25rem; height: 2.25rem; }
+  .workspace { padding: 1rem .55rem 2.5rem; }
+  .leaf { padding: 1.6rem .5rem 2rem .3rem; border-radius: 20px 20px 12px 12px; }
+  .unit, .ash .unit { grid-template-columns: 3.3rem minmax(0, 1fr); column-gap: .55rem; }
+  .unit .num { padding-right: 1.2rem; font-size: .95rem; }
+  .unit.current .num i.dot { right: .22rem; }
+  .unit.passed .num i.grain { right: .3rem; }
+  .unit .num svg.durva { right: 1.1rem; }
+  .kn .ln, .dev .ln, .rm .ln { padding-left: .6em; text-indent: -.6em; }
+  /* Atharvaśīrṣa: the number (and the marks) on a row of their own, so the long lines get the full width */
+  .ath .unit { grid-template-columns: max-content minmax(0, 1fr); padding: .75rem .3rem .75rem .2rem; }
+  .ath .unit .num { grid-row: 1; min-width: 1.5rem; line-height: 1.9rem; }
+  .ath .u-label { grid-column: 2; grid-row: 1; align-self: center; margin: 0; padding-left: .5rem; }
+  .ath .lines { grid-column: 1 / -1; grid-row: 2; }
+  .ath .unit .num svg.durva { right: auto; left: calc(100% + .1rem); top: 50%; margin-top: -.58rem; }
+  [data-mode="study"] .ath .unit.selected .u-label { padding-left: 1.7rem; }
+  .kn { font-size: calc(1.32rem * var(--kn-scale)); }
+  .ash .unit .kn { font-size: calc(1.36rem * var(--kn-scale)); }
+  .dev { font-size: calc(1.12rem * var(--kn-scale)); }
+  .tick { padding-left: 3.85rem; }
+  .resume-bar { margin: .8rem .55rem 0; }
+}
+@media (max-width: 380px) { .masthead .seg.modes button { padding: .3rem .5rem; } .masthead { padding: 0 .5rem; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+@media print {
+  .rail, .masthead, .resume-bar, .study, .pop, .scrim, .notes summary { display: none !important; }
+  .app { display: block; } body, .leaf { background: #fff; box-shadow: none; } .unit.current .num i, .unit .num i { display: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 18 9 6l5 12M5.8 14h6.4M15 18l2.8-7 2.8 7M15.9 16h3.8"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-resume" viewBox="0 0 24 24"><path d="M7 5v14M11 6.5l8 5.5-8 5.5z"/></symbol>
+  <symbol id="i-durva" viewBox="0 0 24 24"><path d="M12 22c0-6 .3-11 1.2-17M12 22c-1.8-4.5-4.4-8-7.8-10.8M12 22c1.6-4 4.4-7.4 8-9.6"/></symbol>
+</svg>
+
+<div class="app" id="app">
+  <!-- ============ Rail: contents, progress, resume ============ -->
+  <aside class="rail" id="rail" aria-label="Contents and progress">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30.5" fill="none" stroke="#D9B866" stroke-width="1.6"/>
+        <circle cx="32" cy="32" r="26" fill="none" stroke="#D9B866" stroke-width=".8" stroke-opacity=".6"/>
+        <text x="32" y="41.5" text-anchor="middle" font-size="25" fill="#F3D27A" style="font-family:var(--kn-font)">ಗಂ</text>
+      </svg>
+      <div><h1>ಶ್ರೀ ಗಣಪತಿ<br>ಪಾರಾಯಣ</h1><p>Śrī Gaṇapati Pārāyaṇa</p></div>
+    </div>
+
+    <nav aria-label="Contents">
+      <h2>ಪರಿವಿಡಿ · Contents</h2>
+      <ul class="toc" id="toc"></ul>
+    </nav>
+
+    <div>
+      <h2>ಪ್ರಗತಿ · Progress</h2>
+      <div class="plate-box">
+        <svg class="plate" id="plate" viewBox="0 0 160 160" role="img" aria-labelledby="progress-text"></svg>
+        <p class="progress-text" id="progress-text" aria-live="polite"></p>
+        <button class="btn-lacquer" id="rail-resume" type="button" hidden><svg class="icon"><use href="#i-resume"/></svg><span></span></button>
+      </div>
+    </div>
+
+    <div class="rail-foot">
+      <button class="btn-quiet" type="button" id="goto-notes">Sources &amp; textual notes</button>
+      <button class="btn-quiet reset" type="button" id="reset-progress">Reset progress</button>
+    </div>
+  </aside>
+
+  <!-- ============ Stage: masthead, tray, study panel ============ -->
+  <div class="stage">
+    <header class="masthead">
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Contents" aria-expanded="false" aria-controls="rail"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <div class="loc" id="loc" aria-live="off"></div>
+      <span class="spacer"></span>
+      <div class="seg modes" role="group" aria-label="Mode">
+        <button type="button" data-mode="read" aria-pressed="true">ಪಾರಾಯಣ<small>Read</small></button>
+        <button type="button" data-mode="study" aria-pressed="false">ಅಧ್ಯಯನ<small>Study</small></button>
+      </div>
+      <div class="seg lipi" role="group" aria-label="Kannada spelling: ಸರಳ (simplified anusvāra) or ಶುದ್ಧ (nasals written in full)">
+        <button type="button" data-lipi="sa" aria-pressed="true" title="ಸರಳ ಕನ್ನಡ: simplified anusvāras">ಸರಳ<small>Simple</small></button>
+        <button type="button" data-lipi="sh" aria-pressed="false" title="ಶುದ್ಧ ಕನ್ನಡ: nasals written in full">ಶುದ್ಧ<small>Exact</small></button>
+      </div>
+      <div class="tools">
+        <button class="icon-btn" type="button" data-pop="pop-search" aria-label="Find a name, word or number" aria-expanded="false" aria-controls="pop-search"><svg class="icon"><use href="#i-search"/></svg></button>
+        <button class="icon-btn" type="button" data-pop="pop-settings" aria-label="Reading settings" aria-expanded="false" aria-controls="pop-settings"><svg class="icon"><use href="#i-type"/></svg></button>
+      </div>
+    </header>
+
+    <div class="resume-bar" id="resume-bar" role="status" hidden>
+      <span id="resume-text"></span>
+      <span style="display:flex;gap:.45rem;align-items:center">
+        <button class="btn-ink" type="button" id="resume-go"><svg class="icon"><use href="#i-resume"/></svg>Resume</button>
+        <button class="icon-btn" type="button" id="resume-dismiss" aria-label="Dismiss"><svg class="icon"><use href="#i-close"/></svg></button>
+      </span>
+    </div>
+
+    <div class="workspace">
+      <main class="leaf" id="leaf">
+        <div id="text"></div>
+        <details class="notes" id="notes">
+          <summary>Sources &amp; textual notes</summary>
+          <h3>This edition</h3>
+<p>Two texts, recited in order: the <em>Śrī Gaṇeśa Aṣṭottara-śata-nāmāvalī</em> (108 names) and the <em>Śrī Gaṇapati Atharvaśīrṣa</em> with its opening and closing peace-chants. The Kannada script is primary; the Sanskrit source in Devanāgarī and an IAST transliteration can be shown beside it. Every Kannada form is generated from one canonical Devanāgarī text, so the two Kannada spellings, the Devanāgarī and the IAST cannot drift apart.</p>
+
+<h3>The 108 names</h3>
+<p>The list is the one published by Vaidika Vignanam (<a href="https://vignanam.org/kannada/ganesha-ashtottara-sata-namavali.html" rel="noopener">vignanam.org</a>), chosen by the reader of this edition. A second, widely printed list (sanskritdocuments.org, Stotranidhi, shlokam.org) shares 54 of its names; it is a different recension, not a variant of this one, and is not mixed in here.</p>
+<p>Vignanam’s pages carry a few typing and font-conversion errors. They are corrected below; each correction is also shown in Study mode under the name. Two are <em>probable</em> rather than certain and await a printed witness.</p>
+<table><thead><tr><th>No.</th><th>Vignanam prints</th><th>This edition</th><th>Status</th><th>Basis</th></tr></thead><tbody><tr><td>3</td><td lang="sa-Deva">विघ्नाराजाय</td><td><span lang="sa-Deva">विघ्नराजाय</span><br><i lang="sa-Latn">vighnarājāya</i></td><td>certain</td><td>Compound vighna-rāja (&quot;king of obstacles&quot;); every other Gaṇeśa list reads विघ्नराजाय.</td></tr><tr><td>5</td><td lang="sa-Deva">द्त्वॆमातुराय</td><td><span lang="sa-Deva">द्वैमातुराय</span><br><i lang="sa-Latn">dvaimāturāya</i></td><td>certain</td><td>Legacy-font conversion error: Vignanam&#x27;s Devanāgarī even carries U+0946 (short e, a Dravidian-script vowel sign). dvaimātura, &quot;having two mothers&quot;; recension B reads द्वैमातुराय.</td></tr><tr><td>26</td><td lang="sa-Deva">प्रमधाय</td><td><span lang="sa-Deva">प्रमथाय</span><br><i lang="sa-Latn">pramathāya</i></td><td>probable</td><td>pramatha = Śiva&#x27;s attendant host (cf. Atharvaśīrṣa §10 प्रमथपतये); recension B has प्रमथाचार्याय. Awaiting a printed witness.</td></tr><tr><td>45</td><td lang="sa-Deva">पुष्करोत्षिप्तवारिणे</td><td><span lang="sa-Deva">पुष्करोत्क्षिप्तवारिणे</span><br><i lang="sa-Latn">puṣkarotkṣiptavāriṇe</i></td><td>probable</td><td>ut-kṣipta, &quot;thrown up&quot;: &quot;who sprays water from the tip of his trunk&quot;. ‑त्षि‑ is not a Sanskrit cluster. Awaiting a printed witness.</td></tr><tr><td>55</td><td lang="sa-Deva">सर्वसिध्धिप्रदाय</td><td><span lang="sa-Deva">सर्वसिद्धिप्रदाय</span><br><i lang="sa-Latn">sarvasiddhipradāya</i></td><td>certain</td><td>Spelling: siddhi is written द्धि; recension B reads सर्वसिद्धिप्रदाय.</td></tr><tr><td>78</td><td lang="sa-Deva">यक्षकिन्नॆरसेविताय</td><td><span lang="sa-Deva">यक्षकिन्नरसेविताय</span><br><i lang="sa-Latn">yakṣakinnarasevitāya</i></td><td>certain</td><td>kinnara; the same short-e conversion error as no. 5.</td></tr><tr><td>88</td><td lang="sa-Deva">अव्वक्ताय</td><td><span lang="sa-Deva">अव्यक्ताय</span><br><i lang="sa-Latn">avyaktāya</i></td><td>certain</td><td>avyakta, &quot;unmanifest&quot;; व्व for व्य is a typing error.</td></tr><tr><td>95</td><td lang="sa-Deva">मणिकिंकिणीमेखालाय</td><td><span lang="sa-Deva">मणिकिङ्किणीमेखलाय</span><br><i lang="sa-Latn">maṇikiṅkiṇīmekhalāya</i></td><td>certain</td><td>mekhalā, &quot;girdle&quot;; long ā in मेखाला is a typing error.</td></tr><tr><td>106</td><td lang="sa-Deva">सर्त्वॆश्वर्यप्रदाय</td><td><span lang="sa-Deva">सर्वैश्वर्यप्रदाय</span><br><i lang="sa-Latn">sarvaiśvaryapradāya</i></td><td>certain</td><td>sarva + aiśvarya; the same short-e conversion error as no. 5.</td></tr></tbody></table>
+
+<h3>The Atharvaśīrṣa</h3>
+<p>Wording and svara marks follow the accented edition from <em>Mantrapuṣpam</em> (Ramakrishna Mission), as given on sanskritdocuments.org (<a href="https://sanskritdocuments.org/doc_veda/ganapatiaccent.html" rel="noopener">gaNeshAtharvashIrSham, sasvarA</a>), reproduced character for character. The line layout, one or two clauses per line, follows Vaidika Vignanam. The text was compared with three further witnesses:</p>
+<ul>
+  <li><b>W1</b> Vaidika Vignanam, accented (<a href="https://vignanam.org/kannada/ganapati-atharva-sheersham.html" rel="noopener">vignanam.org</a>)</li>
+  <li><b>W2</b> Mantrapuṣpam via sanskritdocuments.org: the text printed here</li>
+  <li><b>W3</b> sanskritdocuments.org, with meaning, unaccented (<a href="https://sanskritdocuments.org/doc_ganesha/saarthaatharva.html" rel="noopener">saarthaatharva</a>)</li>
+  <li><b>W4</b> Sanskrit Wikisource, unaccented (<a href="https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A5%8D" rel="noopener">गणपत्यथर्वशीर्षम्</a>, CC BY-SA 4.0)</li>
+</ul>
+<p>Where they differ, the text keeps W2’s reading and the others are listed here and in Study mode under the section concerned.</p>
+<table><thead><tr><th>Where</th><th>Kind</th><th>This text (W2)</th><th>Other reading</th><th>In</th><th>Note</th></tr></thead><tbody><tr><td class="nowrap">opening 1</td><td>reading</td><td lang="sa-Deva">स्तुष्टु॒वाꣳ</td><td lang="sa-Deva">स्तुष्ठु॒वाꣳ</td><td class="nowrap">W1</td><td>tuṣṭuvāṃsaḥ (perfect participle of stu); ṣṭh is a typing error in W1.</td></tr><tr><td class="nowrap">§1</td><td>order</td><td lang="sa-Deva">कर्ता॑ऽसि · धर्ता॑ऽसि · हर्ता॑ऽसि</td><td lang="sa-Deva">कर्ता॑ऽसि · हर्ता॑ऽसि · धर्ता॑ऽसि</td><td class="nowrap">W1</td><td>Creator, sustainer, destroyer in W2, W3, W4; W1 has destroyer before sustainer.</td></tr><tr><td class="nowrap">§1</td><td>reading</td><td lang="sa-Deva">ॐ नम॑स्ते</td><td lang="sa-Deva">हरिः ॐ नमस्ते</td><td class="nowrap">W3 W4</td><td>Maharashtrian recitation opens with हरिः ॐ.</td></tr><tr><td class="nowrap">§3</td><td>svara</td><td lang="sa-Deva">अव॑ दक्षि॒णात्ता᳚त्</td><td lang="sa-Deva">अव॑ द॒क्षिणात्ता᳚त्</td><td class="nowrap">W1</td><td>Anudātta on क्षि in W2, on द in W1.</td></tr><tr><td class="nowrap">§5</td><td>svara</td><td lang="sa-Deva">त्वयि ल॑यमेष्य॒ति</td><td lang="sa-Deva">त्वयि लय॑मेष्य॒ति</td><td class="nowrap">W1</td><td>Svarita on ल (W2) or on य (W1).</td></tr><tr><td class="nowrap">§6</td><td>sandhi</td><td lang="sa-Deva">त्वं अवस्थात्र॑याती॒तः</td><td lang="sa-Deva">त्वमवस्थात्रयातीतः</td><td class="nowrap">W3 W4</td><td>W1 and W2 keep the anusvāra before a vowel; regular sandhi gives त्वमवस्था-.</td></tr><tr><td class="nowrap">§7</td><td>reading</td><td lang="sa-Deva">व॒र्णादिं᳚स्तदन॒न्तरम्</td><td lang="sa-Deva">व॒र्णादीं᳚ स्तदन॒न्तरम्</td><td class="nowrap">W1</td><td>varṇādiṃs (accusative plural of varṇādi, joined to tad) in W2; long ī and a split word in W1.</td></tr><tr><td class="nowrap">§7</td><td>reading</td><td lang="sa-Deva">गणपति॑र्देव॒ता</td><td lang="sa-Deva">श्री महागणपति॑र्देवता</td><td class="nowrap">W1</td><td>W1 adds श्री महा- and has no anudātta on व.</td></tr><tr><td class="nowrap">§8</td><td>reading</td><td lang="sa-Deva">तन्नो॑ दन्तिः</td><td lang="sa-Deva">तन्नो दन्ती</td><td class="nowrap">W3 (noted as a variant there)</td><td>W1, W2 and W4 read दन्तिः.</td></tr><tr><td class="nowrap">§9</td><td>svara</td><td lang="sa-Deva">शू॒र्प॒क॒र्णकं॑</td><td lang="sa-Deva">शू॒र्प॒कर्णकं॑</td><td class="nowrap">W1</td><td>W2 has an extra anudātta on क.</td></tr><tr><td class="nowrap">§10</td><td>punctuation</td><td lang="sa-Deva">नमो व्रातपतये । नमो गणपतये । नमः प्रमथपतये ।</td><td lang="sa-Deva">no daṇḍas</td><td class="nowrap">W1</td><td>—</td></tr><tr><td class="nowrap">§10</td><td>reading</td><td lang="sa-Deva">विघ्नविनाशिने … श्रीवरदमूर्तये॒ नमः॑</td><td lang="sa-Deva">विघ्ननाशिने … श्रीवरदमूर्तये नमो नमः</td><td class="nowrap">W3 W4</td><td>W1 agrees with W2 except that it has no svarita on the final नमः.</td></tr><tr><td class="nowrap">§11</td><td>svara</td><td lang="sa-Deva">एतदथर्वशीर्षं॑ योऽधी॒ते</td><td lang="sa-Deva">एतदथर्वशीर्षं योऽधी॒ते</td><td class="nowrap">W1</td><td>W1 has no svarita after षं (and writes the nasalised-semivowel form षं-योँ).</td></tr><tr><td class="nowrap">§11</td><td>order</td><td lang="sa-Deva">स सर्वविघ्नै᳚र्न बा॒ध्यते । स सर्वतः सुख॑मेध॒ते ।</td><td lang="sa-Deva">the two clauses reversed</td><td class="nowrap">W3 W4</td><td>—</td></tr><tr><td class="nowrap">§11</td><td>reading</td><td lang="sa-Deva">प्र॑युञ्जा॒नो॒ पापोऽपा॑पो भ॒वति</td><td lang="sa-Deva">प्रयुञ्जानो अपापो भवति</td><td class="nowrap">W3 W4</td><td>—</td></tr><tr><td class="nowrap">§11</td><td>svara</td><td lang="sa-Deva">सर्वत्राधीयानोऽपवि॑घ्नो भ॒वति</td><td lang="sa-Deva">… भवति</td><td class="nowrap">W1</td><td>W1 has no anudātta on भ.</td></tr><tr><td class="nowrap">§12</td><td>reading</td><td lang="sa-Deva">ब्रह्माद्यावर॑णं</td><td lang="sa-Deva">ब्रह्माद्या॒चर॑णं</td><td class="nowrap">W1 W4</td><td>āvaraṇa (W2, W3) versus ācaraṇa (W1, W4).</td></tr><tr><td class="nowrap">§12</td><td>reading</td><td lang="sa-Deva">(absent)</td><td lang="sa-Deva">स यशोवान् भवति</td><td class="nowrap">W3 W4</td><td>W3 and W4 also have this clause in §12; W1 and W2 have it only in §13.</td></tr><tr><td class="nowrap">§12</td><td>svara</td><td lang="sa-Deva">स वा॑ग्मी भ॒वति</td><td lang="sa-Deva">स वा᳚ग्मी भ॒वति</td><td class="nowrap">W1</td><td>Svarita (W2) or double svarita (W1).</td></tr><tr><td class="nowrap">§14</td><td>reading</td><td lang="sa-Deva">महाप्रत्यवाया᳚त् प्रमु॒च्यते ।</td><td lang="sa-Deva">the same, in square brackets</td><td class="nowrap">W1</td><td>Absent in W3 and W4.</td></tr><tr><td class="nowrap">§14</td><td>svara</td><td lang="sa-Deva">स सर्वविद्भवति स सर्व॑विद्भ॒वति</td><td lang="sa-Deva">स सर्व॑विद्भवति …</td><td class="nowrap">W1</td><td>W1 marks the first सर्व॑ too.</td></tr><tr><td class="nowrap">closing 1…closing 4</td><td>structure</td><td lang="sa-Deva">ॐ शान्तिः ×3 · सह नाववतु … · भद्रं कर्णेभिः … · ॐ शान्तिः ×3</td><td lang="sa-Deva">भद्रं कर्णेभिः … · ॐ शान्तिः ×3 only</td><td class="nowrap">W1</td><td>W1 closes with the opening śānti only; W3 also has सह नाववतु.</td></tr></tbody></table>
+
+<h3>Svara marks</h3>
+<p>The Atharvaśīrṣa is printed with the Vedic accents of its source: ◌ below a syllable is <em>anudātta</em> (low); ◌ above is <em>svarita</em>; ◌ is the long (<em>dīrgha</em>) svarita. Unmarked syllables are recited at the middle pitch (udātta, or pracaya after a svarita). The marks appear in the Kannada and Devanāgarī lines; the IAST line leaves them out. The Vedic nasal <span class="kn-in">ꣳ</span> (as in <span class="kn-in">ಸಗ್ಂಹಿ॑ತಾ</span>, saṃhitā) has no Kannada letter of its own and is written <span class="kn-in">ಗ್ಂ</span>, as in Kannada Vedic books.</p>
+
+<h3>ಸರಳ and ಶುದ್ಧ spelling</h3>
+<p>The two settings show the same Sanskrit. They differ only in how a nasal before a consonant is written, which Kannada books do in two ways:</p>
+<ul>
+  <li><b class="kn-in">ಸರಳ</b> (the default) writes the nasal as the anusvāra ◌: <span class="kn-in">ಹೇರಂಬಾಯ, ಮಂಗಲಸ್ವರಾಯ, ಮಂತ್ರಿಣೇ</span>.</li>
+  <li><b class="kn-in">ಶುದ್ಧ</b> writes the nasal of the following consonant’s class in full: <span class="kn-in">ಹೇರಮ್ಬಾಯ, ಮಙ್ಗಲಸ್ವರಾಯ, ಮನ್ತ್ರಿಣೇ</span>. In the Atharvaśīrṣa it also does so across a word boundary, joining the words with a hyphen as recited (<span class="kn-in">ಭ॒ದ್ರ-ಙ್ಕರ್ಣೇ॑ಭಿಃ</span> for <span class="kn-in">ಭ॒ದ್ರಂ ಕರ್ಣೇ॑ಭಿಃ</span>), and writes <span class="kn-in">ಮ್</span> for a final ◌ before a pause.</li>
+</ul>
+<p>Both keep ◌ before <span class="kn-in">ಶ ಷ ಸ ಹ ರ ಯ ವ ಲ</span>, keep a written nasal before another nasal (<span class="kn-in">ವಾಙ್ಮಯ</span>), and leave <span class="kn-in">ಓಂ</span> in the names unchanged. The rules follow Pāṇini 8.4.58 (the nasal takes the class of the following stop inside a word) and 8.4.59 (optionally across words), and the practice of Vaidika Vignanam, which publishes both spellings. Against Vignanam’s two Aṣṭottara pages the rules reproduce every name exactly in both spellings; a further 36 test cases cover the edge cases. One difference is deliberate: Vignanam’s Atharvaśīrṣa makes a few other changes in its ಶುದ್ಧ page, and this edition changes nasals only.</p>
+
+<h3>Meanings and notes</h3>
+<p>The English and Kannada meanings, word glosses and section notes are this edition’s own wording, prepared with AI assistance and checked against the texts cited in each note. They have not been reviewed by a scholar. Notes marked <em>Traditional interpretation</em> report how the tradition reads a passage; notes marked <em>Editorial note</em> concern the text itself.</p>
+
+<h3>Credits</h3>
+<p>Atharvaśīrṣa text: <em>Mantrapuṣpam</em>, Ramakrishna Mission, via <a href="https://sanskritdocuments.org/" rel="noopener">sanskritdocuments.org</a>, whose texts are offered for personal study. Aṣṭottara list and line layout: <a href="https://vignanam.org/" rel="noopener">Vaidika Vignanam</a>. Collation: Sanskrit Wikisource (CC BY-SA 4.0). Pāṇini’s sūtras were checked in the <a href="https://github.com/ashtadhyayi-com/data" rel="noopener">ashtadhyayi.com data set</a>; Kannada anusvāra usage follows Unicode Technical Note 10. Corrections are welcome.</p>
+
+        </details>
+      </main>
+      <aside class="study" id="study" aria-label="Study panel" aria-live="polite"></aside>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Popovers ============ -->
+<section class="pop" id="pop-search" hidden aria-label="Find">
+  <h2><span class="kn-in">ಹುಡುಕಿ</span>Find a name, word or number</h2>
+  <input class="field" id="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="ಹೇರಂಬ · heramba · 18" aria-describedby="search-hint">
+  <p class="hint" id="search-hint">Kannada or Roman letters, either spelling; diacritics optional. A number goes to that name (or Atharvaśīrṣa § with “a”, e.g. a7).</p>
+  <ul class="results" id="search-results"></ul>
+</section>
+
+<section class="pop" id="pop-settings" hidden aria-label="Reading settings">
+  <h2><span class="kn-in">ಓದುವ ಆಯ್ಕೆಗಳು</span>Reading</h2>
+  <div class="set-group set-lipi">
+    <span class="set-label">Kannada spelling</span>
+    <div class="seg lipi" role="group" aria-label="Kannada spelling">
+      <button type="button" data-lipi="sa" aria-pressed="true">ಸರಳ<small>Simple</small></button>
+      <button type="button" data-lipi="sh" aria-pressed="false">ಶುದ್ಧ<small>Exact</small></button>
+    </div>
+    <p class="hint">The same Sanskrit; ಶುದ್ಧ writes each nasal in full (ಮಙ್ಗಲ), ಸರಳ with the anusvāra (ಮಂಗಲ).</p>
+  </div>
+  <div class="set-group">
+    <span class="set-label">Text size</span>
+    <div class="seg"><button type="button" id="size-dn" aria-label="Smaller text">ಅ−</button><span class="size-val" id="size-val"></span><button type="button" id="size-up" aria-label="Larger text">ಅ+</button></div>
+  </div>
+  <div class="set-group">
+    <span class="set-label">Line spacing</span>
+    <div class="seg" id="seg-spacing"><button type="button" data-v="compact">Compact</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="airy">Airy</button></div>
+  </div>
+  <div class="set-group">
+    <span class="set-label">Theme</span>
+    <div class="seg" id="seg-theme">
+      <button type="button" data-v="light"><span class="swatch" style="background:#F2E6CB"></span>Sandal</button>
+      <button type="button" data-v="sepia"><span class="swatch" style="background:#E9D6B0"></span>Sepia</button>
+      <button type="button" data-v="dark"><span class="swatch" style="background:#22150F"></span>Night</button>
+    </div>
+  </div>
+  <div class="set-group">
+    <label class="toggle"><span>Show IAST transliteration</span><input type="checkbox" id="opt-iast"></label>
+    <label class="toggle"><span>Show Devanāgarī (the Sanskrit source)</span><input type="checkbox" id="opt-dev"></label>
+    <label class="toggle"><span>Reading focus (dim other lines)</span><input type="checkbox" id="opt-focus"></label>
+  </div>
+  <div class="set-group kbd"><kbd>/</kbd> find · <kbd>Esc</kbd> close · in Study, <kbd>j</kbd>/<kbd>k</kbd> or <kbd>↓</kbd>/<kbd>↑</kbd> move</div>
+</section>
+<div class="scrim" id="scrim" hidden></div>
+
+<script>
+/* Scripture data, generated by _authoring/build_data.py from the canonical texts and
+   the authored meanings. Do not hand-edit. */
+/* generated by _authoring/build_data.py: do not edit */
+const DATA = {"texts":[{"id":"ash","title":{"dev":"श्रीगणेशाष्टोत्तरशतनामावलिः","sa":"ಶ್ರೀಗಣೇಶಾಷ್ಟೋತ್ತರಶತನಾಮಾವಲಿಃ","sh":"ಶ್ರೀಗಣೇಶಾಷ್ಟೋತ್ತರಶತನಾಮಾವಲಿಃ","ia":"śrīgaṇeśāṣṭottaraśatanāmāvaliḥ"},"titleParts":[{"dev":"श्रीगणेशाष्टोत्तर","sa":"ಶ್ರೀಗಣೇಶಾಷ್ಟೋತ್ತರ","sh":"ಶ್ರೀಗಣೇಶಾಷ್ಟೋತ್ತರ","ia":"śrīgaṇeśāṣṭottara"},{"dev":"शतनामावलिः","sa":"ಶತನಾಮಾವಲಿಃ","sh":"ಶತನಾಮಾವಲಿಃ","ia":"śatanāmāvaliḥ"}],"en":"Śrī Gaṇeśa Aṣṭottara-śata-nāmāvalī","short":{"sa":"ಅಷ್ಟೋತ್ತರ ಶತನಾಮಾವಲಿ","sh":"ಅಷ್ಟೋತ್ತರ ಶತನಾಮಾವಲಿ"},"intro":{"en":"Each name is said in the dative, “Oṃ, salutation to (the one who is) …”, so every line is complete in itself. The meanings below give the name in its dictionary form.","kn":"ಪ್ರತಿಯೊಂದು ನಾಮವೂ ಚತುರ್ಥೀ ವಿಭಕ್ತಿಯಲ್ಲಿದೆ: “ಓಂ, ಇಂತಹವನಿಗೆ ನಮಸ್ಕಾರ”. ಆದ್ದರಿಂದ ಪ್ರತಿಯೊಂದು ಸಾಲೂ ಸ್ವತಂತ್ರವಾದ ನಮಸ್ಕಾರ.","words":[],"notes":[{"kind":"traditional","text":"In pūjā the nāmāvalī is recited as an arcana: a flower, a pinch of akṣate or a dūrvā blade is offered at every name."}],"same":null},"units":[{"id":"n1","n":1,"num":"೧","lines":[{"dev":"ॐ गजाननाय नमः","sa":"ಓಂ ಗಜಾನನಾಯ ನಮಃ","sh":"ಓಂ ಗಜಾನನಾಯ ನಮಃ","ia":"oṃ gajānanāya namaḥ"}],"name":"गजाननाय","en":"gajānana: the elephant-faced one.","kn":"ಆನೆಯ ಮುಖವುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಗಜ","sh":"ಗಜ","ia":"gaja","m":"ಆನೆ"},{"sa":"ಆನನ","sh":"ಆನನ","ia":"ānana","m":"ಮುಖ"}]},{"id":"n2","n":2,"num":"೨","lines":[{"dev":"ॐ गणाध्यक्षाय नमः","sa":"ಓಂ ಗಣಾಧ್ಯಕ್ಷಾಯ ನಮಃ","sh":"ಓಂ ಗಣಾಧ್ಯಕ್ಷಾಯ ನಮಃ","ia":"oṃ gaṇādhyakṣāya namaḥ"}],"name":"गणाध्यक्षाय","en":"gaṇādhyakṣa: the presiding lord of the gaṇas, the hosts (of Śiva and of all beings).","kn":"ಗಣಗಳಿಗೆ ಅಧ್ಯಕ್ಷನು, ಎಲ್ಲ ಸಮೂಹಗಳ ಒಡೆಯ.","notes":[],"words":[{"sa":"ಗಣ","sh":"ಗಣ","ia":"gaṇa","m":"ಗಣ, ಸಮೂಹ"},{"sa":"ಅಧ್ಯಕ್ಷ","sh":"ಅಧ್ಯಕ್ಷ","ia":"adhyakṣa","m":"ಅಧ್ಯಕ್ಷ, ಮೇಲ್ವಿಚಾರಕ"}]},{"id":"n3","n":3,"num":"೩","lines":[{"dev":"ॐ विघ्नराजाय नमः","sa":"ಓಂ ವಿಘ್ನರಾಜಾಯ ನಮಃ","sh":"ಓಂ ವಿಘ್ನರಾಜಾಯ ನಮಃ","ia":"oṃ vighnarājāya namaḥ"}],"name":"विघ्नराजाय","en":"vighnarāja: king of obstacles, who rules over them, placing and removing them.","kn":"ವಿಘ್ನಗಳ ರಾಜ; ವಿಘ್ನಗಳನ್ನು ತನ್ನ ಅಧೀನದಲ್ಲಿಟ್ಟುಕೊಂಡವನು.","notes":[],"words":[{"sa":"ವಿಘ್ನ","sh":"ವಿಘ್ನ","ia":"vighna","m":"ವಿಘ್ನ, ಅಡ್ಡಿ"},{"sa":"ರಾಜ","sh":"ರಾಜ","ia":"rāja","m":"ರಾಜ, ಒಡೆಯ"}],"reading":{"vv":{"sa":"ವಿಘ್ನಾರಾಜಾಯ","sh":"ವಿಘ್ನಾರಾಜಾಯ"},"vvdev":"विघ्नाराजाय","status":"certain","basis":"Compound vighna-rāja (\"king of obstacles\"); every other Gaṇeśa list reads विघ्नराजाय."}},{"id":"n4","n":4,"num":"೪","lines":[{"dev":"ॐ विनायकाय नमः","sa":"ಓಂ ವಿನಾಯಕಾಯ ನಮಃ","sh":"ಓಂ ವಿನಾಯಕಾಯ ನಮಃ","ia":"oṃ vināyakāya namaḥ"}],"name":"विनायकाय","en":"vināyaka: the pre-eminent leader.","kn":"ವಿಶಿಷ್ಟ ನಾಯಕ; ಎಲ್ಲರನ್ನೂ ಮುನ್ನಡೆಸುವವನು.","notes":[{"kind":"traditional","text":"Traditionally also explained as “he above whom there is no leader”."}],"words":[{"sa":"ವಿ","sh":"ವಿ","ia":"vi","m":"ವಿಶೇಷವಾಗಿ"},{"sa":"ನಾಯಕ","sh":"ನಾಯಕ","ia":"nāyaka","m":"ನಾಯಕ"}]},{"id":"n5","n":5,"num":"೫","lines":[{"dev":"ॐ द्वैमातुराय नमः","sa":"ಓಂ ದ್ವೈಮಾತುರಾಯ ನಮಃ","sh":"ಓಂ ದ್ವೈಮಾತುರಾಯ ನಮಃ","ia":"oṃ dvaimāturāya namaḥ"}],"name":"द्वैमातुराय","en":"dvaimātura: the son of two mothers.","kn":"ಇಬ್ಬರು ತಾಯಂದಿರ ಮಗ.","notes":[{"kind":"traditional","text":"Several Purāṇic birth stories give Gaṇeśa two mothers; the name recalls them."}],"words":[{"sa":"ದ್ವಿ","sh":"ದ್ವಿ","ia":"dvi","m":"ಎರಡು"},{"sa":"ಮಾತುರ","sh":"ಮಾತುರ","ia":"mātura","m":"ತಾಯಿಗೆ ಸಂಬಂಧಿಸಿದ"}],"reading":{"vv":{"sa":"ದ್ತ್ವೆಮಾತುರಾಯ","sh":"ದ್ತ್ವೆಮಾತುರಾಯ"},"vvdev":"द्त्वॆमातुराय","status":"certain","basis":"Legacy-font conversion error: Vignanam's Devanāgarī even carries U+0946 (short e, a Dravidian-script vowel sign). dvaimātura, \"having two mothers\"; recension B reads द्वैमातुराय."}},{"id":"n6","n":6,"num":"೬","lines":[{"dev":"ॐ द्विमुखाय नमः","sa":"ಓಂ ದ್ವಿಮುಖಾಯ ನಮಃ","sh":"ಓಂ ದ್ವಿಮುಖಾಯ ನಮಃ","ia":"oṃ dvimukhāya namaḥ"}],"name":"द्विमुखाय","en":"dvimukha: the two-faced one.","kn":"ಎರಡು ಮುಖಗಳುಳ್ಳವನು.","notes":[{"kind":"traditional","text":"Dvimukha is also the name of one of the forms of Gaṇapati worshipped in the tradition."}],"words":[{"sa":"ದ್ವಿ","sh":"ದ್ವಿ","ia":"dvi","m":"ಎರಡು"},{"sa":"ಮುಖ","sh":"ಮುಖ","ia":"mukha","m":"ಮುಖ"}]},{"id":"n7","n":7,"num":"೭","lines":[{"dev":"ॐ प्रमुखाय नमः","sa":"ಓಂ ಪ್ರಮುಖಾಯ ನಮಃ","sh":"ಓಂ ಪ್ರಮುಖಾಯ ನಮಃ","ia":"oṃ pramukhāya namaḥ"}],"name":"प्रमुखाय","en":"pramukha: the foremost, the chief.","kn":"ಪ್ರಮುಖನು, ಎಲ್ಲರಿಗಿಂತ ಮುಂದಿರುವವನು.","notes":[],"words":[{"sa":"ಪ್ರ","sh":"ಪ್ರ","ia":"pra","m":"ಮುಂದೆ"},{"sa":"ಮುಖ","sh":"ಮುಖ","ia":"mukha","m":"ಮುಖ, ಮೊದಲು"}]},{"id":"n8","n":8,"num":"೮","lines":[{"dev":"ॐ सुमुखाय नमः","sa":"ಓಂ ಸುಮುಖಾಯ ನಮಃ","sh":"ಓಂ ಸುಮುಖಾಯ ನಮಃ","ia":"oṃ sumukhāya namaḥ"}],"name":"सुमुखाय","en":"sumukha: of gracious, auspicious face.","kn":"ಸುಂದರವಾದ, ಮಂಗಳಕರವಾದ ಮುಖವುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಸು","sh":"ಸು","ia":"su","m":"ಸುಂದರ, ಒಳ್ಳೆಯ"},{"sa":"ಮುಖ","sh":"ಮುಖ","ia":"mukha","m":"ಮುಖ"}]},{"id":"n9","n":9,"num":"೯","lines":[{"dev":"ॐ कृतिने नमः","sa":"ಓಂ ಕೃತಿನೇ ನಮಃ","sh":"ಓಂ ಕೃತಿನೇ ನಮಃ","ia":"oṃ kṛtine namaḥ"}],"name":"कृतिने","en":"kṛtin: the accomplished, skilful one.","kn":"ಕುಶಲನು; ಎಲ್ಲವನ್ನೂ ಸಾಧಿಸಿದವನು.","notes":[],"words":[]},{"id":"n10","n":10,"num":"೧೦","lines":[{"dev":"ॐ सुप्रदीपाय नमः","sa":"ಓಂ ಸುಪ್ರದೀಪಾಯ ನಮಃ","sh":"ಓಂ ಸುಪ್ರದೀಪಾಯ ನಮಃ","ia":"oṃ supradīpāya namaḥ"}],"name":"सुप्रदीपाय","en":"supradīpa: the radiant lamp, who lights everything well.","kn":"ಚೆನ್ನಾಗಿ ಬೆಳಗುವ ದೀಪದಂತಿರುವವನು.","notes":[],"words":[{"sa":"ಸು","sh":"ಸು","ia":"su","m":"ಚೆನ್ನಾಗಿ"},{"sa":"ಪ್ರದೀಪ","sh":"ಪ್ರದೀಪ","ia":"pradīpa","m":"ದೀಪ, ಬೆಳಕು"}]},{"id":"n11","n":11,"num":"೧೧","lines":[{"dev":"ॐ सुखनिधये नमः","sa":"ಓಂ ಸುಖನಿಧಯೇ ನಮಃ","sh":"ಓಂ ಸುಖನಿಧಯೇ ನಮಃ","ia":"oṃ sukhanidhaye namaḥ"}],"name":"सुखनिधये","en":"sukhanidhi: the treasure of happiness.","kn":"ಸುಖದ ನಿಧಿ.","notes":[],"words":[{"sa":"ಸುಖ","sh":"ಸುಖ","ia":"sukha","m":"ಸುಖ"},{"sa":"ನಿಧಿ","sh":"ನಿಧಿ","ia":"nidhi","m":"ನಿಧಿ"}]},{"id":"n12","n":12,"num":"೧೨","lines":[{"dev":"ॐ सुराध्यक्षाय नमः","sa":"ಓಂ ಸುರಾಧ್ಯಕ್ಷಾಯ ನಮಃ","sh":"ಓಂ ಸುರಾಧ್ಯಕ್ಷಾಯ ನಮಃ","ia":"oṃ surādhyakṣāya namaḥ"}],"name":"सुराध्यक्षाय","en":"surādhyakṣa: the presiding lord of the gods.","kn":"ದೇವತೆಗಳ ಅಧ್ಯಕ್ಷನು.","notes":[],"words":[{"sa":"ಸುರ","sh":"ಸುರ","ia":"sura","m":"ದೇವತೆ"},{"sa":"ಅಧ್ಯಕ್ಷ","sh":"ಅಧ್ಯಕ್ಷ","ia":"adhyakṣa","m":"ಅಧ್ಯಕ್ಷ"}]},{"id":"n13","n":13,"num":"೧೩","lines":[{"dev":"ॐ सुरारिघ्नाय नमः","sa":"ಓಂ ಸುರಾರಿಘ್ನಾಯ ನಮಃ","sh":"ಓಂ ಸುರಾರಿಘ್ನಾಯ ನಮಃ","ia":"oṃ surārighnāya namaḥ"}],"name":"सुरारिघ्नाय","en":"surārighna: slayer of the enemies of the gods.","kn":"ದೇವತೆಗಳ ಶತ್ರುಗಳನ್ನು (ಅಸುರರನ್ನು) ಸಂಹರಿಸುವವನು.","notes":[],"words":[{"sa":"ಸುರ","sh":"ಸುರ","ia":"sura","m":"ದೇವತೆ"},{"sa":"ಅರಿ","sh":"ಅರಿ","ia":"ari","m":"ಶತ್ರು"},{"sa":"ಘ್ನ","sh":"ಘ್ನ","ia":"ghna","m":"ಕೊಲ್ಲುವವನು"}]},{"id":"n14","n":14,"num":"೧೪","lines":[{"dev":"ॐ महागणपतये नमः","sa":"ಓಂ ಮಹಾಗಣಪತಯೇ ನಮಃ","sh":"ಓಂ ಮಹಾಗಣಪತಯೇ ನಮಃ","ia":"oṃ mahāgaṇapataye namaḥ"}],"name":"महागणपतये","en":"mahāgaṇapati: the great Gaṇapati, great lord of the hosts.","kn":"ಮಹಾ ಗಣಪತಿ; ಗಣಗಳ ಮಹಾ ಒಡೆಯ.","notes":[],"words":[{"sa":"ಮಹಾ","sh":"ಮಹಾ","ia":"mahā","m":"ಮಹಾ, ದೊಡ್ಡ"},{"sa":"ಗಣಪತಿ","sh":"ಗಣಪತಿ","ia":"gaṇapati","m":"ಗಣಗಳ ಒಡೆಯ"}]},{"id":"n15","n":15,"num":"೧೫","lines":[{"dev":"ॐ मान्याय नमः","sa":"ಓಂ ಮಾನ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಮಾನ್ಯಾಯ ನಮಃ","ia":"oṃ mānyāya namaḥ"}],"name":"मान्याय","en":"mānya: worthy of honour.","kn":"ಎಲ್ಲರಿಂದ ಗೌರವಿಸಲು ಯೋಗ್ಯನು.","notes":[],"words":[]},{"id":"n16","n":16,"num":"೧೬","lines":[{"dev":"ॐ महाकालाय नमः","sa":"ಓಂ ಮಹಾಕಾಲಾಯ ನಮಃ","sh":"ಓಂ ಮಹಾಕಾಲಾಯ ನಮಃ","ia":"oṃ mahākālāya namaḥ"}],"name":"महाकालाय","en":"mahākāla: great Time itself (a name shared with Śiva).","kn":"ಮಹಾಕಾಲ; ಕಾಲಸ್ವರೂಪನು.","notes":[],"words":[{"sa":"ಮಹಾ","sh":"ಮಹಾ","ia":"mahā","m":"ಮಹಾ"},{"sa":"ಕಾಲ","sh":"ಕಾಲ","ia":"kāla","m":"ಕಾಲ"}]},{"id":"n17","n":17,"num":"೧೭","lines":[{"dev":"ॐ महाबलाय नमः","sa":"ಓಂ ಮಹಾಬಲಾಯ ನಮಃ","sh":"ಓಂ ಮಹಾಬಲಾಯ ನಮಃ","ia":"oṃ mahābalāya namaḥ"}],"name":"महाबलाय","en":"mahābala: of great strength.","kn":"ಮಹಾ ಬಲಶಾಲಿ.","notes":[],"words":[{"sa":"ಮಹಾ","sh":"ಮಹಾ","ia":"mahā","m":"ಮಹಾ"},{"sa":"ಬಲ","sh":"ಬಲ","ia":"bala","m":"ಬಲ"}]},{"id":"n18","n":18,"num":"೧೮","lines":[{"dev":"ॐ हेरम्बाय नमः","sa":"ಓಂ ಹೇರಂಬಾಯ ನಮಃ","sh":"ಓಂ ಹೇರಮ್ಬಾಯ ನಮಃ","ia":"oṃ herambāya namaḥ"}],"name":"हेरम्बाय","en":"heramba: Heramba, an ancient name of Gaṇeśa.","kn":"ಹೇರಂಬ; ಗಣೇಶನ ಪ್ರಾಚೀನ ಹೆಸರು.","notes":[{"kind":"editorial","text":"The derivation of “heramba” is uncertain; it is left untranslated rather than guessed."}],"words":[]},{"id":"n19","n":19,"num":"೧೯","lines":[{"dev":"ॐ लम्बजठराय नमः","sa":"ಓಂ ಲಂಬಜಠರಾಯ ನಮಃ","sh":"ಓಂ ಲಮ್ಬಜಠರಾಯ ನಮಃ","ia":"oṃ lambajaṭharāya namaḥ"}],"name":"लम्बजठराय","en":"lambajaṭhara: whose belly is large and hanging.","kn":"ದೊಡ್ಡದಾದ, ಇಳಿಬಿದ್ದ ಹೊಟ್ಟೆಯುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಲಂಬ","sh":"ಲಮ್ಬ","ia":"lamba","m":"ಜೋತುಬಿದ್ದ"},{"sa":"ಜಠರ","sh":"ಜಠರ","ia":"jaṭhara","m":"ಹೊಟ್ಟೆ"}]},{"id":"n20","n":20,"num":"೨೦","lines":[{"dev":"ॐ ह्रस्वग्रीवाय नमः","sa":"ಓಂ ಹ್ರಸ್ವಗ್ರೀವಾಯ ನಮಃ","sh":"ಓಂ ಹ್ರಸ್ವಗ್ರೀವಾಯ ನಮಃ","ia":"oṃ hrasvagrīvāya namaḥ"}],"name":"ह्रस्वग्रीवाय","en":"hrasvagrīva: short-necked.","kn":"ಗಿಡ್ಡ ಕುತ್ತಿಗೆಯುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಹ್ರಸ್ವ","sh":"ಹ್ರಸ್ವ","ia":"hrasva","m":"ಗಿಡ್ಡ"},{"sa":"ಗ್ರೀವ","sh":"ಗ್ರೀವ","ia":"grīva","m":"ಕುತ್ತಿಗೆ"}]},{"id":"n21","n":21,"num":"೨೧","lines":[{"dev":"ॐ महोदराय नमः","sa":"ಓಂ ಮಹೋದರಾಯ ನಮಃ","sh":"ಓಂ ಮಹೋದರಾಯ ನಮಃ","ia":"oṃ mahodarāya namaḥ"}],"name":"महोदराय","en":"mahodara: great-bellied.","kn":"ದೊಡ್ಡ ಹೊಟ್ಟೆಯುಳ್ಳವನು.","notes":[{"kind":"traditional","text":"The great belly is often explained as holding the whole universe within it."}],"words":[{"sa":"ಮಹಾ","sh":"ಮಹಾ","ia":"mahā","m":"ದೊಡ್ಡ"},{"sa":"ಉದರ","sh":"ಉದರ","ia":"udara","m":"ಹೊಟ್ಟೆ"}]},{"id":"n22","n":22,"num":"೨೨","lines":[{"dev":"ॐ मदोत्कटाय नमः","sa":"ಓಂ ಮದೋತ್ಕಟಾಯ ನಮಃ","sh":"ಓಂ ಮದೋತ್ಕಟಾಯ ನಮಃ","ia":"oṃ madotkaṭāya namaḥ"}],"name":"मदोत्कटाय","en":"madotkaṭa: overflowing with exuberance, like an elephant in its prime.","kn":"ಮದದಿಂದ, ಉತ್ಸಾಹದಿಂದ ತುಂಬಿರುವವನು.","notes":[],"words":[{"sa":"ಮದ","sh":"ಮದ","ia":"mada","m":"ಮದ, ಉಲ್ಲಾಸ"},{"sa":"ಉತ್ಕಟ","sh":"ಉತ್ಕಟ","ia":"utkaṭa","m":"ಹೇರಳವಾದ, ತೀವ್ರ"}]},{"id":"n23","n":23,"num":"೨೩","lines":[{"dev":"ॐ महावीराय नमः","sa":"ಓಂ ಮಹಾವೀರಾಯ ನಮಃ","sh":"ಓಂ ಮಹಾವೀರಾಯ ನಮಃ","ia":"oṃ mahāvīrāya namaḥ"}],"name":"महावीराय","en":"mahāvīra: the great hero.","kn":"ಮಹಾ ವೀರ.","notes":[],"words":[{"sa":"ಮಹಾ","sh":"ಮಹಾ","ia":"mahā","m":"ಮಹಾ"},{"sa":"ವೀರ","sh":"ವೀರ","ia":"vīra","m":"ವೀರ"}]},{"id":"n24","n":24,"num":"೨೪","lines":[{"dev":"ॐ मन्त्रिणे नमः","sa":"ಓಂ ಮಂತ್ರಿಣೇ ನಮಃ","sh":"ಓಂ ಮನ್ತ್ರಿಣೇ ನಮಃ","ia":"oṃ mantriṇe namaḥ"}],"name":"मन्त्रिणे","en":"mantrin: the counsellor; the master of mantras.","kn":"ಮಂತ್ರಿ, ಸಲಹೆಗಾರ; ಮಂತ್ರಗಳನ್ನು ಬಲ್ಲವನು.","notes":[],"words":[]},{"id":"n25","n":25,"num":"೨೫","lines":[{"dev":"ॐ मङ्गलस्वराय नमः","sa":"ಓಂ ಮಂಗಲಸ್ವರಾಯ ನಮಃ","sh":"ಓಂ ಮಙ್ಗಲಸ್ವರಾಯ ನಮಃ","ia":"oṃ maṅgalasvarāya namaḥ"}],"name":"मङ्गलस्वराय","en":"maṅgalasvara: whose voice is auspicious.","kn":"ಮಂಗಳಕರವಾದ ಧ್ವನಿಯುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಮಂಗಲ","sh":"ಮಙ್ಗಲ","ia":"maṅgala","m":"ಮಂಗಳ"},{"sa":"ಸ್ವರ","sh":"ಸ್ವರ","ia":"svara","m":"ಧ್ವನಿ"}]},{"id":"n26","n":26,"num":"೨೬","lines":[{"dev":"ॐ प्रमथाय नमः","sa":"ಓಂ ಪ್ರಮಥಾಯ ನಮಃ","sh":"ಓಂ ಪ್ರಮಥಾಯ ನಮಃ","ia":"oṃ pramathāya namaḥ"}],"name":"प्रमथाय","en":"pramatha: of the Pramathas, Śiva's host, and their leader.","kn":"ಶಿವನ ಪ್ರಮಥಗಣದವನು, ಅವರ ನಾಯಕ.","notes":[],"words":[],"reading":{"vv":{"sa":"ಪ್ರಮಧಾಯ","sh":"ಪ್ರಮಧಾಯ"},"vvdev":"प्रमधाय","status":"probable","basis":"pramatha = Śiva's attendant host (cf. Atharvaśīrṣa §10 प्रमथपतये); recension B has प्रमथाचार्याय. Awaiting a printed witness."}},{"id":"n27","n":27,"num":"೨೭","lines":[{"dev":"ॐ प्रथमाय नमः","sa":"ಓಂ ಪ್ರಥಮಾಯ ನಮಃ","sh":"ಓಂ ಪ್ರಥಮಾಯ ನಮಃ","ia":"oṃ prathamāya namaḥ"}],"name":"प्रथमाय","en":"prathama: the first, worshipped before all others.","kn":"ಮೊದಲಿಗನು; ಎಲ್ಲರಿಗಿಂತ ಮೊದಲು ಪೂಜಿಸಲ್ಪಡುವವನು.","notes":[],"words":[]},{"id":"n28","n":28,"num":"೨೮","lines":[{"dev":"ॐ प्राज्ञाय नमः","sa":"ಓಂ ಪ್ರಾಜ್ಞಾಯ ನಮಃ","sh":"ಓಂ ಪ್ರಾಜ್ಞಾಯ ನಮಃ","ia":"oṃ prājñāya namaḥ"}],"name":"प्राज्ञाय","en":"prājña: the wise one.","kn":"ಪ್ರಾಜ್ಞನು, ಜ್ಞಾನಿ.","notes":[],"words":[]},{"id":"n29","n":29,"num":"೨೯","lines":[{"dev":"ॐ विघ्नकर्त्रे नमः","sa":"ಓಂ ವಿಘ್ನಕರ್ತ್ರೇ ನಮಃ","sh":"ಓಂ ವಿಘ್ನಕರ್ತ್ರೇ ನಮಃ","ia":"oṃ vighnakartre namaḥ"}],"name":"विघ्नकर्त्रे","en":"vighnakartṛ: who creates obstacles (to test and to turn back what should not be).","kn":"ವಿಘ್ನಗಳನ್ನು ಉಂಟುಮಾಡುವವನು.","notes":[],"words":[{"sa":"ವಿಘ್ನ","sh":"ವಿಘ್ನ","ia":"vighna","m":"ವಿಘ್ನ"},{"sa":"ಕರ್ತೃ","sh":"ಕರ್ತೃ","ia":"kartṛ","m":"ಮಾಡುವವನು"}]},{"id":"n30","n":30,"num":"೩೦","lines":[{"dev":"ॐ विघ्नहन्त्रे नमः","sa":"ಓಂ ವಿಘ್ನಹಂತ್ರೇ ನಮಃ","sh":"ಓಂ ವಿಘ್ನಹನ್ತ್ರೇ ನಮಃ","ia":"oṃ vighnahantre namaḥ"}],"name":"विघ्नहन्त्रे","en":"vighnahantṛ: destroyer of obstacles.","kn":"ವಿಘ್ನಗಳನ್ನು ನಾಶಮಾಡುವವನು.","notes":[],"words":[{"sa":"ವಿಘ್ನ","sh":"ವಿಘ್ನ","ia":"vighna","m":"ವಿಘ್ನ"},{"sa":"ಹಂತೃ","sh":"ಹನ್ತೃ","ia":"hantṛ","m":"ನಾಶಮಾಡುವವನು"}]},{"id":"n31","n":31,"num":"೩೧","lines":[{"dev":"ॐ विश्वनेत्रे नमः","sa":"ಓಂ ವಿಶ್ವನೇತ್ರೇ ನಮಃ","sh":"ಓಂ ವಿಶ್ವನೇತ್ರೇ ನಮಃ","ia":"oṃ viśvanetre namaḥ"}],"name":"विश्वनेत्रे","en":"viśvanetṛ: the leader and guide of the universe.","kn":"ವಿಶ್ವವನ್ನು ಮುನ್ನಡೆಸುವವನು.","notes":[],"words":[{"sa":"ವಿಶ್ವ","sh":"ವಿಶ್ವ","ia":"viśva","m":"ವಿಶ್ವ"},{"sa":"ನೇತೃ","sh":"ನೇತೃ","ia":"netṛ","m":"ಮುನ್ನಡೆಸುವವನು, ನಾಯಕ"}]},{"id":"n32","n":32,"num":"೩೨","lines":[{"dev":"ॐ विराट्पतये नमः","sa":"ಓಂ ವಿರಾಟ್ಪತಯೇ ನಮಃ","sh":"ಓಂ ವಿರಾಟ್ಪತಯೇ ನಮಃ","ia":"oṃ virāṭpataye namaḥ"}],"name":"विराट्पतये","en":"virāṭpati: lord of Virāṭ, the cosmic form.","kn":"ವಿರಾಟ್ ಸ್ವರೂಪದ (ವಿಶ್ವರೂಪದ) ಒಡೆಯ.","notes":[],"words":[{"sa":"ವಿರಾಟ್","sh":"ವಿರಾಟ್","ia":"virāṭ","m":"ವಿರಾಟ್, ವಿಶ್ವರೂಪ"},{"sa":"ಪತಿ","sh":"ಪತಿ","ia":"pati","m":"ಒಡೆಯ"}]},{"id":"n33","n":33,"num":"೩೩","lines":[{"dev":"ॐ श्रीपतये नमः","sa":"ಓಂ ಶ್ರೀಪತಯೇ ನಮಃ","sh":"ಓಂ ಶ್ರೀಪತಯೇ ನಮಃ","ia":"oṃ śrīpataye namaḥ"}],"name":"श्रीपतये","en":"śrīpati: lord of Śrī, of prosperity and grace.","kn":"ಶ್ರೀಯ (ಸಂಪತ್ತಿನ) ಒಡೆಯ.","notes":[],"words":[{"sa":"ಶ್ರೀ","sh":"ಶ್ರೀ","ia":"śrī","m":"ಶ್ರೀ, ಸಂಪತ್ತು"},{"sa":"ಪತಿ","sh":"ಪತಿ","ia":"pati","m":"ಒಡೆಯ"}]},{"id":"n34","n":34,"num":"೩೪","lines":[{"dev":"ॐ वाक्पतये नमः","sa":"ಓಂ ವಾಕ್ಪತಯೇ ನಮಃ","sh":"ಓಂ ವಾಕ್ಪತಯೇ ನಮಃ","ia":"oṃ vākpataye namaḥ"}],"name":"वाक्पतये","en":"vākpati: lord of speech.","kn":"ವಾಕ್ಕಿನ (ಮಾತಿನ) ಒಡೆಯ.","notes":[],"words":[{"sa":"ವಾಕ್","sh":"ವಾಕ್","ia":"vāk","m":"ವಾಕ್, ಮಾತು"},{"sa":"ಪತಿ","sh":"ಪತಿ","ia":"pati","m":"ಒಡೆಯ"}]},{"id":"n35","n":35,"num":"೩೫","lines":[{"dev":"ॐ शृङ्गारिणे नमः","sa":"ಓಂ ಶೃಂಗಾರಿಣೇ ನಮಃ","sh":"ಓಂ ಶೃಙ್ಗಾರಿಣೇ ನಮಃ","ia":"oṃ śṛṅgāriṇe namaḥ"}],"name":"शृङ्गारिणे","en":"śṛṅgārin: the adorned, the graceful.","kn":"ಶೃಂಗಾರದಿಂದ ಕೂಡಿದವನು, ಅಲಂಕೃತನು.","notes":[],"words":[]},{"id":"n36","n":36,"num":"೩೬","lines":[{"dev":"ॐ आश्रितवत्सलाय नमः","sa":"ಓಂ ಆಶ್ರಿತವತ್ಸಲಾಯ ನಮಃ","sh":"ಓಂ ಆಶ್ರಿತವತ್ಸಲಾಯ ನಮಃ","ia":"oṃ āśritavatsalāya namaḥ"}],"name":"आश्रितवत्सलाय","en":"āśritavatsala: tender towards those who take refuge in him.","kn":"ತನ್ನನ್ನು ಆಶ್ರಯಿಸಿದವರಲ್ಲಿ ವಾತ್ಸಲ್ಯವುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಆಶ್ರಿತ","sh":"ಆಶ್ರಿತ","ia":"āśrita","m":"ಆಶ್ರಯಿಸಿದವರು"},{"sa":"ವತ್ಸಲ","sh":"ವತ್ಸಲ","ia":"vatsala","m":"ಪ್ರೀತಿಯುಳ್ಳವನು"}]},{"id":"n37","n":37,"num":"೩೭","lines":[{"dev":"ॐ शिवप्रियाय नमः","sa":"ಓಂ ಶಿವಪ್ರಿಯಾಯ ನಮಃ","sh":"ಓಂ ಶಿವಪ್ರಿಯಾಯ ನಮಃ","ia":"oṃ śivapriyāya namaḥ"}],"name":"शिवप्रियाय","en":"śivapriya: dear to Śiva.","kn":"ಶಿವನಿಗೆ ಪ್ರಿಯನಾದವನು.","notes":[],"words":[{"sa":"ಶಿವ","sh":"ಶಿವ","ia":"śiva","m":"ಶಿವ"},{"sa":"ಪ್ರಿಯ","sh":"ಪ್ರಿಯ","ia":"priya","m":"ಪ್ರಿಯ"}]},{"id":"n38","n":38,"num":"೩೮","lines":[{"dev":"ॐ शीघ्रकारिणे नमः","sa":"ಓಂ ಶೀಘ್ರಕಾರಿಣೇ ನಮಃ","sh":"ಓಂ ಶೀಘ್ರಕಾರಿಣೇ ನಮಃ","ia":"oṃ śīghrakāriṇe namaḥ"}],"name":"शीघ्रकारिणे","en":"śīghrakārin: swift to act.","kn":"ಬೇಗನೆ ಕಾರ್ಯವನ್ನು ಸಾಧಿಸುವವನು.","notes":[],"words":[{"sa":"ಶೀಘ್ರ","sh":"ಶೀಘ್ರ","ia":"śīghra","m":"ಬೇಗ"},{"sa":"ಕಾರಿನ್","sh":"ಕಾರಿನ್","ia":"kārin","m":"ಮಾಡುವವನು"}]},{"id":"n39","n":39,"num":"೩೯","lines":[{"dev":"ॐ शाश्वताय नमः","sa":"ಓಂ ಶಾಶ್ವತಾಯ ನಮಃ","sh":"ಓಂ ಶಾಶ್ವತಾಯ ನಮಃ","ia":"oṃ śāśvatāya namaḥ"}],"name":"शाश्वताय","en":"śāśvata: the eternal.","kn":"ಶಾಶ್ವತನು, ನಿತ್ಯನು.","notes":[],"words":[]},{"id":"n40","n":40,"num":"೪೦","lines":[{"dev":"ॐ बलाय नमः","sa":"ಓಂ ಬಲಾಯ ನಮಃ","sh":"ಓಂ ಬಲಾಯ ನಮಃ","ia":"oṃ balāya namaḥ"}],"name":"बलाय","en":"bala: strength itself.","kn":"ಬಲಸ್ವರೂಪನು.","notes":[],"words":[]},{"id":"n41","n":41,"num":"೪೧","lines":[{"dev":"ॐ बलोत्थिताय नमः","sa":"ಓಂ ಬಲೋತ್ಥಿತಾಯ ನಮಃ","sh":"ಓಂ ಬಲೋತ್ಥಿತಾಯ ನಮಃ","ia":"oṃ balotthitāya namaḥ"}],"name":"बलोत्थिताय","en":"balotthita: who rises in strength.","kn":"ಬಲದಿಂದ ಎದ್ದು ನಿಂತವನು.","notes":[],"words":[{"sa":"ಬಲ","sh":"ಬಲ","ia":"bala","m":"ಬಲ"},{"sa":"ಉತ್ಥಿತ","sh":"ಉತ್ಥಿತ","ia":"utthita","m":"ಎದ್ದು ನಿಂತ"}]},{"id":"n42","n":42,"num":"೪೨","lines":[{"dev":"ॐ भवात्मजाय नमः","sa":"ಓಂ ಭವಾತ್ಮಜಾಯ ನಮಃ","sh":"ಓಂ ಭವಾತ್ಮಜಾಯ ನಮಃ","ia":"oṃ bhavātmajāya namaḥ"}],"name":"भवात्मजाय","en":"bhavātmaja: son of Bhava, Śiva.","kn":"ಭವನ (ಶಿವನ) ಮಗ.","notes":[],"words":[{"sa":"ಭವ","sh":"ಭವ","ia":"bhava","m":"ಭವ, ಶಿವ"},{"sa":"ಆತ್ಮಜ","sh":"ಆತ್ಮಜ","ia":"ātmaja","m":"ಮಗ"}]},{"id":"n43","n":43,"num":"೪೩","lines":[{"dev":"ॐ पुराणपुरुषाय नमः","sa":"ಓಂ ಪುರಾಣಪುರುಷಾಯ ನಮಃ","sh":"ಓಂ ಪುರಾಣಪುರುಷಾಯ ನಮಃ","ia":"oṃ purāṇapuruṣāya namaḥ"}],"name":"पुराणपुरुषाय","en":"purāṇapuruṣa: the ancient Person.","kn":"ಪುರಾತನ ಪುರುಷ.","notes":[],"words":[{"sa":"ಪುರಾಣ","sh":"ಪುರಾಣ","ia":"purāṇa","m":"ಪುರಾತನ"},{"sa":"ಪುರುಷ","sh":"ಪುರುಷ","ia":"puruṣa","m":"ಪುರುಷ"}]},{"id":"n44","n":44,"num":"೪೪","lines":[{"dev":"ॐ पूष्णे नमः","sa":"ಓಂ ಪೂಷ್ಣೇ ನಮಃ","sh":"ಓಂ ಪೂಷ್ಣೇ ನಮಃ","ia":"oṃ pūṣṇe namaḥ"}],"name":"पूष्णे","en":"pūṣan: the nourisher (Pūṣan, the Vedic god who nourishes and guides).","kn":"ಪೋಷಿಸುವವನು (ಪೂಷಾ).","notes":[],"words":[]},{"id":"n45","n":45,"num":"೪೫","lines":[{"dev":"ॐ पुष्करोत्क्षिप्तवारिणे नमः","sa":"ಓಂ ಪುಷ್ಕರೋತ್ಕ್ಷಿಪ್ತವಾರಿಣೇ ನಮಃ","sh":"ಓಂ ಪುಷ್ಕರೋತ್ಕ್ಷಿಪ್ತವಾರಿಣೇ ನಮಃ","ia":"oṃ puṣkarotkṣiptavāriṇe namaḥ"}],"name":"पुष्करोत्क्षिप्तवारिणे","en":"puṣkarotkṣiptavārin: who sprays water up from the tip of his trunk.","kn":"ಸೊಂಡಿಲಿನ ತುದಿಯಿಂದ ನೀರನ್ನು ಮೇಲಕ್ಕೆ ಚಿಮ್ಮುವವನು.","notes":[],"words":[{"sa":"ಪುಷ್ಕರ","sh":"ಪುಷ್ಕರ","ia":"puṣkara","m":"ಸೊಂಡಿಲಿನ ತುದಿ"},{"sa":"ಉತ್ಕ್ಷಿಪ್ತ","sh":"ಉತ್ಕ್ಷಿಪ್ತ","ia":"utkṣipta","m":"ಮೇಲಕ್ಕೆ ಚಿಮ್ಮಿದ"},{"sa":"ವಾರಿ","sh":"ವಾರಿ","ia":"vāri","m":"ನೀರು"}],"reading":{"vv":{"sa":"ಪುಷ್ಕರೋತ್ಷಿಪ್ತವಾರಿಣೇ","sh":"ಪುಷ್ಕರೋತ್ಷಿಪ್ತವಾರಿಣೇ"},"vvdev":"पुष्करोत्षिप्तवारिणे","status":"probable","basis":"ut-kṣipta, \"thrown up\": \"who sprays water from the tip of his trunk\". ‑त्षि‑ is not a Sanskrit cluster. Awaiting a printed witness."}},{"id":"n46","n":46,"num":"೪೬","lines":[{"dev":"ॐ अग्रगण्याय नमः","sa":"ಓಂ ಅಗ್ರಗಣ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಅಗ್ರಗಣ್ಯಾಯ ನಮಃ","ia":"oṃ agragaṇyāya namaḥ"}],"name":"अग्रगण्याय","en":"agragaṇya: the one counted first.","kn":"ಎಲ್ಲರಲ್ಲಿ ಮೊದಲು ಗಣಿಸಲ್ಪಡುವವನು.","notes":[],"words":[{"sa":"ಅಗ್ರ","sh":"ಅಗ್ರ","ia":"agra","m":"ಮೊದಲ"},{"sa":"ಗಣ್ಯ","sh":"ಗಣ್ಯ","ia":"gaṇya","m":"ಎಣಿಸಲ್ಪಡುವವನು"}]},{"id":"n47","n":47,"num":"೪೭","lines":[{"dev":"ॐ अग्रपूज्याय नमः","sa":"ಓಂ ಅಗ್ರಪೂಜ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಅಗ್ರಪೂಜ್ಯಾಯ ನಮಃ","ia":"oṃ agrapūjyāya namaḥ"}],"name":"अग्रपूज्याय","en":"agrapūjya: the one worshipped first.","kn":"ಮೊದಲು ಪೂಜಿಸಲ್ಪಡುವವನು.","notes":[],"words":[{"sa":"ಅಗ್ರ","sh":"ಅಗ್ರ","ia":"agra","m":"ಮೊದಲ"},{"sa":"ಪೂಜ್ಯ","sh":"ಪೂಜ್ಯ","ia":"pūjya","m":"ಪೂಜಿಸಲ್ಪಡುವವನು"}]},{"id":"n48","n":48,"num":"೪೮","lines":[{"dev":"ॐ अग्रगामिने नमः","sa":"ಓಂ ಅಗ್ರಗಾಮಿನೇ ನಮಃ","sh":"ಓಂ ಅಗ್ರಗಾಮಿನೇ ನಮಃ","ia":"oṃ agragāmine namaḥ"}],"name":"अग्रगामिने","en":"agragāmin: who goes in front, leading the way.","kn":"ಮುಂದೆ ನಡೆದು ದಾರಿ ತೋರುವವನು.","notes":[],"words":[{"sa":"ಅಗ್ರ","sh":"ಅಗ್ರ","ia":"agra","m":"ಮುಂದೆ"},{"sa":"ಗಾಮಿನ್","sh":"ಗಾಮಿನ್","ia":"gāmin","m":"ನಡೆಯುವವನು"}]},{"id":"n49","n":49,"num":"೪೯","lines":[{"dev":"ॐ मन्त्रकृते नमः","sa":"ಓಂ ಮಂತ್ರಕೃತೇ ನಮಃ","sh":"ಓಂ ಮನ್ತ್ರಕೃತೇ ನಮಃ","ia":"oṃ mantrakṛte namaḥ"}],"name":"मन्त्रकृते","en":"mantrakṛt: maker of mantras.","kn":"ಮಂತ್ರಗಳನ್ನು ರಚಿಸಿದವನು.","notes":[],"words":[{"sa":"ಮಂತ್ರ","sh":"ಮನ್ತ್ರ","ia":"mantra","m":"ಮಂತ್ರ"},{"sa":"ಕೃತ್","sh":"ಕೃತ್","ia":"kṛt","m":"ಮಾಡಿದವನು"}]},{"id":"n50","n":50,"num":"೫೦","lines":[{"dev":"ॐ चामीकरप्रभाय नमः","sa":"ಓಂ ಚಾಮೀಕರಪ್ರಭಾಯ ನಮಃ","sh":"ಓಂ ಚಾಮೀಕರಪ್ರಭಾಯ ನಮಃ","ia":"oṃ cāmīkaraprabhāya namaḥ"}],"name":"चामीकरप्रभाय","en":"cāmīkaraprabha: radiant like gold.","kn":"ಚಿನ್ನದಂತೆ ಹೊಳೆಯುವವನು.","notes":[],"words":[{"sa":"ಚಾಮೀಕರ","sh":"ಚಾಮೀಕರ","ia":"cāmīkara","m":"ಚಿನ್ನ"},{"sa":"ಪ್ರಭ","sh":"ಪ್ರಭ","ia":"prabha","m":"ಕಾಂತಿ"}]},{"id":"n51","n":51,"num":"೫೧","lines":[{"dev":"ॐ सर्वाय नमः","sa":"ಓಂ ಸರ್ವಾಯ ನಮಃ","sh":"ಓಂ ಸರ್ವಾಯ ನಮಃ","ia":"oṃ sarvāya namaḥ"}],"name":"सर्वाय","en":"sarva: the All.","kn":"ಎಲ್ಲವೂ ತಾನೇ ಆಗಿರುವವನು.","notes":[],"words":[]},{"id":"n52","n":52,"num":"೫೨","lines":[{"dev":"ॐ सर्वोपास्याय नमः","sa":"ಓಂ ಸರ್ವೋಪಾಸ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಸರ್ವೋಪಾಸ್ಯಾಯ ನಮಃ","ia":"oṃ sarvopāsyāya namaḥ"}],"name":"सर्वोपास्याय","en":"sarvopāsya: to be worshipped by all.","kn":"ಎಲ್ಲರಿಂದ ಉಪಾಸಿಸಲ್ಪಡುವವನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲರಿಂದ"},{"sa":"ಉಪಾಸ್ಯ","sh":"ಉಪಾಸ್ಯ","ia":"upāsya","m":"ಉಪಾಸಿಸಲ್ಪಡುವವನು"}]},{"id":"n53","n":53,"num":"೫೩","lines":[{"dev":"ॐ सर्वकर्त्रे नमः","sa":"ಓಂ ಸರ್ವಕರ್ತ್ರೇ ನಮಃ","sh":"ಓಂ ಸರ್ವಕರ್ತ್ರೇ ನಮಃ","ia":"oṃ sarvakartre namaḥ"}],"name":"सर्वकर्त्रे","en":"sarvakartṛ: maker of all.","kn":"ಎಲ್ಲವನ್ನೂ ಮಾಡುವವನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲ"},{"sa":"ಕರ್ತೃ","sh":"ಕರ್ತೃ","ia":"kartṛ","m":"ಮಾಡುವವನು"}]},{"id":"n54","n":54,"num":"೫೪","lines":[{"dev":"ॐ सर्वनेत्रे नमः","sa":"ಓಂ ಸರ್ವನೇತ್ರೇ ನಮಃ","sh":"ಓಂ ಸರ್ವನೇತ್ರೇ ನಮಃ","ia":"oṃ sarvanetre namaḥ"}],"name":"सर्वनेत्रे","en":"sarvanetṛ: leader of all.","kn":"ಎಲ್ಲರನ್ನೂ ಮುನ್ನಡೆಸುವವನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲ"},{"sa":"ನೇತೃ","sh":"ನೇತೃ","ia":"netṛ","m":"ನಾಯಕ"}]},{"id":"n55","n":55,"num":"೫೫","lines":[{"dev":"ॐ सर्वसिद्धिप्रदाय नमः","sa":"ಓಂ ಸರ್ವಸಿದ್ಧಿಪ್ರದಾಯ ನಮಃ","sh":"ಓಂ ಸರ್ವಸಿದ್ಧಿಪ್ರದಾಯ ನಮಃ","ia":"oṃ sarvasiddhipradāya namaḥ"}],"name":"सर्वसिद्धिप्रदाय","en":"sarvasiddhiprada: giver of every accomplishment.","kn":"ಎಲ್ಲ ಸಿದ್ಧಿಗಳನ್ನು ಕೊಡುವವನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲ"},{"sa":"ಸಿದ್ಧಿ","sh":"ಸಿದ್ಧಿ","ia":"siddhi","m":"ಸಿದ್ಧಿ"},{"sa":"ಪ್ರದ","sh":"ಪ್ರದ","ia":"prada","m":"ಕೊಡುವವನು"}],"reading":{"vv":{"sa":"ಸರ್ವಸಿಧ್ಧಿಪ್ರದಾಯ","sh":"ಸರ್ವಸಿಧ್ಧಿಪ್ರದಾಯ"},"vvdev":"सर्वसिध्धिप्रदाय","status":"certain","basis":"Spelling: siddhi is written द्धि; recension B reads सर्वसिद्धिप्रदाय."}},{"id":"n56","n":56,"num":"೫೬","lines":[{"dev":"ॐ सर्वसिद्धये नमः","sa":"ಓಂ ಸರ್ವಸಿದ್ಧಯೇ ನಮಃ","sh":"ಓಂ ಸರ್ವಸಿದ್ಧಯೇ ನಮಃ","ia":"oṃ sarvasiddhaye namaḥ"}],"name":"सर्वसिद्धये","en":"sarvasiddhi: accomplishment itself, in all things.","kn":"ಎಲ್ಲದರಲ್ಲೂ ಸಿದ್ಧಿಸ್ವರೂಪನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲ"},{"sa":"ಸಿದ್ಧಿ","sh":"ಸಿದ್ಧಿ","ia":"siddhi","m":"ಸಿದ್ಧಿ"}]},{"id":"n57","n":57,"num":"೫೭","lines":[{"dev":"ॐ पञ्चहस्ताय नमः","sa":"ಓಂ ಪಂಚಹಸ್ತಾಯ ನಮಃ","sh":"ಓಂ ಪಞ್ಚಹಸ್ತಾಯ ನಮಃ","ia":"oṃ pañcahastāya namaḥ"}],"name":"पञ्चहस्ताय","en":"pañcahasta: five-handed.","kn":"ಐದು ಕೈಗಳುಳ್ಳವನು.","notes":[{"kind":"traditional","text":"The trunk is often counted as the fifth hand."}],"words":[{"sa":"ಪಂಚ","sh":"ಪಞ್ಚ","ia":"pañca","m":"ಐದು"},{"sa":"ಹಸ್ತ","sh":"ಹಸ್ತ","ia":"hasta","m":"ಕೈ"}]},{"id":"n58","n":58,"num":"೫೮","lines":[{"dev":"ॐ पार्वतीनन्दनाय नमः","sa":"ಓಂ ಪಾರ್ವತೀನಂದನಾಯ ನಮಃ","sh":"ಓಂ ಪಾರ್ವತೀನನ್ದನಾಯ ನಮಃ","ia":"oṃ pārvatīnandanāya namaḥ"}],"name":"पार्वतीनन्दनाय","en":"pārvatīnandana: the son and delight of Pārvatī.","kn":"ಪಾರ್ವತಿಯ ಮಗ, ಅವಳಿಗೆ ಆನಂದವನ್ನು ಕೊಡುವವನು.","notes":[],"words":[{"sa":"ಪಾರ್ವತೀ","sh":"ಪಾರ್ವತೀ","ia":"pārvatī","m":"ಪಾರ್ವತಿ"},{"sa":"ನಂದನ","sh":"ನನ್ದನ","ia":"nandana","m":"ಮಗ, ಆನಂದ ಕೊಡುವವನು"}]},{"id":"n59","n":59,"num":"೫೯","lines":[{"dev":"ॐ प्रभवे नमः","sa":"ಓಂ ಪ್ರಭವೇ ನಮಃ","sh":"ಓಂ ಪ್ರಭವೇ ನಮಃ","ia":"oṃ prabhave namaḥ"}],"name":"प्रभवे","en":"prabhu: the Lord, the mighty.","kn":"ಪ್ರಭು, ಒಡೆಯ.","notes":[],"words":[]},{"id":"n60","n":60,"num":"೬೦","lines":[{"dev":"ॐ कुमारगुरवे नमः","sa":"ಓಂ ಕುಮಾರಗುರವೇ ನಮಃ","sh":"ಓಂ ಕುಮಾರಗುರವೇ ನಮಃ","ia":"oṃ kumāragurave namaḥ"}],"name":"कुमारगुरवे","en":"kumāraguru: the elder of Kumāra (Skanda), worthy of his reverence.","kn":"ಕುಮಾರನ (ಷಣ್ಮುಖನ) ಹಿರಿಯನು, ಗುರು.","notes":[],"words":[{"sa":"ಕುಮಾರ","sh":"ಕುಮಾರ","ia":"kumāra","m":"ಕುಮಾರ, ಸ್ಕಂದ"},{"sa":"ಗುರು","sh":"ಗುರು","ia":"guru","m":"ಗುರು, ಹಿರಿಯ"}]},{"id":"n61","n":61,"num":"೬೧","lines":[{"dev":"ॐ अक्षोभ्याय नमः","sa":"ಓಂ ಅಕ್ಷೋಭ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಅಕ್ಷೋಭ್ಯಾಯ ನಮಃ","ia":"oṃ akṣobhyāya namaḥ"}],"name":"अक्षोभ्याय","en":"akṣobhya: the imperturbable.","kn":"ಎಂದಿಗೂ ಕ್ಷೋಭೆಗೊಳ್ಳದವನು.","notes":[],"words":[]},{"id":"n62","n":62,"num":"೬೨","lines":[{"dev":"ॐ कुञ्जरासुरभञ्जनाय नमः","sa":"ಓಂ ಕುಂಜರಾಸುರಭಂಜನಾಯ ನಮಃ","sh":"ಓಂ ಕುಞ್ಜರಾಸುರಭಞ್ಜನಾಯ ನಮಃ","ia":"oṃ kuñjarāsurabhañjanāya namaḥ"}],"name":"कुञ्जरासुरभञ्जनाय","en":"kuñjarāsurabhañjana: who crushed the elephant-demon.","kn":"ಆನೆಯ ರೂಪದ ಅಸುರನನ್ನು ಸಂಹರಿಸಿದವನು.","notes":[],"words":[{"sa":"ಕುಂಜರ","sh":"ಕುಞ್ಜರ","ia":"kuñjara","m":"ಆನೆ"},{"sa":"ಅಸುರ","sh":"ಅಸುರ","ia":"asura","m":"ಅಸುರ"},{"sa":"ಭಂಜನ","sh":"ಭಞ್ಜನ","ia":"bhañjana","m":"ಮುರಿಯುವವನು, ಸಂಹರಿಸುವವನು"}]},{"id":"n63","n":63,"num":"೬೩","lines":[{"dev":"ॐ प्रमोदाय नमः","sa":"ಓಂ ಪ್ರಮೋದಾಯ ನಮಃ","sh":"ಓಂ ಪ್ರಮೋದಾಯ ನಮಃ","ia":"oṃ pramodāya namaḥ"}],"name":"प्रमोदाय","en":"pramoda: joy itself.","kn":"ಆನಂದಸ್ವರೂಪನು.","notes":[],"words":[]},{"id":"n64","n":64,"num":"೬೪","lines":[{"dev":"ॐ मोदकप्रियाय नमः","sa":"ಓಂ ಮೋದಕಪ್ರಿಯಾಯ ನಮಃ","sh":"ಓಂ ಮೋದಕಪ್ರಿಯಾಯ ನಮಃ","ia":"oṃ modakapriyāya namaḥ"}],"name":"मोदकप्रियाय","en":"modakapriya: fond of modakas.","kn":"ಮೋದಕಗಳನ್ನು ಪ್ರೀತಿಸುವವನು.","notes":[],"words":[{"sa":"ಮೋದಕ","sh":"ಮೋದಕ","ia":"modaka","m":"ಮೋದಕ"},{"sa":"ಪ್ರಿಯ","sh":"ಪ್ರಿಯ","ia":"priya","m":"ಪ್ರಿಯ"}]},{"id":"n65","n":65,"num":"೬೫","lines":[{"dev":"ॐ कान्तिमते नमः","sa":"ಓಂ ಕಾಂತಿಮತೇ ನಮಃ","sh":"ಓಂ ಕಾನ್ತಿಮತೇ ನಮಃ","ia":"oṃ kāntimate namaḥ"}],"name":"कान्तिमते","en":"kāntimat: radiant.","kn":"ಕಾಂತಿಯುಳ್ಳವನು.","notes":[],"words":[]},{"id":"n66","n":66,"num":"೬೬","lines":[{"dev":"ॐ धृतिमते नमः","sa":"ಓಂ ಧೃತಿಮತೇ ನಮಃ","sh":"ಓಂ ಧೃತಿಮತೇ ನಮಃ","ia":"oṃ dhṛtimate namaḥ"}],"name":"धृतिमते","en":"dhṛtimat: steadfast, resolute.","kn":"ಧೃತಿ (ಸ್ಥೈರ್ಯ) ಉಳ್ಳವನು.","notes":[],"words":[]},{"id":"n67","n":67,"num":"೬೭","lines":[{"dev":"ॐ कामिने नमः","sa":"ಓಂ ಕಾಮಿನೇ ನಮಃ","sh":"ಓಂ ಕಾಮಿನೇ ನಮಃ","ia":"oṃ kāmine namaḥ"}],"name":"कामिने","en":"kāmin: the loving one.","kn":"ಪ್ರೇಮಮಯನು.","notes":[],"words":[]},{"id":"n68","n":68,"num":"೬೮","lines":[{"dev":"ॐ कपित्थवनप्रियाय नमः","sa":"ಓಂ ಕಪಿತ್ಥವನಪ್ರಿಯಾಯ ನಮಃ","sh":"ಓಂ ಕಪಿತ್ಥವನಪ್ರಿಯಾಯ ನಮಃ","ia":"oṃ kapitthavanapriyāya namaḥ"}],"name":"कपित्थवनप्रियाय","en":"kapitthavanapriya: fond of the grove of wood-apples.","kn":"ಬೇಲದ ಹಣ್ಣಿನ (ಕಪಿತ್ಥ) ತೋಪನ್ನು ಪ್ರೀತಿಸುವವನು.","notes":[],"words":[{"sa":"ಕಪಿತ್ಥ","sh":"ಕಪಿತ್ಥ","ia":"kapittha","m":"ಬೇಲದ ಹಣ್ಣು"},{"sa":"ವನ","sh":"ವನ","ia":"vana","m":"ವನ, ತೋಪು"},{"sa":"ಪ್ರಿಯ","sh":"ಪ್ರಿಯ","ia":"priya","m":"ಪ್ರಿಯ"}]},{"id":"n69","n":69,"num":"೬೯","lines":[{"dev":"ॐ ब्रह्मचारिणे नमः","sa":"ಓಂ ಬ್ರಹ್ಮಚಾರಿಣೇ ನಮಃ","sh":"ಓಂ ಬ್ರಹ್ಮಚಾರಿಣೇ ನಮಃ","ia":"oṃ brahmacāriṇe namaḥ"}],"name":"ब्रह्मचारिणे","en":"brahmacārin: the celibate student; who moves in Brahman.","kn":"ಬ್ರಹ್ಮಚಾರಿ.","notes":[],"words":[]},{"id":"n70","n":70,"num":"೭೦","lines":[{"dev":"ॐ ब्रह्मरूपिणे नमः","sa":"ಓಂ ಬ್ರಹ್ಮರೂಪಿಣೇ ನಮಃ","sh":"ಓಂ ಬ್ರಹ್ಮರೂಪಿಣೇ ನಮಃ","ia":"oṃ brahmarūpiṇe namaḥ"}],"name":"ब्रह्मरूपिणे","en":"brahmarūpin: whose form is Brahman.","kn":"ಬ್ರಹ್ಮಸ್ವರೂಪನು.","notes":[],"words":[{"sa":"ಬ್ರಹ್ಮ","sh":"ಬ್ರಹ್ಮ","ia":"brahma","m":"ಬ್ರಹ್ಮ"},{"sa":"ರೂಪಿನ್","sh":"ರೂಪಿನ್","ia":"rūpin","m":"ರೂಪವುಳ್ಳವನು"}]},{"id":"n71","n":71,"num":"೭೧","lines":[{"dev":"ॐ ब्रह्मविद्यादिदानभुवे नमः","sa":"ಓಂ ಬ್ರಹ್ಮವಿದ್ಯಾದಿದಾನಭುವೇ ನಮಃ","sh":"ಓಂ ಬ್ರಹ್ಮವಿದ್ಯಾದಿದಾನಭುವೇ ನಮಃ","ia":"oṃ brahmavidyādidānabhuve namaḥ"}],"name":"ब्रह्मविद्यादिदानभुवे","en":"brahmavidyādidānabhū: the source from which the gift of brahma-vidyā and all knowledge comes.","kn":"ಬ್ರಹ್ಮವಿದ್ಯೆ ಮೊದಲಾದ ಜ್ಞಾನಗಳ ದಾನಕ್ಕೆ ಮೂಲನಾದವನು.","notes":[{"kind":"editorial","text":"bhū is taken here as “ground, source”; the compound is not common and the rendering is interpretive."}],"words":[{"sa":"ಬ್ರಹ್ಮವಿದ್ಯಾ","sh":"ಬ್ರಹ್ಮವಿದ್ಯಾ","ia":"brahmavidyā","m":"ಬ್ರಹ್ಮಜ್ಞಾನ"},{"sa":"ಆದಿ","sh":"ಆದಿ","ia":"ādi","m":"ಮೊದಲಾದ"},{"sa":"ದಾನ","sh":"ದಾನ","ia":"dāna","m":"ದಾನ"},{"sa":"ಭುವೇ","sh":"ಭುವೇ","ia":"bhuve","m":"ಮೂಲನಿಗೆ (ಭೂ: ಮೂಲ, ನೆಲೆ)"}]},{"id":"n72","n":72,"num":"೭೨","lines":[{"dev":"ॐ जिष्णवे नमः","sa":"ಓಂ ಜಿಷ್ಣವೇ ನಮಃ","sh":"ಓಂ ಜಿಷ್ಣವೇ ನಮಃ","ia":"oṃ jiṣṇave namaḥ"}],"name":"जिष्णवे","en":"jiṣṇu: the victorious.","kn":"ಜಯಶೀಲನು.","notes":[],"words":[]},{"id":"n73","n":73,"num":"೭೩","lines":[{"dev":"ॐ विष्णुप्रियाय नमः","sa":"ಓಂ ವಿಷ್ಣುಪ್ರಿಯಾಯ ನಮಃ","sh":"ಓಂ ವಿಷ್ಣುಪ್ರಿಯಾಯ ನಮಃ","ia":"oṃ viṣṇupriyāya namaḥ"}],"name":"विष्णुप्रियाय","en":"viṣṇupriya: dear to Viṣṇu.","kn":"ವಿಷ್ಣುವಿಗೆ ಪ್ರಿಯನಾದವನು.","notes":[],"words":[{"sa":"ವಿಷ್ಣು","sh":"ವಿಷ್ಣು","ia":"viṣṇu","m":"ವಿಷ್ಣು"},{"sa":"ಪ್ರಿಯ","sh":"ಪ್ರಿಯ","ia":"priya","m":"ಪ್ರಿಯ"}]},{"id":"n74","n":74,"num":"೭೪","lines":[{"dev":"ॐ भक्तजीविताय नमः","sa":"ಓಂ ಭಕ್ತಜೀವಿತಾಯ ನಮಃ","sh":"ಓಂ ಭಕ್ತಜೀವಿತಾಯ ನಮಃ","ia":"oṃ bhaktajīvitāya namaḥ"}],"name":"भक्तजीविताय","en":"bhaktajīvita: the very life of his devotees.","kn":"ಭಕ್ತರ ಜೀವನವೇ ಆದವನು.","notes":[],"words":[{"sa":"ಭಕ್ತ","sh":"ಭಕ್ತ","ia":"bhakta","m":"ಭಕ್ತ"},{"sa":"ಜೀವಿತ","sh":"ಜೀವಿತ","ia":"jīvita","m":"ಜೀವನ"}]},{"id":"n75","n":75,"num":"೭೫","lines":[{"dev":"ॐ जितमन्मथाय नमः","sa":"ಓಂ ಜಿತಮನ್ಮಥಾಯ ನಮಃ","sh":"ಓಂ ಜಿತಮನ್ಮಥಾಯ ನಮಃ","ia":"oṃ jitamanmathāya namaḥ"}],"name":"जितमन्मथाय","en":"jitamanmatha: who has conquered Manmatha, desire.","kn":"ಮನ್ಮಥನನ್ನು (ಕಾಮವನ್ನು) ಗೆದ್ದವನು.","notes":[],"words":[{"sa":"ಜಿತ","sh":"ಜಿತ","ia":"jita","m":"ಗೆದ್ದ"},{"sa":"ಮನ್ಮಥ","sh":"ಮನ್ಮಥ","ia":"manmatha","m":"ಮನ್ಮಥ"}]},{"id":"n76","n":76,"num":"೭೬","lines":[{"dev":"ॐ ऐश्वर्यकारणाय नमः","sa":"ಓಂ ಐಶ್ವರ್ಯಕಾರಣಾಯ ನಮಃ","sh":"ಓಂ ಐಶ್ವರ್ಯಕಾರಣಾಯ ನಮಃ","ia":"oṃ aiśvaryakāraṇāya namaḥ"}],"name":"ऐश्वर्यकारणाय","en":"aiśvaryakāraṇa: the cause of prosperity and lordship.","kn":"ಐಶ್ವರ್ಯಕ್ಕೆ ಕಾರಣನಾದವನು.","notes":[],"words":[{"sa":"ಐಶ್ವರ್ಯ","sh":"ಐಶ್ವರ್ಯ","ia":"aiśvarya","m":"ಐಶ್ವರ್ಯ"},{"sa":"ಕಾರಣ","sh":"ಕಾರಣ","ia":"kāraṇa","m":"ಕಾರಣ"}]},{"id":"n77","n":77,"num":"೭೭","lines":[{"dev":"ॐ ज्यायसे नमः","sa":"ಓಂ ಜ್ಯಾಯಸೇ ನಮಃ","sh":"ಓಂ ಜ್ಯಾಯಸೇ ನಮಃ","ia":"oṃ jyāyase namaḥ"}],"name":"ज्यायसे","en":"jyāyas: the eldest, the greater.","kn":"ಹಿರಿಯನು, ಶ್ರೇಷ್ಠನು.","notes":[],"words":[]},{"id":"n78","n":78,"num":"೭೮","lines":[{"dev":"ॐ यक्षकिन्नरसेविताय नमः","sa":"ಓಂ ಯಕ್ಷಕಿನ್ನರಸೇವಿತಾಯ ನಮಃ","sh":"ಓಂ ಯಕ್ಷಕಿನ್ನರಸೇವಿತಾಯ ನಮಃ","ia":"oṃ yakṣakinnarasevitāya namaḥ"}],"name":"यक्षकिन्नरसेविताय","en":"yakṣakinnarasevita: served by yakṣas and kinnaras.","kn":"ಯಕ್ಷರು, ಕಿನ್ನರರಿಂದ ಸೇವಿಸಲ್ಪಡುವವನು.","notes":[],"words":[{"sa":"ಯಕ್ಷ","sh":"ಯಕ್ಷ","ia":"yakṣa","m":"ಯಕ್ಷ"},{"sa":"ಕಿನ್ನರ","sh":"ಕಿನ್ನರ","ia":"kinnara","m":"ಕಿನ್ನರ"},{"sa":"ಸೇವಿತ","sh":"ಸೇವಿತ","ia":"sevita","m":"ಸೇವಿಸಲ್ಪಟ್ಟ"}],"reading":{"vv":{"sa":"ಯಕ್ಷಕಿನ್ನೆರಸೇವಿತಾಯ","sh":"ಯಕ್ಷಕಿನ್ನೆರಸೇವಿತಾಯ"},"vvdev":"यक्षकिन्नॆरसेविताय","status":"certain","basis":"kinnara; the same short-e conversion error as no. 5."}},{"id":"n79","n":79,"num":"೭೯","lines":[{"dev":"ॐ गङ्गासुताय नमः","sa":"ಓಂ ಗಂಗಾಸುತಾಯ ನಮಃ","sh":"ಓಂ ಗಙ್ಗಾಸುತಾಯ ನಮಃ","ia":"oṃ gaṅgāsutāya namaḥ"}],"name":"गङ्गासुताय","en":"gaṅgāsuta: son of Gaṅgā.","kn":"ಗಂಗೆಯ ಮಗ.","notes":[{"kind":"traditional","text":"In some Purāṇic accounts Gaṅgā is one of Gaṇeśa's two mothers (cf. name 5)."}],"words":[{"sa":"ಗಂಗಾ","sh":"ಗಙ್ಗಾ","ia":"gaṅgā","m":"ಗಂಗೆ"},{"sa":"ಸುತ","sh":"ಸುತ","ia":"suta","m":"ಮಗ"}]},{"id":"n80","n":80,"num":"೮೦","lines":[{"dev":"ॐ गणाधीशाय नमः","sa":"ಓಂ ಗಣಾಧೀಶಾಯ ನಮಃ","sh":"ಓಂ ಗಣಾಧೀಶಾಯ ನಮಃ","ia":"oṃ gaṇādhīśāya namaḥ"}],"name":"गणाधीशाय","en":"gaṇādhīśa: lord of the gaṇas.","kn":"ಗಣಗಳ ಒಡೆಯ.","notes":[],"words":[{"sa":"ಗಣ","sh":"ಗಣ","ia":"gaṇa","m":"ಗಣ"},{"sa":"ಅಧೀಶ","sh":"ಅಧೀಶ","ia":"adhīśa","m":"ಒಡೆಯ"}]},{"id":"n81","n":81,"num":"೮೧","lines":[{"dev":"ॐ गम्भीरनिनदाय नमः","sa":"ಓಂ ಗಂಭೀರನಿನದಾಯ ನಮಃ","sh":"ಓಂ ಗಮ್ಭೀರನಿನದಾಯ ನಮಃ","ia":"oṃ gambhīraninadāya namaḥ"}],"name":"गम्भीरनिनदाय","en":"gambhīraninada: of deep, resounding voice.","kn":"ಗಂಭೀರವಾದ ಧ್ವನಿಯುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಗಂಭೀರ","sh":"ಗಮ್ಭೀರ","ia":"gambhīra","m":"ಗಂಭೀರ"},{"sa":"ನಿನದ","sh":"ನಿನದ","ia":"ninada","m":"ಧ್ವನಿ"}]},{"id":"n82","n":82,"num":"೮೨","lines":[{"dev":"ॐ वटवे नमः","sa":"ಓಂ ವಟವೇ ನಮಃ","sh":"ಓಂ ವಟವೇ ನಮಃ","ia":"oṃ vaṭave namaḥ"}],"name":"वटवे","en":"vaṭu: the boy, the young brahmacārin.","kn":"ವಟು, ಬಾಲ ಬ್ರಹ್ಮಚಾರಿ.","notes":[],"words":[]},{"id":"n83","n":83,"num":"೮೩","lines":[{"dev":"ॐ अभीष्टवरदायिने नमः","sa":"ಓಂ ಅಭೀಷ್ಟವರದಾಯಿನೇ ನಮಃ","sh":"ಓಂ ಅಭೀಷ್ಟವರದಾಯಿನೇ ನಮಃ","ia":"oṃ abhīṣṭavaradāyine namaḥ"}],"name":"अभीष्टवरदायिने","en":"abhīṣṭavaradāyin: giver of the boons one longs for.","kn":"ಬಯಸಿದ ವರಗಳನ್ನು ಕೊಡುವವನು.","notes":[],"words":[{"sa":"ಅಭೀಷ್ಟ","sh":"ಅಭೀಷ್ಟ","ia":"abhīṣṭa","m":"ಬಯಸಿದ"},{"sa":"ವರ","sh":"ವರ","ia":"vara","m":"ವರ"},{"sa":"ದಾಯಿನ್","sh":"ದಾಯಿನ್","ia":"dāyin","m":"ಕೊಡುವವನು"}]},{"id":"n84","n":84,"num":"೮೪","lines":[{"dev":"ॐ ज्योतिषे नमः","sa":"ಓಂ ಜ್ಯೋತಿಷೇ ನಮಃ","sh":"ಓಂ ಜ್ಯೋತಿಷೇ ನಮಃ","ia":"oṃ jyotiṣe namaḥ"}],"name":"ज्योतिषे","en":"jyotis: light itself.","kn":"ಜ್ಯೋತಿಸ್ವರೂಪನು.","notes":[],"words":[]},{"id":"n85","n":85,"num":"೮೫","lines":[{"dev":"ॐ भक्तनिधये नमः","sa":"ಓಂ ಭಕ್ತನಿಧಯೇ ನಮಃ","sh":"ಓಂ ಭಕ್ತನಿಧಯೇ ನಮಃ","ia":"oṃ bhaktanidhaye namaḥ"}],"name":"भक्तनिधये","en":"bhaktanidhi: the treasure of his devotees.","kn":"ಭಕ್ತರ ನಿಧಿ.","notes":[],"words":[{"sa":"ಭಕ್ತ","sh":"ಭಕ್ತ","ia":"bhakta","m":"ಭಕ್ತ"},{"sa":"ನಿಧಿ","sh":"ನಿಧಿ","ia":"nidhi","m":"ನಿಧಿ"}]},{"id":"n86","n":86,"num":"೮೬","lines":[{"dev":"ॐ भावगम्याय नमः","sa":"ಓಂ ಭಾವಗಮ್ಯಾಯ ನಮಃ","sh":"ಓಂ ಭಾವಗಮ್ಯಾಯ ನಮಃ","ia":"oṃ bhāvagamyāya namaḥ"}],"name":"भावगम्याय","en":"bhāvagamya: reached through devotion of the heart.","kn":"ಭಕ್ತಿಭಾವದಿಂದ ತಿಳಿಯಲ್ಪಡುವವನು.","notes":[],"words":[{"sa":"ಭಾವ","sh":"ಭಾವ","ia":"bhāva","m":"ಭಾವ, ಭಕ್ತಿ"},{"sa":"ಗಮ್ಯ","sh":"ಗಮ್ಯ","ia":"gamya","m":"ತಲುಪಲ್ಪಡುವವನು"}]},{"id":"n87","n":87,"num":"೮೭","lines":[{"dev":"ॐ मङ्गलप्रदाय नमः","sa":"ಓಂ ಮಂಗಲಪ್ರದಾಯ ನಮಃ","sh":"ಓಂ ಮಙ್ಗಲಪ್ರದಾಯ ನಮಃ","ia":"oṃ maṅgalapradāya namaḥ"}],"name":"मङ्गलप्रदाय","en":"maṅgalaprada: giver of auspiciousness.","kn":"ಮಂಗಳವನ್ನು ಕೊಡುವವನು.","notes":[],"words":[{"sa":"ಮಂಗಲ","sh":"ಮಙ್ಗಲ","ia":"maṅgala","m":"ಮಂಗಳ"},{"sa":"ಪ್ರದ","sh":"ಪ್ರದ","ia":"prada","m":"ಕೊಡುವವನು"}]},{"id":"n88","n":88,"num":"೮೮","lines":[{"dev":"ॐ अव्यक्ताय नमः","sa":"ಓಂ ಅವ್ಯಕ್ತಾಯ ನಮಃ","sh":"ಓಂ ಅವ್ಯಕ್ತಾಯ ನಮಃ","ia":"oṃ avyaktāya namaḥ"}],"name":"अव्यक्ताय","en":"avyakta: the unmanifest.","kn":"ಅವ್ಯಕ್ತನು; ಇಂದ್ರಿಯಗಳಿಗೆ ಗೋಚರಿಸದವನು.","notes":[],"words":[],"reading":{"vv":{"sa":"ಅವ್ವಕ್ತಾಯ","sh":"ಅವ್ವಕ್ತಾಯ"},"vvdev":"अव्वक्ताय","status":"certain","basis":"avyakta, \"unmanifest\"; व्व for व्य is a typing error."}},{"id":"n89","n":89,"num":"೮೯","lines":[{"dev":"ॐ अप्राकृतपराक्रमाय नमः","sa":"ಓಂ ಅಪ್ರಾಕೃತಪರಾಕ್ರಮಾಯ ನಮಃ","sh":"ಓಂ ಅಪ್ರಾಕೃತಪರಾಕ್ರಮಾಯ ನಮಃ","ia":"oṃ aprākṛtaparākramāya namaḥ"}],"name":"अप्राकृतपराक्रमाय","en":"aprākṛtaparākrama: of more than natural valour.","kn":"ಅಲೌಕಿಕವಾದ ಪರಾಕ್ರಮವುಳ್ಳವನು.","notes":[],"words":[{"sa":"ಅಪ್ರಾಕೃತ","sh":"ಅಪ್ರಾಕೃತ","ia":"aprākṛta","m":"ಅಲೌಕಿಕ"},{"sa":"ಪರಾಕ್ರಮ","sh":"ಪರಾಕ್ರಮ","ia":"parākrama","m":"ಪರಾಕ್ರಮ"}]},{"id":"n90","n":90,"num":"೯೦","lines":[{"dev":"ॐ सत्यधर्मिणे नमः","sa":"ಓಂ ಸತ್ಯಧರ್ಮಿಣೇ ನಮಃ","sh":"ಓಂ ಸತ್ಯಧರ್ಮಿಣೇ ನಮಃ","ia":"oṃ satyadharmiṇe namaḥ"}],"name":"सत्यधर्मिणे","en":"satyadharmin: whose nature is truth.","kn":"ಸತ್ಯವೇ ಧರ್ಮವಾಗಿ ಉಳ್ಳವನು.","notes":[],"words":[{"sa":"ಸತ್ಯ","sh":"ಸತ್ಯ","ia":"satya","m":"ಸತ್ಯ"},{"sa":"ಧರ್ಮಿನ್","sh":"ಧರ್ಮಿನ್","ia":"dharmin","m":"ಧರ್ಮವುಳ್ಳವನು"}]},{"id":"n91","n":91,"num":"೯೧","lines":[{"dev":"ॐ सखये नमः","sa":"ಓಂ ಸಖಯೇ ನಮಃ","sh":"ಓಂ ಸಖಯೇ ನಮಃ","ia":"oṃ sakhaye namaḥ"}],"name":"सखये","en":"sakhi: the friend.","kn":"ಸಖ, ಸ್ನೇಹಿತ.","notes":[],"words":[]},{"id":"n92","n":92,"num":"೯೨","lines":[{"dev":"ॐ सरसाम्बुनिधये नमः","sa":"ಓಂ ಸರಸಾಂಬುನಿಧಯೇ ನಮಃ","sh":"ಓಂ ಸರಸಾಮ್ಬುನಿಧಯೇ ನಮಃ","ia":"oṃ sarasāmbunidhaye namaḥ"}],"name":"सरसाम्बुनिधये","en":"sarasāmbunidhi: an ocean of delight.","kn":"ಆನಂದರಸದ ಸಾಗರ.","notes":[{"kind":"editorial","text":"Literally “ocean (ambunidhi) full of sweetness (sarasa)”; the rendering is interpretive."}],"words":[{"sa":"ಸರಸ","sh":"ಸರಸ","ia":"sarasa","m":"ರಸಭರಿತ"},{"sa":"ಅಂಬುನಿಧಿ","sh":"ಅಮ್ಬುನಿಧಿ","ia":"ambunidhi","m":"ಸಾಗರ"}]},{"id":"n93","n":93,"num":"೯೩","lines":[{"dev":"ॐ महेशाय नमः","sa":"ಓಂ ಮಹೇಶಾಯ ನಮಃ","sh":"ಓಂ ಮಹೇಶಾಯ ನಮಃ","ia":"oṃ maheśāya namaḥ"}],"name":"महेशाय","en":"maheśa: the great Lord.","kn":"ಮಹೇಶ, ಮಹಾ ಒಡೆಯ (ಮಹಾ + ಈಶ).","notes":[],"words":[]},{"id":"n94","n":94,"num":"೯೪","lines":[{"dev":"ॐ दिव्याङ्गाय नमः","sa":"ಓಂ ದಿವ್ಯಾಂಗಾಯ ನಮಃ","sh":"ಓಂ ದಿವ್ಯಾಙ್ಗಾಯ ನಮಃ","ia":"oṃ divyāṅgāya namaḥ"}],"name":"दिव्याङ्गाय","en":"divyāṅga: of divine form.","kn":"ದಿವ್ಯವಾದ ದೇಹವುಳ್ಳವನು.","notes":[],"words":[{"sa":"ದಿವ್ಯ","sh":"ದಿವ್ಯ","ia":"divya","m":"ದಿವ್ಯ"},{"sa":"ಅಂಗ","sh":"ಅಙ್ಗ","ia":"aṅga","m":"ದೇಹ"}]},{"id":"n95","n":95,"num":"೯೫","lines":[{"dev":"ॐ मणिकिङ्किणीमेखलाय नमः","sa":"ಓಂ ಮಣಿಕಿಂಕಿಣೀಮೇಖಲಾಯ ನಮಃ","sh":"ಓಂ ಮಣಿಕಿಙ್ಕಿಣೀಮೇಖಲಾಯ ನಮಃ","ia":"oṃ maṇikiṅkiṇīmekhalāya namaḥ"}],"name":"मणिकिङ्किणीमेखलाय","en":"maṇikiṅkiṇīmekhala: wearing a girdle of jewelled, tinkling bells.","kn":"ರತ್ನದ ಕಿರುಗೆಜ್ಜೆಗಳ ಒಡ್ಯಾಣವನ್ನು ಧರಿಸಿದವನು.","notes":[],"words":[{"sa":"ಮಣಿ","sh":"ಮಣಿ","ia":"maṇi","m":"ರತ್ನ"},{"sa":"ಕಿಂಕಿಣೀ","sh":"ಕಿಙ್ಕಿಣೀ","ia":"kiṅkiṇī","m":"ಕಿರುಗೆಜ್ಜೆ"},{"sa":"ಮೇಖಲ","sh":"ಮೇಖಲ","ia":"mekhala","m":"ಒಡ್ಯಾಣ"}],"reading":{"vv":{"sa":"ಮಣಿಕಿಂಕಿಣೀಮೇಖಾಲಾಯ","sh":"ಮಣಿಕಿಙ್ಕಿಣೀಮೇಖಾಲಾಯ"},"vvdev":"मणिकिंकिणीमेखालाय","status":"certain","basis":"mekhalā, \"girdle\"; long ā in मेखाला is a typing error."}},{"id":"n96","n":96,"num":"೯೬","lines":[{"dev":"ॐ समस्तदेवतामूर्तये नमः","sa":"ಓಂ ಸಮಸ್ತದೇವತಾಮೂರ್ತಯೇ ನಮಃ","sh":"ಓಂ ಸಮಸ್ತದೇವತಾಮೂರ್ತಯೇ ನಮಃ","ia":"oṃ samastadevatāmūrtaye namaḥ"}],"name":"समस्तदेवतामूर्तये","en":"samastadevatāmūrti: the embodiment of all the gods.","kn":"ಎಲ್ಲ ದೇವತೆಗಳ ಮೂರ್ತಿಸ್ವರೂಪನು.","notes":[],"words":[{"sa":"ಸಮಸ್ತ","sh":"ಸಮಸ್ತ","ia":"samasta","m":"ಎಲ್ಲ"},{"sa":"ದೇವತಾ","sh":"ದೇವತಾ","ia":"devatā","m":"ದೇವತೆ"},{"sa":"ಮೂರ್ತಿ","sh":"ಮೂರ್ತಿ","ia":"mūrti","m":"ಮೂರ್ತಿ"}]},{"id":"n97","n":97,"num":"೯೭","lines":[{"dev":"ॐ सहिष्णवे नमः","sa":"ಓಂ ಸಹಿಷ್ಣವೇ ನಮಃ","sh":"ಓಂ ಸಹಿಷ್ಣವೇ ನಮಃ","ia":"oṃ sahiṣṇave namaḥ"}],"name":"सहिष्णवे","en":"sahiṣṇu: the forbearing.","kn":"ಸಹನಶೀಲನು.","notes":[],"words":[]},{"id":"n98","n":98,"num":"೯೮","lines":[{"dev":"ॐ सततोत्थिताय नमः","sa":"ಓಂ ಸತತೋತ್ಥಿತಾಯ ನಮಃ","sh":"ಓಂ ಸತತೋತ್ಥಿತಾಯ ನಮಃ","ia":"oṃ satatotthitāya namaḥ"}],"name":"सततोत्थिताय","en":"satatotthita: ever risen, ever alert.","kn":"ಸದಾ ಎದ್ದು ಎಚ್ಚರವಾಗಿರುವವನು.","notes":[],"words":[{"sa":"ಸತತ","sh":"ಸತತ","ia":"satata","m":"ಸದಾ"},{"sa":"ಉತ್ಥಿತ","sh":"ಉತ್ಥಿತ","ia":"utthita","m":"ಎದ್ದ"}]},{"id":"n99","n":99,"num":"೯೯","lines":[{"dev":"ॐ विघातकारिणे नमः","sa":"ಓಂ ವಿಘಾತಕಾರಿಣೇ ನಮಃ","sh":"ಓಂ ವಿಘಾತಕಾರಿಣೇ ನಮಃ","ia":"oṃ vighātakāriṇe namaḥ"}],"name":"विघातकारिणे","en":"vighātakārin: who strikes down (obstacles and foes).","kn":"ವಿಘ್ನಗಳನ್ನೂ ದುಷ್ಟರನ್ನೂ ನಾಶಮಾಡುವವನು.","notes":[],"words":[{"sa":"ವಿಘಾತ","sh":"ವಿಘಾತ","ia":"vighāta","m":"ನಾಶ"},{"sa":"ಕಾರಿನ್","sh":"ಕಾರಿನ್","ia":"kārin","m":"ಮಾಡುವವನು"}]},{"id":"n100","n":100,"num":"೧೦೦","lines":[{"dev":"ॐ विश्वग्दृशे नमः","sa":"ಓಂ ವಿಶ್ವಗ್ದೃಶೇ ನಮಃ","sh":"ಓಂ ವಿಶ್ವಗ್ದೃಶೇ ನಮಃ","ia":"oṃ viśvagdṛśe namaḥ"}],"name":"विश्वग्दृशे","en":"viśvagdṛś: who sees in every direction.","kn":"ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲೂ ನೋಡುವವನು.","notes":[],"words":[{"sa":"ವಿಶ್ವಕ್","sh":"ವಿಶ್ವಕ್","ia":"viśvak","m":"ಎಲ್ಲ ದಿಕ್ಕುಗಳಲ್ಲಿ"},{"sa":"ದೃಶ್","sh":"ದೃಶ್","ia":"dṛś","m":"ನೋಡುವವನು"}]},{"id":"n101","n":101,"num":"೧೦೧","lines":[{"dev":"ॐ विश्वरक्षाकृते नमः","sa":"ಓಂ ವಿಶ್ವರಕ್ಷಾಕೃತೇ ನಮಃ","sh":"ಓಂ ವಿಶ್ವರಕ್ಷಾಕೃತೇ ನಮಃ","ia":"oṃ viśvarakṣākṛte namaḥ"}],"name":"विश्वरक्षाकृते","en":"viśvarakṣākṛt: protector of the universe.","kn":"ವಿಶ್ವವನ್ನು ರಕ್ಷಿಸುವವನು.","notes":[],"words":[{"sa":"ವಿಶ್ವ","sh":"ವಿಶ್ವ","ia":"viśva","m":"ವಿಶ್ವ"},{"sa":"ರಕ್ಷಾ","sh":"ರಕ್ಷಾ","ia":"rakṣā","m":"ರಕ್ಷಣೆ"},{"sa":"ಕೃತ್","sh":"ಕೃತ್","ia":"kṛt","m":"ಮಾಡುವವನು"}]},{"id":"n102","n":102,"num":"೧೦೨","lines":[{"dev":"ॐ कल्याणगुरवे नमः","sa":"ಓಂ ಕಲ್ಯಾಣಗುರವೇ ನಮಃ","sh":"ಓಂ ಕಲ್ಯಾಣಗುರವೇ ನಮಃ","ia":"oṃ kalyāṇagurave namaḥ"}],"name":"कल्याणगुरवे","en":"kalyāṇaguru: the auspicious teacher.","kn":"ಮಂಗಳಕರನಾದ ಗುರು.","notes":[],"words":[{"sa":"ಕಲ್ಯಾಣ","sh":"ಕಲ್ಯಾಣ","ia":"kalyāṇa","m":"ಮಂಗಳ"},{"sa":"ಗುರು","sh":"ಗುರು","ia":"guru","m":"ಗುರು"}]},{"id":"n103","n":103,"num":"೧೦೩","lines":[{"dev":"ॐ उन्मत्तवेषाय नमः","sa":"ಓಂ ಉನ್ಮತ್ತವೇಷಾಯ ನಮಃ","sh":"ಓಂ ಉನ್ಮತ್ತವೇಷಾಯ ನಮಃ","ia":"oṃ unmattaveṣāya namaḥ"}],"name":"उन्मत्तवेषाय","en":"unmattaveṣa: who appears in the guise of one lost in ecstasy.","kn":"ಮೈಮರೆತ ಉನ್ಮತ್ತನ ವೇಷದಲ್ಲಿರುವವನು.","notes":[{"kind":"editorial","text":"“Unmatta” is also the name of a tantric form of Gaṇapati; the plain sense is given here."}],"words":[{"sa":"ಉನ್ಮತ್ತ","sh":"ಉನ್ಮತ್ತ","ia":"unmatta","m":"ಉನ್ಮತ್ತ, ಮೈಮರೆತ"},{"sa":"ವೇಷ","sh":"ವೇಷ","ia":"veṣa","m":"ವೇಷ"}]},{"id":"n104","n":104,"num":"೧೦೪","lines":[{"dev":"ॐ अपराजिते नमः","sa":"ಓಂ ಅಪರಾಜಿತೇ ನಮಃ","sh":"ಓಂ ಅಪರಾಜಿತೇ ನಮಃ","ia":"oṃ aparājite namaḥ"}],"name":"अपराजिते","en":"aparājit: the unconquered.","kn":"ಸೋಲಿಲ್ಲದವನು.","notes":[],"words":[]},{"id":"n105","n":105,"num":"೧೦೫","lines":[{"dev":"ॐ समस्तजगदाधाराय नमः","sa":"ಓಂ ಸಮಸ್ತಜಗದಾಧಾರಾಯ ನಮಃ","sh":"ಓಂ ಸಮಸ್ತಜಗದಾಧಾರಾಯ ನಮಃ","ia":"oṃ samastajagadādhārāya namaḥ"}],"name":"समस्तजगदाधाराय","en":"samastajagadādhāra: the support of the whole world.","kn":"ಇಡೀ ಜಗತ್ತಿಗೆ ಆಧಾರನಾದವನು.","notes":[],"words":[{"sa":"ಸಮಸ್ತ","sh":"ಸಮಸ್ತ","ia":"samasta","m":"ಇಡೀ"},{"sa":"ಜಗತ್","sh":"ಜಗತ್","ia":"jagat","m":"ಜಗತ್ತು"},{"sa":"ಆಧಾರ","sh":"ಆಧಾರ","ia":"ādhāra","m":"ಆಧಾರ"}]},{"id":"n106","n":106,"num":"೧೦೬","lines":[{"dev":"ॐ सर्वैश्वर्यप्रदाय नमः","sa":"ಓಂ ಸರ್ವೈಶ್ವರ್ಯಪ್ರದಾಯ ನಮಃ","sh":"ಓಂ ಸರ್ವೈಶ್ವರ್ಯಪ್ರದಾಯ ನಮಃ","ia":"oṃ sarvaiśvaryapradāya namaḥ"}],"name":"सर्वैश्वर्यप्रदाय","en":"sarvaiśvaryaprada: giver of all prosperity.","kn":"ಎಲ್ಲ ಐಶ್ವರ್ಯಗಳನ್ನು ಕೊಡುವವನು.","notes":[],"words":[{"sa":"ಸರ್ವ","sh":"ಸರ್ವ","ia":"sarva","m":"ಎಲ್ಲ"},{"sa":"ಐಶ್ವರ್ಯ","sh":"ಐಶ್ವರ್ಯ","ia":"aiśvarya","m":"ಐಶ್ವರ್ಯ"},{"sa":"ಪ್ರದ","sh":"ಪ್ರದ","ia":"prada","m":"ಕೊಡುವವನು"}],"reading":{"vv":{"sa":"ಸರ್ತ್ವೆಶ್ವರ್ಯಪ್ರದಾಯ","sh":"ಸರ್ತ್ವೆಶ್ವರ್ಯಪ್ರದಾಯ"},"vvdev":"सर्त्वॆश्वर्यप्रदाय","status":"certain","basis":"sarva + aiśvarya; the same short-e conversion error as no. 5."}},{"id":"n107","n":107,"num":"೧೦೭","lines":[{"dev":"ॐ आक्रान्तचिदचित्प्रभवे नमः","sa":"ಓಂ ಆಕ್ರಾಂತಚಿದಚಿತ್ಪ್ರಭವೇ ನಮಃ","sh":"ಓಂ ಆಕ್ರಾನ್ತಚಿದಚಿತ್ಪ್ರಭವೇ ನಮಃ","ia":"oṃ ākrāntacidacitprabhave namaḥ"}],"name":"आक्रान्तचिदचित्प्रभवे","en":"ākrāntacidacitprabhu: the Lord who pervades the conscious and the unconscious.","kn":"ಚೇತನ, ಅಚೇತನಗಳೆರಡನ್ನೂ ವ್ಯಾಪಿಸಿರುವ ಪ್ರಭು.","notes":[],"words":[{"sa":"ಆಕ್ರಾಂತ","sh":"ಆಕ್ರಾನ್ತ","ia":"ākrānta","m":"ವ್ಯಾಪಿಸಿದ"},{"sa":"ಚಿತ್","sh":"ಚಿತ್","ia":"cit","m":"ಚೇತನ"},{"sa":"ಅಚಿತ್","sh":"ಅಚಿತ್","ia":"acit","m":"ಅಚೇತನ, ಜಡ"},{"sa":"ಪ್ರಭು","sh":"ಪ್ರಭು","ia":"prabhu","m":"ಪ್ರಭು"}]},{"id":"n108","n":108,"num":"೧೦೮","lines":[{"dev":"ॐ श्रीविघ्नेश्वराय नमः","sa":"ಓಂ ಶ್ರೀವಿಘ್ನೇಶ್ವರಾಯ ನಮಃ","sh":"ಓಂ ಶ್ರೀವಿಘ್ನೇಶ್ವರಾಯ ನಮಃ","ia":"oṃ śrīvighneśvarāya namaḥ"}],"name":"श्रीविघ्नेश्वराय","en":"śrīvighneśvara: the glorious lord of obstacles.","kn":"ಶ್ರೀ ವಿಘ್ನೇಶ್ವರ; ವಿಘ್ನಗಳ ಒಡೆಯ.","notes":[],"words":[{"sa":"ಶ್ರೀ","sh":"ಶ್ರೀ","ia":"śrī","m":"ಶ್ರೀ"},{"sa":"ವಿಘ್ನ","sh":"ವಿಘ್ನ","ia":"vighna","m":"ವಿಘ್ನ"},{"sa":"ಈಶ್ವರ","sh":"ಈಶ್ವರ","ia":"īśvara","m":"ಒಡೆಯ"}]}],"vedic":false},{"id":"ath","title":{"dev":"श्रीगणपत्यथर्वशीर्षम्","sa":"ಶ್ರೀಗಣಪತ್ಯಥರ್ವಶೀರ್ಷಮ್","sh":"ಶ್ರೀಗಣಪತ್ಯಥರ್ವಶೀರ್ಷಮ್","ia":"śrīgaṇapatyatharvaśīrṣam"},"titleParts":[{"dev":"श्रीगणपत्यथर्व","sa":"ಶ್ರೀಗಣಪತ್ಯಥರ್ವ","sh":"ಶ್ರೀಗಣಪತ್ಯಥರ್ವ","ia":"śrīgaṇapatyatharva"},{"dev":"शीर्षम्","sa":"ಶೀರ್ಷಮ್","sh":"ಶೀರ್ಷಮ್","ia":"śīrṣam"}],"en":"Śrī Gaṇapati Atharvaśīrṣa","short":{"sa":"ಗಣಪತಿ ಅಥರ್ವಶೀರ್ಷ","sh":"ಗಣಪತಿ ಅಥರ್ವಶೀರ್ಷ"},"intro":{"en":"The Gaṇapati Atharvaśīrṣa, also called the Gaṇapati Upaniṣad, praises Gaṇapati as Brahman itself. Its shape: an opening peace-chant; §1–6, Gaṇapati as the one Reality; §7, the Gaṇeśa-vidyā that builds his mantra “gaṃ”; §8, his Gāyatrī; §9, a meditation on his form; §10, eight salutations; §11–14, the fruits of recitation; then the closing peace-chants.","kn":"ಗಣಪತಿ ಅಥರ್ವಶೀರ್ಷ (ಗಣಪತಿ ಉಪನಿಷತ್) ಗಣಪತಿಯನ್ನು ಪರಬ್ರಹ್ಮವೆಂದೇ ಸ್ತುತಿಸುತ್ತದೆ. ಅದರ ರಚನೆ: ಆರಂಭದ ಶಾಂತಿಪಾಠ; ೧–೬ ಗಣಪತಿಯೇ ಏಕೈಕ ಪರತತ್ತ್ವ; ೭ “ಗಂ” ಮಂತ್ರವನ್ನು ರೂಪಿಸುವ ಗಣೇಶವಿದ್ಯೆ; ೮ ಗಣೇಶ ಗಾಯತ್ರೀ; ೯ ಗಣಪತಿಯ ರೂಪದ ಧ್ಯಾನ; ೧೦ ಎಂಟು ನಮಸ್ಕಾರಗಳು; ೧೧–೧೪ ಪಠನದ ಫಲ; ಕೊನೆಯಲ್ಲಿ ಶಾಂತಿಮಂತ್ರಗಳು.","words":[],"notes":[{"kind":"editorial","text":"Svara marks follow the accented Mantrapuṣpam edition: ॒ below a syllable is anudātta (low), ॑ above is svarita, ᳚ is the long (dīrgha) svarita. Unmarked syllables are recited at the middle pitch (udātta, or pracaya after a svarita). They are shown in the Kannada and Devanāgarī lines; the IAST line omits them."}],"same":null},"units":[{"id":"aopen-1","key":"open-1","num":null,"n":null,"label":{"dev":"शान्तिपाठः","sa":"ಶಾಂತಿಪಾಠಃ","sh":"ಶಾನ್ತಿಪಾಠಃ","ia":"śāntipāṭhaḥ"},"lines":[{"dev":"ॐ भ॒द्रं कर्णे॑भिः शृणु॒याम॑ देवाः ।","sa":"ಓಂ ಭ॒ದ್ರಂ ಕರ್ಣೇ॑ಭಿಃ ಶೃಣು॒ಯಾಮ॑ ದೇವಾಃ ।","sh":"ಓ-ಮ್ಭ॒ದ್ರ-ಙ್ಕರ್ಣೇ॑ಭಿಃ ಶೃಣು॒ಯಾಮ॑ ದೇವಾಃ ।","ia":"oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ |"},{"dev":"भ॒द्रं प॑श्येमा॒क्षभि॒र्यज॑त्राः ।","sa":"ಭ॒ದ್ರಂ ಪ॑ಶ್ಯೇಮಾ॒ಕ್ಷಭಿ॒ರ್ಯಜ॑ತ್ರಾಃ ।","sh":"ಭ॒ದ್ರ-ಮ್ಪ॑ಶ್ಯೇಮಾ॒ಕ್ಷಭಿ॒ರ್ಯಜ॑ತ್ರಾಃ ।","ia":"bhadraṃ paśyemākṣabhiryajatrāḥ |"},{"dev":"स्थि॒रैरङ्गै᳚स्तुष्टु॒वाꣳ स॑स्त॒नूभिः॑ ।","sa":"ಸ್ಥಿ॒ರೈರಂಗೈ᳚ಸ್ತುಷ್ಟು॒ವಾಗ್ಂ ಸ॑ಸ್ತ॒ನೂಭಿಃ॑ ।","sh":"ಸ್ಥಿ॒ರೈರಙ್ಗೈ᳚ಸ್ತುಷ್ಟು॒ವಾಗ್ಂ ಸ॑ಸ್ತ॒ನೂಭಿಃ॑ ।","ia":"sthirairaṅgaistuṣṭuvāgṃ sastanūbhiḥ |"},{"dev":"व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ।","sa":"ವ್ಯಶೇ॑ಮ ದೇ॒ವಹಿ॑ತಂ॒ ಯದಾಯುಃ॑ ।","sh":"ವ್ಯಶೇ॑ಮ ದೇ॒ವಹಿ॑ತಂ॒ ಯದಾಯುಃ॑ ।","ia":"vyaśema devahitaṃ yadāyuḥ |"}],"en":"O gods, may we hear with our ears what is auspicious; O you who are worthy of worship, may we see with our eyes what is auspicious. With steady limbs and bodies, singing your praise, may we live the full span of life the gods have granted.","kn":"ದೇವತೆಗಳೇ, ನಾವು ಕಿವಿಗಳಿಂದ ಮಂಗಳಕರವಾದುದನ್ನೇ ಕೇಳುವಂತಾಗಲಿ; ಪೂಜ್ಯರೇ, ಕಣ್ಣುಗಳಿಂದ ಮಂಗಳಕರವಾದುದನ್ನೇ ನೋಡುವಂತಾಗಲಿ. ದೃಢವಾದ ಅಂಗಗಳು, ದೇಹಗಳಿಂದ ನಿಮ್ಮನ್ನು ಸ್ತುತಿಸುತ್ತಾ, ದೇವತೆಗಳು ಕರುಣಿಸಿದ ಆಯುಷ್ಯವನ್ನು ಪೂರ್ಣವಾಗಿ ಅನುಭವಿಸುವಂತಾಗಲಿ.","notes":[{"kind":"traditional","text":"This verse and the next are from the Ṛgveda (1.89.8 and 1.89.6), a hymn to all the gods; together they are the peace-chant of the Upaniṣads of the Atharvaveda."},{"kind":"editorial","text":"tuṣṭuvāꣳsaḥ: ꣳ (ಗ್ಂ in Kannada) is how the Taittirīya recitation tradition writes this anusvāra before s; it is read “guṃ”."}],"same":null,"words":[{"sa":"ಭದ್ರಂ","sh":"ಭದ್ರಮ್","ia":"bhadram","m":"ಮಂಗಳಕರವಾದುದನ್ನು"},{"sa":"ಕರ್ಣೇಭಿಃ","sh":"ಕರ್ಣೇಭಿಃ","ia":"karṇebhiḥ","m":"ಕಿವಿಗಳಿಂದ"},{"sa":"ಶೃಣುಯಾಮ","sh":"ಶೃಣುಯಾಮ","ia":"śṛṇuyāma","m":"ಕೇಳುವಂತಾಗಲಿ"},{"sa":"ದೇವಾಃ","sh":"ದೇವಾಃ","ia":"devāḥ","m":"ದೇವತೆಗಳೇ"},{"sa":"ಪಶ್ಯೇಮ","sh":"ಪಶ್ಯೇಮ","ia":"paśyema","m":"ನೋಡುವಂತಾಗಲಿ"},{"sa":"ಅಕ್ಷಭಿಃ","sh":"ಅಕ್ಷಭಿಃ","ia":"akṣabhiḥ","m":"ಕಣ್ಣುಗಳಿಂದ"},{"sa":"ಯಜತ್ರಾಃ","sh":"ಯಜತ್ರಾಃ","ia":"yajatrāḥ","m":"ಪೂಜ್ಯರೇ"},{"sa":"ಸ್ಥಿರೈಃ","sh":"ಸ್ಥಿರೈಃ","ia":"sthiraiḥ","m":"ದೃಢವಾದ"},{"sa":"ಅಂಗೈಃ","sh":"ಅಙ್ಗೈಃ","ia":"aṅgaiḥ","m":"ಅಂಗಗಳಿಂದ"},{"sa":"ತುಷ್ಟುವಾಂಸಃ","sh":"ತುಷ್ಟುವಾಂಸಃ","ia":"tuṣṭuvāṃsaḥ","m":"ಸ್ತುತಿಸುತ್ತಾ"},{"sa":"ತನೂಭಿಃ","sh":"ತನೂಭಿಃ","ia":"tanūbhiḥ","m":"ದೇಹಗಳಿಂದ"},{"sa":"ವ್ಯಶೇಮ","sh":"ವ್ಯಶೇಮ","ia":"vyaśema","m":"ಅನುಭವಿಸುವಂತಾಗಲಿ"},{"sa":"ದೇವಹಿತಂ","sh":"ದೇವಹಿತಮ್","ia":"devahitam","m":"ದೇವತೆಗಳು ಕರುಣಿಸಿದ"},{"sa":"ಆಯುಃ","sh":"ಆಯುಃ","ia":"āyuḥ","m":"ಆಯುಷ್ಯ"}]},{"id":"aopen-2","key":"open-2","num":null,"n":null,"label":{"dev":"शान्तिपाठः","sa":"ಶಾಂತಿಪಾಠಃ","sh":"ಶಾನ್ತಿಪಾಠಃ","ia":"śāntipāṭhaḥ"},"lines":[{"dev":"स्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನ॒ ಇಂದ್ರೋ॑ ವೃ॒ದ್ಧಶ್ರ॑ವಾಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನ॒ ಇನ್ದ್ರೋ॑ ವೃ॒ದ್ಧಶ್ರ॑ವಾಃ ।","ia":"svasti na indro vṛddhaśravāḥ |"},{"dev":"स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನಃ॑ ಪೂ॒ಷಾ ವಿ॒ಶ್ವವೇ॑ದಾಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನಃ॑ ಪೂ॒ಷಾ ವಿ॒ಶ್ವವೇ॑ದಾಃ ।","ia":"svasti naḥ pūṣā viśvavedāḥ |"},{"dev":"स्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನ॒ಸ್ತಾರ್ಕ್ಷ್ಯೋ॒ ಅರಿ॑ಷ್ಟನೇಮಿಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನ॒ಸ್ತಾರ್ಕ್ಷ್ಯೋ॒ ಅರಿ॑ಷ್ಟನೇಮಿಃ ।","ia":"svasti nastārkṣyo ariṣṭanemiḥ |"},{"dev":"स्व॒स्ति नो॒ बृह॒स्पति॑र्दधातु ॥","sa":"ಸ್ವ॒ಸ್ತಿ ನೋ॒ ಬೃಹ॒ಸ್ಪತಿ॑ರ್ದಧಾತು ॥","sh":"ಸ್ವ॒ಸ್ತಿ ನೋ॒ ಬೃಹ॒ಸ್ಪತಿ॑ರ್ದಧಾತು ॥","ia":"svasti no bṛhaspatirdadhātu ||"},{"dev":"ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥","sa":"ಓಂ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॑ ॥","sh":"ಓಂ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॑ ॥","ia":"oṃ śāntiḥ śāntiḥ śāntiḥ ||"}],"en":"May Indra of great renown grant us well-being; may Pūṣan, who knows all, grant us well-being; may Tārkṣya, whose wheel-rim is never harmed, grant us well-being; may Bṛhaspati grant us well-being. Om, peace, peace, peace.","kn":"ಮಹಾಕೀರ್ತಿಯುಳ್ಳ ಇಂದ್ರನು ನಮಗೆ ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಎಲ್ಲವನ್ನೂ ಬಲ್ಲ ಪೂಷನು ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಅರಿಷ್ಟನೇಮಿಯಾದ ತಾರ್ಕ್ಷ್ಯನು (ಗರುಡನು) ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಬೃಹಸ್ಪತಿಯು ನಮಗೆ ಕ್ಷೇಮವನ್ನು ಕರುಣಿಸಲಿ. ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.","notes":[{"kind":"traditional","text":"Peace is said three times, traditionally for the three kinds of affliction: from oneself, from other beings, and from the powers of nature (ādhyātmika, ādhibhautika, ādhidaivika)."}],"same":null,"words":[{"sa":"ಸ್ವಸ್ತಿ","sh":"ಸ್ವಸ್ತಿ","ia":"svasti","m":"ಕ್ಷೇಮ, ಮಂಗಳ"},{"sa":"ಇಂದ್ರಃ","sh":"ಇನ್ದ್ರಃ","ia":"indraḥ","m":"ಇಂದ್ರ"},{"sa":"ವೃದ್ಧಶ್ರವಾಃ","sh":"ವೃದ್ಧಶ್ರವಾಃ","ia":"vṛddhaśravāḥ","m":"ಮಹಾಕೀರ್ತಿಯುಳ್ಳವನು"},{"sa":"ನಃ","sh":"ನಃ","ia":"naḥ","m":"ನಮಗೆ"},{"sa":"ಪೂಷಾ","sh":"ಪೂಷಾ","ia":"pūṣā","m":"ಪೂಷಾ, ಪೋಷಿಸುವ ದೇವತೆ"},{"sa":"ವಿಶ್ವವೇದಾಃ","sh":"ವಿಶ್ವವೇದಾಃ","ia":"viśvavedāḥ","m":"ಎಲ್ಲವನ್ನೂ ಬಲ್ಲವನು"},{"sa":"ತಾರ್ಕ್ಷ್ಯಃ","sh":"ತಾರ್ಕ್ಷ್ಯಃ","ia":"tārkṣyaḥ","m":"ತಾರ್ಕ್ಷ್ಯ (ಗರುಡ)"},{"sa":"ಅರಿಷ್ಟನೇಮಿಃ","sh":"ಅರಿಷ್ಟನೇಮಿಃ","ia":"ariṣṭanemiḥ","m":"ಚಕ್ರದ ಅಂಚಿಗೆ ಹಾನಿಯಿಲ್ಲದವನು"},{"sa":"ಬೃಹಸ್ಪತಿಃ","sh":"ಬೃಹಸ್ಪತಿಃ","ia":"bṛhaspatiḥ","m":"ಬೃಹಸ್ಪತಿ"},{"sa":"ದಧಾತು","sh":"ದಧಾತು","ia":"dadhātu","m":"ಕರುಣಿಸಲಿ"},{"sa":"ಶಾಂತಿಃ","sh":"ಶಾನ್ತಿಃ","ia":"śāntiḥ","m":"ಶಾಂತಿ"}]},{"id":"a1","key":"1","num":"೧","n":1,"label":null,"lines":[{"dev":"ॐ नम॑स्ते ग॒णप॑तये ।","sa":"ಓಂ ನಮ॑ಸ್ತೇ ಗ॒ಣಪ॑ತಯೇ ।","sh":"ಓ-ನ್ನಮ॑ಸ್ತೇ ಗ॒ಣಪ॑ತಯೇ ।","ia":"oṃ namaste gaṇapataye |"},{"dev":"त्वमे॒व प्र॒त्यक्षं॒ तत्त्व॑मसि ।","sa":"ತ್ವಮೇ॒ವ ಪ್ರ॒ತ್ಯಕ್ಷಂ॒ ತತ್ತ್ವ॑ಮಸಿ ।","sh":"ತ್ವಮೇ॒ವ ಪ್ರ॒ತ್ಯಕ್ಷ॒-ನ್ತತ್ತ್ವ॑ಮಸಿ ।","ia":"tvameva pratyakṣaṃ tattvamasi |"},{"dev":"त्वमे॒व के॒वलं॒ कर्ता॑ऽसि ।","sa":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲಂ॒ ಕರ್ತಾ॑ಽಸಿ ।","sh":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲ॒-ಙ್ಕರ್ತಾ॑ಽಸಿ ।","ia":"tvameva kevalaṃ kartā'si |"},{"dev":"त्वमे॒व के॒वलं॒ धर्ता॑ऽसि ।","sa":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲಂ॒ ಧರ್ತಾ॑ಽಸಿ ।","sh":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲ॒-ನ್ಧರ್ತಾ॑ಽಸಿ ।","ia":"tvameva kevalaṃ dhartā'si |"},{"dev":"त्वमे॒व के॒वलं॒ हर्ता॑ऽसि ।","sa":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲಂ॒ ಹರ್ತಾ॑ಽಸಿ ।","sh":"ತ್ವಮೇ॒ವ ಕೇ॒ವಲಂ॒ ಹರ್ತಾ॑ಽಸಿ ।","ia":"tvameva kevalaṃ hartā'si |"},{"dev":"त्वमेव सर्वं खल्विदं॑ ब्रह्मा॒सि ।","sa":"ತ್ವಮೇವ ಸರ್ವಂ ಖಲ್ವಿದಂ॑ ಬ್ರಹ್ಮಾ॒ಸಿ ।","sh":"ತ್ವಮೇವ ಸರ್ವ-ಙ್ಖಲ್ವಿದ॑-ಮ್ಬ್ರಹ್ಮಾ॒ಸಿ ।","ia":"tvameva sarvaṃ khalvidaṃ brahmāsi |"},{"dev":"त्वं साक्षादात्मा॑ऽसि नि॒त्यम् ॥ १ ॥","sa":"ತ್ವಂ ಸಾಕ್ಷಾದಾತ್ಮಾ॑ಽಸಿ ನಿ॒ತ್ಯಮ್ ॥ ೧ ॥","sh":"ತ್ವಂ ಸಾಕ್ಷಾದಾತ್ಮಾ॑ಽಸಿ ನಿ॒ತ್ಯಮ್ ॥ ೧ ॥","ia":"tvaṃ sākṣādātmā'si nityam || 1 ||"}],"en":"Om, salutation to you, Gaṇapati. You alone are the Reality made visible. You alone are the creator, you alone the sustainer, you alone the destroyer. You alone are all this, truly Brahman. You are, plainly, the eternal Self.","kn":"ಓಂ, ಗಣಪತಿಯೇ, ನಿನಗೆ ನಮಸ್ಕಾರ. ಕಣ್ಣಿಗೆ ಕಾಣುವ ಪರತತ್ತ್ವವು ನೀನೇ. ಸೃಷ್ಟಿಸುವವನೂ ನೀನೇ, ಧರಿಸಿ ಪಾಲಿಸುವವನೂ ನೀನೇ, ಸಂಹರಿಸುವವನೂ ನೀನೇ. ಈ ಎಲ್ಲವೂ ನಿಶ್ಚಯವಾಗಿ ಬ್ರಹ್ಮವಾದ ನೀನೇ. ನೇರವಾಗಿ ನಿತ್ಯವಾದ ಆತ್ಮವೇ ನೀನು.","notes":[{"kind":"editorial","text":"“Tattvam asi” echoes the Chāndogya Upaniṣad's “tat tvam asi” (you are That, 6.8.7), and “sarvaṃ khalv idaṃ brahma” is Chāndogya 3.14.1. The Atharvaśīrṣa gathers both great sayings and says them to Gaṇapati."}],"same":null,"words":[{"sa":"ನಮಸ್ತೇ","sh":"ನಮಸ್ತೇ","ia":"namaste","m":"ನಿನಗೆ ನಮಸ್ಕಾರ"},{"sa":"ಗಣಪತಯೇ","sh":"ಗಣಪತಯೇ","ia":"gaṇapataye","m":"ಗಣಪತಿಗೆ"},{"sa":"ತ್ವಂ ಏವ","sh":"ತ್ವಮ್ ಏವ","ia":"tvam eva","m":"ನೀನೇ"},{"sa":"ಪ್ರತ್ಯಕ್ಷಂ","sh":"ಪ್ರತ್ಯಕ್ಷಮ್","ia":"pratyakṣam","m":"ಕಣ್ಣಿಗೆ ಕಾಣುವ"},{"sa":"ತತ್ತ್ವಂ","sh":"ತತ್ತ್ವಮ್","ia":"tattvam","m":"ಪರತತ್ತ್ವ"},{"sa":"ಅಸಿ","sh":"ಅಸಿ","ia":"asi","m":"ಆಗಿರುವೆ"},{"sa":"ಕೇವಲಂ","sh":"ಕೇವಲಮ್","ia":"kevalam","m":"ಏಕಮಾತ್ರವಾಗಿ"},{"sa":"ಕರ್ತಾ","sh":"ಕರ್ತಾ","ia":"kartā","m":"ಸೃಷ್ಟಿಸುವವನು"},{"sa":"ಧರ್ತಾ","sh":"ಧರ್ತಾ","ia":"dhartā","m":"ಧರಿಸಿ ಪಾಲಿಸುವವನು"},{"sa":"ಹರ್ತಾ","sh":"ಹರ್ತಾ","ia":"hartā","m":"ಸಂಹರಿಸುವವನು"},{"sa":"ಸರ್ವಂ","sh":"ಸರ್ವಮ್","ia":"sarvam","m":"ಎಲ್ಲವೂ"},{"sa":"ಖಲು","sh":"ಖಲು","ia":"khalu","m":"ನಿಶ್ಚಯವಾಗಿ"},{"sa":"ಇದಂ","sh":"ಇದಮ್","ia":"idam","m":"ಇದು (ಈ ಜಗತ್ತು)"},{"sa":"ಬ್ರಹ್ಮ","sh":"ಬ್ರಹ್ಮ","ia":"brahma","m":"ಬ್ರಹ್ಮ"},{"sa":"ಸಾಕ್ಷಾತ್","sh":"ಸಾಕ್ಷಾತ್","ia":"sākṣāt","m":"ನೇರವಾಗಿ"},{"sa":"ಆತ್ಮಾ","sh":"ಆತ್ಮಾ","ia":"ātmā","m":"ಆತ್ಮ"},{"sa":"ನಿತ್ಯಂ","sh":"ನಿತ್ಯಮ್","ia":"nityam","m":"ನಿತ್ಯ"}]},{"id":"a2","key":"2","num":"೨","n":2,"label":null,"lines":[{"dev":"ऋ॑तं व॒च्मि । स॑त्यं व॒च्मि ॥ २ ॥","sa":"ಋ॑ತಂ ವ॒ಚ್ಮಿ । ಸ॑ತ್ಯಂ ವ॒ಚ್ಮಿ ॥ ೨ ॥","sh":"ಋ॑ತಂ ವ॒ಚ್ಮಿ । ಸ॑ತ್ಯಂ ವ॒ಚ್ಮಿ ॥ ೨ ॥","ia":"ṛtaṃ vacmi | satyaṃ vacmi || 2 ||"}],"en":"I speak what is right; I speak what is true.","kn":"ಋತವನ್ನು ನುಡಿಯುತ್ತೇನೆ; ಸತ್ಯವನ್ನು ನುಡಿಯುತ್ತೇನೆ.","notes":[{"kind":"editorial","text":"ṛta is the right order of things; satya is truth as it is lived and spoken. The Taittirīya Upaniṣad's opening peace-chant makes the same twin promise (“ṛtaṃ vadiṣyāmi, satyaṃ vadiṣyāmi”)."}],"same":null,"words":[{"sa":"ಋತಂ","sh":"ಋತಮ್","ia":"ṛtam","m":"ಋತ (ವಿಶ್ವನಿಯಮ, ಧರ್ಮ)"},{"sa":"ವಚ್ಮಿ","sh":"ವಚ್ಮಿ","ia":"vacmi","m":"ನುಡಿಯುತ್ತೇನೆ"},{"sa":"ಸತ್ಯಂ","sh":"ಸತ್ಯಮ್","ia":"satyam","m":"ಸತ್ಯ"}]},{"id":"a3","key":"3","num":"೩","n":3,"label":null,"lines":[{"dev":"अ॒व त्वं॒ माम् । अव॑ व॒क्तारम्᳚ ।","sa":"ಅ॒ವ ತ್ವಂ॒ ಮಾಮ್ । ಅವ॑ ವ॒ಕ್ತಾರಮ್᳚ ।","sh":"ಅ॒ವ ತ್ವ॒-ಮ್ಮಾಮ್ । ಅವ॑ ವ॒ಕ್ತಾರಮ್᳚ ।","ia":"ava tvaṃ mām | ava vaktāram |"},{"dev":"अव॑ श्रो॒तारम्᳚ । अव॑ दा॒तारम्᳚ । अव॑ धा॒तारम्᳚ ।","sa":"ಅವ॑ ಶ್ರೋ॒ತಾರಮ್᳚ । ಅವ॑ ದಾ॒ತಾರಮ್᳚ । ಅವ॑ ಧಾ॒ತಾರಮ್᳚ ।","sh":"ಅವ॑ ಶ್ರೋ॒ತಾರಮ್᳚ । ಅವ॑ ದಾ॒ತಾರಮ್᳚ । ಅವ॑ ಧಾ॒ತಾರಮ್᳚ ।","ia":"ava śrotāram | ava dātāram | ava dhātāram |"},{"dev":"अवानूचानम॑व शि॒ष्यम् । अव॑ प॒श्चात्ता᳚त् ।","sa":"ಅವಾನೂಚಾನಮ॑ವ ಶಿ॒ಷ್ಯಮ್ । ಅವ॑ ಪ॒ಶ್ಚಾತ್ತಾ᳚ತ್ ।","sh":"ಅವಾನೂಚಾನಮ॑ವ ಶಿ॒ಷ್ಯಮ್ । ಅವ॑ ಪ॒ಶ್ಚಾತ್ತಾ᳚ತ್ ।","ia":"avānūcānamava śiṣyam | ava paścāttāt |"},{"dev":"अव॑ पु॒रस्ता᳚त् । अवोत्त॒रात्ता᳚त् ।","sa":"ಅವ॑ ಪು॒ರಸ್ತಾ᳚ತ್ । ಅವೋತ್ತ॒ರಾತ್ತಾ᳚ತ್ ।","sh":"ಅವ॑ ಪು॒ರಸ್ತಾ᳚ತ್ । ಅವೋತ್ತ॒ರಾತ್ತಾ᳚ತ್ ।","ia":"ava purastāt | avottarāttāt |"},{"dev":"अव॑ दक्षि॒णात्ता᳚त् । अव॑ चो॒र्ध्वात्ता᳚त् ।","sa":"ಅವ॑ ದಕ್ಷಿ॒ಣಾತ್ತಾ᳚ತ್ । ಅವ॑ ಚೋ॒ರ್ಧ್ವಾತ್ತಾ᳚ತ್ ।","sh":"ಅವ॑ ದಕ್ಷಿ॒ಣಾತ್ತಾ᳚ತ್ । ಅವ॑ ಚೋ॒ರ್ಧ್ವಾತ್ತಾ᳚ತ್ ।","ia":"ava dakṣiṇāttāt | ava cordhvāttāt |"},{"dev":"अवाध॒रात्ता᳚त् । सर्वतो मां पाहि पाहि॑ सम॒न्तात् ॥ ३ ॥","sa":"ಅವಾಧ॒ರಾತ್ತಾ᳚ತ್ । ಸರ್ವತೋ ಮಾಂ ಪಾಹಿ ಪಾಹಿ॑ ಸಮಂ॒ತಾತ್ ॥ ೩ ॥","sh":"ಅವಾಧ॒ರಾತ್ತಾ᳚ತ್ । ಸರ್ವತೋ ಮಾ-ಮ್ಪಾಹಿ ಪಾಹಿ॑ ಸಮ॒ನ್ತಾತ್ ॥ ೩ ॥","ia":"avādharāttāt | sarvato māṃ pāhi pāhi samantāt || 3 ||"}],"en":"Protect me. Protect the one who speaks (this teaching), the one who hears it, the one who gives it, the one who holds it; protect the learned teacher and the disciple. Protect from the west, from the east, from the north, from the south, from above and from below. Protect, protect me from every side, all around.","kn":"ನನ್ನನ್ನು ರಕ್ಷಿಸು. (ಈ ವಿದ್ಯೆಯನ್ನು) ಹೇಳುವವನನ್ನು, ಕೇಳುವವನನ್ನು, ಕೊಡುವವನನ್ನು, ಧರಿಸುವವನನ್ನು ರಕ್ಷಿಸು; ವೇದವನ್ನು ಬಲ್ಲ ಗುರುವನ್ನೂ ಶಿಷ್ಯನನ್ನೂ ರಕ್ಷಿಸು. ಪಶ್ಚಿಮದಿಂದ, ಪೂರ್ವದಿಂದ, ಉತ್ತರದಿಂದ, ದಕ್ಷಿಣದಿಂದ, ಮೇಲಿನಿಂದ, ಕೆಳಗಿನಿಂದ ರಕ್ಷಿಸು. ಎಲ್ಲ ಕಡೆಯಿಂದಲೂ ಸುತ್ತಲೂ ನನ್ನನ್ನು ಕಾಪಾಡು, ಕಾಪಾಡು.","notes":[{"kind":"editorial","text":"The directions are named as one faces east: in front is east, behind is west."}],"same":null,"words":[{"sa":"ಅವ","sh":"ಅವ","ia":"ava","m":"ರಕ್ಷಿಸು"},{"sa":"ಮಾಂ","sh":"ಮಾಮ್","ia":"mām","m":"ನನ್ನನ್ನು"},{"sa":"ವಕ್ತಾರಂ","sh":"ವಕ್ತಾರಮ್","ia":"vaktāram","m":"ಹೇಳುವವನನ್ನು"},{"sa":"ಶ್ರೋತಾರಂ","sh":"ಶ್ರೋತಾರಮ್","ia":"śrotāram","m":"ಕೇಳುವವನನ್ನು"},{"sa":"ದಾತಾರಂ","sh":"ದಾತಾರಮ್","ia":"dātāram","m":"ಕೊಡುವವನನ್ನು"},{"sa":"ಧಾತಾರಂ","sh":"ಧಾತಾರಮ್","ia":"dhātāram","m":"ಧರಿಸುವವನನ್ನು"},{"sa":"ಅನೂಚಾನಂ","sh":"ಅನೂಚಾನಮ್","ia":"anūcānam","m":"ವೇದವನ್ನು ಬಲ್ಲ ಗುರುವನ್ನು"},{"sa":"ಶಿಷ್ಯಂ","sh":"ಶಿಷ್ಯಮ್","ia":"śiṣyam","m":"ಶಿಷ್ಯನನ್ನು"},{"sa":"ಪಶ್ಚಾತ್ತಾತ್","sh":"ಪಶ್ಚಾತ್ತಾತ್","ia":"paścāttāt","m":"ಪಶ್ಚಿಮದಿಂದ (ಹಿಂದಿನಿಂದ)"},{"sa":"ಪುರಸ್ತಾತ್","sh":"ಪುರಸ್ತಾತ್","ia":"purastāt","m":"ಪೂರ್ವದಿಂದ (ಮುಂದಿನಿಂದ)"},{"sa":"ಉತ್ತರಾತ್ತಾತ್","sh":"ಉತ್ತರಾತ್ತಾತ್","ia":"uttarāttāt","m":"ಉತ್ತರದಿಂದ"},{"sa":"ದಕ್ಷಿಣಾತ್ತಾತ್","sh":"ದಕ್ಷಿಣಾತ್ತಾತ್","ia":"dakṣiṇāttāt","m":"ದಕ್ಷಿಣದಿಂದ"},{"sa":"ಊರ್ಧ್ವಾತ್ತಾತ್","sh":"ಊರ್ಧ್ವಾತ್ತಾತ್","ia":"ūrdhvāttāt","m":"ಮೇಲಿನಿಂದ"},{"sa":"ಅಧರಾತ್ತಾತ್","sh":"ಅಧರಾತ್ತಾತ್","ia":"adharāttāt","m":"ಕೆಳಗಿನಿಂದ"},{"sa":"ಸರ್ವತಃ","sh":"ಸರ್ವತಃ","ia":"sarvataḥ","m":"ಎಲ್ಲ ಕಡೆಯಿಂದ"},{"sa":"ಪಾಹಿ","sh":"ಪಾಹಿ","ia":"pāhi","m":"ಕಾಪಾಡು"},{"sa":"ಸಮಂತಾತ್","sh":"ಸಮನ್ತಾತ್","ia":"samantāt","m":"ಸುತ್ತಲೂ"}]},{"id":"a4","key":"4","num":"೪","n":4,"label":null,"lines":[{"dev":"त्वं वाङ्मय॑स्त्वं चिन्म॒यः ।","sa":"ತ್ವಂ ವಾಙ್ಮಯ॑ಸ್ತ್ವಂ ಚಿನ್ಮ॒ಯಃ ।","sh":"ತ್ವಂ ವಾಙ್ಮಯ॑ಸ್ತ್ವ-ಞ್ಚಿನ್ಮ॒ಯಃ ।","ia":"tvaṃ vāṅmayastvaṃ cinmayaḥ |"},{"dev":"त्वमानन्दमय॑स्त्वं ब्रह्म॒मयः ।","sa":"ತ್ವಮಾನಂದಮಯ॑ಸ್ತ್ವಂ ಬ್ರಹ್ಮ॒ಮಯಃ ।","sh":"ತ್ವಮಾನನ್ದಮಯ॑ಸ್ತ್ವ-ಮ್ಬ್ರಹ್ಮ॒ಮಯಃ ।","ia":"tvamānandamayastvaṃ brahmamayaḥ |"},{"dev":"त्वं सच्चिदानन्दाऽद्वि॑तीयो॒ऽसि ।","sa":"ತ್ವಂ ಸಚ್ಚಿದಾನಂದಾಽದ್ವಿ॑ತೀಯೋ॒ಽಸಿ ।","sh":"ತ್ವಂ ಸಚ್ಚಿದಾನನ್ದಾಽದ್ವಿ॑ತೀಯೋ॒ಽಸಿ ।","ia":"tvaṃ saccidānandā'dvitīyo'si |"},{"dev":"त्वं प्र॒त्यक्षं॒ ब्रह्मा॑सि ।","sa":"ತ್ವಂ ಪ್ರ॒ತ್ಯಕ್ಷಂ॒ ಬ್ರಹ್ಮಾ॑ಸಿ ।","sh":"ತ್ವ-ಮ್ಪ್ರ॒ತ್ಯಕ್ಷ॒-ಮ್ಬ್ರಹ್ಮಾ॑ಸಿ ।","ia":"tvaṃ pratyakṣaṃ brahmāsi |"},{"dev":"त्वं ज्ञानमयो विज्ञान॑मयो॒ऽसि ॥ ४ ॥","sa":"ತ್ವಂ ಜ್ಞಾನಮಯೋ ವಿಜ್ಞಾನ॑ಮಯೋ॒ಽಸಿ ॥ ೪ ॥","sh":"ತ್ವ-ಞ್ಜ್ಞಾನಮಯೋ ವಿಜ್ಞಾನ॑ಮಯೋ॒ಽಸಿ ॥ ೪ ॥","ia":"tvaṃ jñānamayo vijñānamayo'si || 4 ||"}],"en":"You are made of speech, you are made of consciousness. You are made of bliss, you are made of Brahman. You are being, consciousness and bliss, without a second. You are Brahman made visible. You are made of knowledge and of wisdom.","kn":"ನೀನು ವಾಕ್ಸ್ವರೂಪನು, ಚೈತನ್ಯಸ್ವರೂಪನು. ಆನಂದಸ್ವರೂಪನು, ಬ್ರಹ್ಮಸ್ವರೂಪನು. ಎರಡನೆಯದಿಲ್ಲದ ಸಚ್ಚಿದಾನಂದನು ನೀನು. ಕಣ್ಣಿಗೆ ಕಾಣುವ ಬ್ರಹ್ಮವೇ ನೀನು. ಜ್ಞಾನಮಯನೂ ವಿಜ್ಞಾನಮಯನೂ ನೀನೇ.","notes":[{"kind":"editorial","text":"“-maya” (consisting of) recalls the Taittirīya Upaniṣad's sheaths of the self, up to the vijñānamaya and ānandamaya; here every layer is Gaṇapati."}],"same":null,"words":[{"sa":"ವಾಙ್ಮಯಃ","sh":"ವಾಙ್ಮಯಃ","ia":"vāṅmayaḥ","m":"ವಾಕ್ಸ್ವರೂಪ"},{"sa":"ಚಿನ್ಮಯಃ","sh":"ಚಿನ್ಮಯಃ","ia":"cinmayaḥ","m":"ಚೈತನ್ಯಸ್ವರೂಪ"},{"sa":"ಆನಂದಮಯಃ","sh":"ಆನನ್ದಮಯಃ","ia":"ānandamayaḥ","m":"ಆನಂದಸ್ವರೂಪ"},{"sa":"ಬ್ರಹ್ಮಮಯಃ","sh":"ಬ್ರಹ್ಮಮಯಃ","ia":"brahmamayaḥ","m":"ಬ್ರಹ್ಮಸ್ವರೂಪ"},{"sa":"ಸಚ್ಚಿದಾನಂದ","sh":"ಸಚ್ಚಿದಾನನ್ದ","ia":"saccidānanda","m":"ಸತ್-ಚಿತ್-ಆನಂದ"},{"sa":"ಅದ್ವಿತೀಯಃ","sh":"ಅದ್ವಿತೀಯಃ","ia":"advitīyaḥ","m":"ಎರಡನೆಯದಿಲ್ಲದವನು"},{"sa":"ಪ್ರತ್ಯಕ್ಷಂ","sh":"ಪ್ರತ್ಯಕ್ಷಮ್","ia":"pratyakṣam","m":"ಕಣ್ಣಿಗೆ ಕಾಣುವ"},{"sa":"ಜ್ಞಾನಮಯಃ","sh":"ಜ್ಞಾನಮಯಃ","ia":"jñānamayaḥ","m":"ಜ್ಞಾನಮಯ"},{"sa":"ವಿಜ್ಞಾನಮಯಃ","sh":"ವಿಜ್ಞಾನಮಯಃ","ia":"vijñānamayaḥ","m":"ವಿಜ್ಞಾನಮಯ"}]},{"id":"a5","key":"5","num":"೫","n":5,"label":null,"lines":[{"dev":"सर्वं जगदिदं त्व॑त्तो जा॒यते ।","sa":"ಸರ್ವಂ ಜಗದಿದಂ ತ್ವ॑ತ್ತೋ ಜಾ॒ಯತೇ ।","sh":"ಸರ್ವ-ಞ್ಜಗದಿದ-ನ್ತ್ವ॑ತ್ತೋ ಜಾ॒ಯತೇ ।","ia":"sarvaṃ jagadidaṃ tvatto jāyate |"},{"dev":"सर्वं जगदिदं त्व॑त्तस्ति॒ष्ठति ।","sa":"ಸರ್ವಂ ಜಗದಿದಂ ತ್ವ॑ತ್ತಸ್ತಿ॒ಷ್ಠತಿ ।","sh":"ಸರ್ವ-ಞ್ಜಗದಿದ-ನ್ತ್ವ॑ತ್ತಸ್ತಿ॒ಷ್ಠತಿ ।","ia":"sarvaṃ jagadidaṃ tvattastiṣṭhati |"},{"dev":"सर्वं जगदिदं त्वयि ल॑यमेष्य॒ति ।","sa":"ಸರ್ವಂ ಜಗದಿದಂ ತ್ವಯಿ ಲ॑ಯಮೇಷ್ಯ॒ತಿ ।","sh":"ಸರ್ವ-ಞ್ಜಗದಿದ-ನ್ತ್ವಯಿ ಲ॑ಯಮೇಷ್ಯ॒ತಿ ।","ia":"sarvaṃ jagadidaṃ tvayi layameṣyati |"},{"dev":"सर्वं जगदिदं त्वयि॑ प्रत्ये॒ति ।","sa":"ಸರ್ವಂ ಜಗದಿದಂ ತ್ವಯಿ॑ ಪ್ರತ್ಯೇ॒ತಿ ।","sh":"ಸರ್ವ-ಞ್ಜಗದಿದ-ನ್ತ್ವಯಿ॑ ಪ್ರತ್ಯೇ॒ತಿ ।","ia":"sarvaṃ jagadidaṃ tvayi pratyeti |"},{"dev":"त्वं भूमिरापोऽनलोऽनि॑लो न॒भः ।","sa":"ತ್ವಂ ಭೂಮಿರಾಪೋಽನಲೋಽನಿ॑ಲೋ ನ॒ಭಃ ।","sh":"ತ್ವ-ಮ್ಭೂಮಿರಾಪೋಽನಲೋಽನಿ॑ಲೋ ನ॒ಭಃ ।","ia":"tvaṃ bhūmirāpo'nalo'nilo nabhaḥ |"},{"dev":"त्वं चत्वारि वा᳚क्पदा॒नि ॥ ५ ॥","sa":"ತ್ವಂ ಚತ್ವಾರಿ ವಾ᳚ಕ್ಪದಾ॒ನಿ ॥ ೫ ॥","sh":"ತ್ವ-ಞ್ಚತ್ವಾರಿ ವಾ᳚ಕ್ಪದಾ॒ನಿ ॥ ೫ ॥","ia":"tvaṃ catvāri vākpadāni || 5 ||"}],"en":"This whole world arises from you; this whole world stands in you; this whole world will dissolve into you; this whole world returns to you. You are earth, water, fire, air and space. You are the four measures of speech.","kn":"ಈ ಇಡೀ ಜಗತ್ತು ನಿನ್ನಿಂದಲೇ ಹುಟ್ಟುತ್ತದೆ; ನಿನ್ನಲ್ಲೇ ನೆಲೆಸಿದೆ; ನಿನ್ನಲ್ಲೇ ಲಯ ಹೊಂದುತ್ತದೆ; ನಿನ್ನಲ್ಲೇ ಮರಳಿ ಸೇರುತ್ತದೆ. ಭೂಮಿ, ನೀರು, ಅಗ್ನಿ, ವಾಯು, ಆಕಾಶಗಳು ನೀನೇ. ವಾಕ್ಕಿನ ನಾಲ್ಕು ಹಂತಗಳೂ ನೀನೇ.","notes":[{"kind":"traditional","text":"“Four measures of speech” recalls Ṛgveda 1.164.45 (catvāri vāk parimitā padāni); later tradition names them parā, paśyantī, madhyamā and vaikharī, from the unspoken source to the spoken word."}],"same":null,"words":[{"sa":"ಸರ್ವಂ","sh":"ಸರ್ವಮ್","ia":"sarvam","m":"ಇಡೀ"},{"sa":"ಜಗತ್","sh":"ಜಗತ್","ia":"jagat","m":"ಜಗತ್ತು"},{"sa":"ಇದಂ","sh":"ಇದಮ್","ia":"idam","m":"ಈ"},{"sa":"ತ್ವತ್ತಃ","sh":"ತ್ವತ್ತಃ","ia":"tvattaḥ","m":"ನಿನ್ನಿಂದ"},{"sa":"ಜಾಯತೇ","sh":"ಜಾಯತೇ","ia":"jāyate","m":"ಹುಟ್ಟುತ್ತದೆ"},{"sa":"ತಿಷ್ಠತಿ","sh":"ತಿಷ್ಠತಿ","ia":"tiṣṭhati","m":"ನೆಲೆಸಿದೆ"},{"sa":"ತ್ವಯಿ","sh":"ತ್ವಯಿ","ia":"tvayi","m":"ನಿನ್ನಲ್ಲಿ"},{"sa":"ಲಯಂ","sh":"ಲಯಮ್","ia":"layam","m":"ಲಯವನ್ನು"},{"sa":"ಏಷ್ಯತಿ","sh":"ಏಷ್ಯತಿ","ia":"eṣyati","m":"ಹೊಂದುತ್ತದೆ"},{"sa":"ಪ್ರತ್ಯೇತಿ","sh":"ಪ್ರತ್ಯೇತಿ","ia":"pratyeti","m":"ಮರಳಿ ಸೇರುತ್ತದೆ"},{"sa":"ಭೂಮಿಃ","sh":"ಭೂಮಿಃ","ia":"bhūmiḥ","m":"ಭೂಮಿ"},{"sa":"ಆಪಃ","sh":"ಆಪಃ","ia":"āpaḥ","m":"ನೀರು"},{"sa":"ಅನಲಃ","sh":"ಅನಲಃ","ia":"analaḥ","m":"ಅಗ್ನಿ"},{"sa":"ಅನಿಲಃ","sh":"ಅನಿಲಃ","ia":"anilaḥ","m":"ವಾಯು"},{"sa":"ನಭಃ","sh":"ನಭಃ","ia":"nabhaḥ","m":"ಆಕಾಶ"},{"sa":"ಚತ್ವಾರಿ","sh":"ಚತ್ವಾರಿ","ia":"catvāri","m":"ನಾಲ್ಕು"},{"sa":"ವಾಕ್ಪದಾನಿ","sh":"ವಾಕ್ಪದಾನಿ","ia":"vākpadāni","m":"ವಾಕ್ಕಿನ ಹಂತಗಳು"}]},{"id":"a6","key":"6","num":"೬","n":6,"label":null,"lines":[{"dev":"त्वं गु॒णत्र॑याती॒तः । त्वं अवस्थात्र॑याती॒तः ।","sa":"ತ್ವಂ ಗು॒ಣತ್ರ॑ಯಾತೀ॒ತಃ । ತ್ವಂ ಅವಸ್ಥಾತ್ರ॑ಯಾತೀ॒ತಃ ।","sh":"ತ್ವ-ಙ್ಗು॒ಣತ್ರ॑ಯಾತೀ॒ತಃ । ತ್ವಂ ಅವಸ್ಥಾತ್ರ॑ಯಾತೀ॒ತಃ ।","ia":"tvaṃ guṇatrayātītaḥ | tvaṃ avasthātrayātītaḥ |"},{"dev":"त्वं दे॒हत्र॑याती॒तः । त्वं का॒लत्र॑याती॒तः ।","sa":"ತ್ವಂ ದೇ॒ಹತ್ರ॑ಯಾತೀ॒ತಃ । ತ್ವಂ ಕಾ॒ಲತ್ರ॑ಯಾತೀ॒ತಃ ।","sh":"ತ್ವ-ನ್ದೇ॒ಹತ್ರ॑ಯಾತೀ॒ತಃ । ತ್ವ-ಙ್ಕಾ॒ಲತ್ರ॑ಯಾತೀ॒ತಃ ।","ia":"tvaṃ dehatrayātītaḥ | tvaṃ kālatrayātītaḥ |"},{"dev":"त्वं मूलाधारस्थितो॑ऽसि नि॒त्यम् । त्वं शक्तित्र॑यात्म॒कः ।","sa":"ತ್ವಂ ಮೂಲಾಧಾರಸ್ಥಿತೋ॑ಽಸಿ ನಿ॒ತ್ಯಮ್ । ತ್ವಂ ಶಕ್ತಿತ್ರ॑ಯಾತ್ಮ॒ಕಃ ।","sh":"ತ್ವ-ಮ್ಮೂಲಾಧಾರಸ್ಥಿತೋ॑ಽಸಿ ನಿ॒ತ್ಯಮ್ । ತ್ವಂ ಶಕ್ತಿತ್ರ॑ಯಾತ್ಮ॒ಕಃ ।","ia":"tvaṃ mūlādhārasthito'si nityam | tvaṃ śaktitrayātmakaḥ |"},{"dev":"त्वां योगिनो ध्याय॑न्ति नि॒त्यम् ।","sa":"ತ್ವಾಂ ಯೋಗಿನೋ ಧ್ಯಾಯಂ॑ತಿ ನಿ॒ತ್ಯಮ್ ।","sh":"ತ್ವಾಂ ಯೋಗಿನೋ ಧ್ಯಾಯ॑ನ್ತಿ ನಿ॒ತ್ಯಮ್ ।","ia":"tvāṃ yogino dhyāyanti nityam |"},{"dev":"त्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म॒ भूर्भुवः॒ स्वरोम् ॥ ६ ॥","sa":"ತ್ವಂ ಬ್ರಹ್ಮಾ ತ್ವಂ ವಿಷ್ಣುಸ್ತ್ವಂ ರುದ್ರಸ್ತ್ವಮಿಂದ್ರಸ್ತ್ವಮಗ್ನಿಸ್ತ್ವಂ ವಾಯುಸ್ತ್ವಂ ಸೂರ್ಯಸ್ತ್ವಂ ಚಂದ್ರಮಾಸ್ತ್ವಂ ಬ್ರಹ್ಮ॒ ಭೂರ್ಭುವಃ॒ ಸ್ವರೋಮ್ ॥ ೬ ॥","sh":"ತ್ವ-ಮ್ಬ್ರಹ್ಮಾ ತ್ವಂ ವಿಷ್ಣುಸ್ತ್ವಂ ರುದ್ರಸ್ತ್ವಮಿನ್ದ್ರಸ್ತ್ವಮಗ್ನಿಸ್ತ್ವಂ ವಾಯುಸ್ತ್ವಂ ಸೂರ್ಯಸ್ತ್ವ-ಞ್ಚನ್ದ್ರಮಾಸ್ತ್ವ-ಮ್ಬ್ರಹ್ಮ॒ ಭೂರ್ಭುವಃ॒ ಸ್ವರೋಮ್ ॥ ೬ ॥","ia":"tvaṃ brahmā tvaṃ viṣṇustvaṃ rudrastvamindrastvamagnistvaṃ vāyustvaṃ sūryastvaṃ candramāstvaṃ brahma bhūrbhuvaḥ svarom || 6 ||"}],"en":"You are beyond the three guṇas; beyond the three states of waking, dream and deep sleep; beyond the three bodies; beyond the three times. You dwell always in the mūlādhāra. You are the essence of the three powers. Yogis meditate on you always. You are Brahmā, you are Viṣṇu, you are Rudra, you are Indra, you are Agni, you are Vāyu, you are Sūrya, you are Candra; you are Brahman, the worlds bhūḥ, bhuvaḥ, svaḥ, and Om.","kn":"ನೀನು ಮೂರು ಗುಣಗಳನ್ನು ಮೀರಿದವನು; ಜಾಗ್ರತ್, ಸ್ವಪ್ನ, ಸುಷುಪ್ತಿ ಎಂಬ ಮೂರು ಅವಸ್ಥೆಗಳನ್ನು ಮೀರಿದವನು; ಮೂರು ದೇಹಗಳನ್ನು ಮೀರಿದವನು; ಮೂರು ಕಾಲಗಳನ್ನು ಮೀರಿದವನು. ನಿತ್ಯವೂ ಮೂಲಾಧಾರದಲ್ಲಿ ನೆಲೆಸಿರುವವನು. ಮೂರು ಶಕ್ತಿಗಳ ಸ್ವರೂಪನು. ಯೋಗಿಗಳು ನಿನ್ನನ್ನು ನಿತ್ಯವೂ ಧ್ಯಾನಿಸುತ್ತಾರೆ. ನೀನೇ ಬ್ರಹ್ಮ, ವಿಷ್ಣು, ರುದ್ರ, ಇಂದ್ರ, ಅಗ್ನಿ, ವಾಯು, ಸೂರ್ಯ, ಚಂದ್ರ; ನೀನೇ ಪರಬ್ರಹ್ಮ, ಭೂಃ ಭುವಃ ಸ್ವಃ ಎಂಬ ಲೋಕಗಳು, ಓಂಕಾರ.","notes":[{"kind":"traditional","text":"The three bodies are commonly explained as the gross, the subtle and the causal; the three powers as will, knowledge and action (icchā, jñāna, kriyā)."},{"kind":"traditional","text":"The mūlādhāra is the lowest of the subtle centres in yoga, at the base of the spine; the tradition places Gaṇapati there as the guardian of the beginning."}],"same":null,"words":[{"sa":"ಗುಣತ್ರಯಾತೀತಃ","sh":"ಗುಣತ್ರಯಾತೀತಃ","ia":"guṇatrayātītaḥ","m":"ಮೂರು ಗುಣಗಳನ್ನು ಮೀರಿದವನು"},{"sa":"ಅವಸ್ಥಾತ್ರಯ","sh":"ಅವಸ್ಥಾತ್ರಯ","ia":"avasthātraya","m":"ಮೂರು ಅವಸ್ಥೆಗಳು"},{"sa":"ದೇಹತ್ರಯ","sh":"ದೇಹತ್ರಯ","ia":"dehatraya","m":"ಮೂರು ದೇಹಗಳು"},{"sa":"ಕಾಲತ್ರಯ","sh":"ಕಾಲತ್ರಯ","ia":"kālatraya","m":"ಮೂರು ಕಾಲಗಳು"},{"sa":"ಮೂಲಾಧಾರ","sh":"ಮೂಲಾಧಾರ","ia":"mūlādhāra","m":"ಮೂಲಾಧಾರ ಚಕ್ರ"},{"sa":"ಸ್ಥಿತಃ","sh":"ಸ್ಥಿತಃ","ia":"sthitaḥ","m":"ನೆಲೆಸಿದವನು"},{"sa":"ಶಕ್ತಿತ್ರಯಾತ್ಮಕಃ","sh":"ಶಕ್ತಿತ್ರಯಾತ್ಮಕಃ","ia":"śaktitrayātmakaḥ","m":"ಮೂರು ಶಕ್ತಿಗಳ ಸ್ವರೂಪ"},{"sa":"ಯೋಗಿನಃ","sh":"ಯೋಗಿನಃ","ia":"yoginaḥ","m":"ಯೋಗಿಗಳು"},{"sa":"ಧ್ಯಾಯಂತಿ","sh":"ಧ್ಯಾಯನ್ತಿ","ia":"dhyāyanti","m":"ಧ್ಯಾನಿಸುತ್ತಾರೆ"},{"sa":"ಭೂರ್ಭುವಃ","sh":"ಭೂರ್ಭುವಃ","ia":"bhūrbhuvaḥ","m":"ಭೂಃ, ಭುವಃ (ಲೋಕಗಳು)"},{"sa":"ಸ್ವರ್","sh":"ಸ್ವರ್","ia":"svar","m":"ಸ್ವಃ (ಸ್ವರ್ಗಲೋಕ)"}]},{"id":"a7","key":"7","num":"೭","n":7,"label":null,"lines":[{"dev":"ग॒णादिं᳚ पूर्व॑मुच्चा॒र्य॒ व॒र्णादिं᳚स्तदन॒न्तरम् ।","sa":"ಗ॒ಣಾದಿಂ᳚ ಪೂರ್ವ॑ಮುಚ್ಚಾ॒ರ್ಯ॒ ವ॒ರ್ಣಾದಿಂ᳚ಸ್ತದನಂ॒ತರಮ್ ।","sh":"ಗ॒ಣಾದಿ᳚-ಮ್ಪೂರ್ವ॑ಮುಚ್ಚಾ॒ರ್ಯ॒ ವ॒ರ್ಣಾದಿಂ᳚ಸ್ತದನ॒ನ್ತರಮ್ ।","ia":"gaṇādiṃ pūrvamuccārya varṇādiṃstadanantaram |"},{"dev":"अनुस्वारः प॑रत॒रः । अर्धे᳚न्दुल॒सितम् ।","sa":"ಅನುಸ್ವಾರಃ ಪ॑ರತ॒ರಃ । ಅರ್ಧೇಂ᳚ದುಲ॒ಸಿತಮ್ ।","sh":"ಅನುಸ್ವಾರಃ ಪ॑ರತ॒ರಃ । ಅರ್ಧೇ᳚ನ್ದುಲ॒ಸಿತಮ್ ।","ia":"anusvāraḥ parataraḥ | ardhendulasitam |"},{"dev":"तारे॑ण ऋ॒द्धम् । एतत्तव मनु॑स्वरू॒पम् ।","sa":"ತಾರೇ॑ಣ ಋ॒ದ್ಧಮ್ । ಏತತ್ತವ ಮನು॑ಸ್ವರೂ॒ಪಮ್ ।","sh":"ತಾರೇ॑ಣ ಋ॒ದ್ಧಮ್ । ಏತತ್ತವ ಮನು॑ಸ್ವರೂ॒ಪಮ್ ।","ia":"tāreṇa ṛddham | etattava manusvarūpam |"},{"dev":"गकारः पू᳚र्वरू॒पम् । अकारो मध्य॑मरू॒पम् ।","sa":"ಗಕಾರಃ ಪೂ᳚ರ್ವರೂ॒ಪಮ್ । ಅಕಾರೋ ಮಧ್ಯ॑ಮರೂ॒ಪಮ್ ।","sh":"ಗಕಾರಃ ಪೂ᳚ರ್ವರೂ॒ಪಮ್ । ಅಕಾರೋ ಮಧ್ಯ॑ಮರೂ॒ಪಮ್ ।","ia":"gakāraḥ pūrvarūpam | akāro madhyamarūpam |"},{"dev":"अनुस्वारश्चा᳚न्त्यरू॒पम् । बिन्दुरुत्त॑ररू॒पम् ।","sa":"ಅನುಸ್ವಾರಶ್ಚಾಂ᳚ತ್ಯರೂ॒ಪಮ್ । ಬಿಂದುರುತ್ತ॑ರರೂ॒ಪಮ್ ।","sh":"ಅನುಸ್ವಾರಶ್ಚಾ᳚ನ್ತ್ಯರೂ॒ಪಮ್ । ಬಿನ್ದುರುತ್ತ॑ರರೂ॒ಪಮ್ ।","ia":"anusvāraścāntyarūpam | binduruttararūpam |"},{"dev":"नादः॑ सन्धा॒नम् । सꣳहि॑ता स॒न्धिः ।","sa":"ನಾದಃ॑ ಸಂಧಾ॒ನಮ್ । ಸಗ್ಂಹಿ॑ತಾ ಸಂ॒ಧಿಃ ।","sh":"ನಾದಃ॑ ಸನ್ಧಾ॒ನಮ್ । ಸಗ್ಂಹಿ॑ತಾ ಸ॒ನ್ಧಿಃ ।","ia":"nādaḥ sandhānam | sagṃhitā sandhiḥ |"},{"dev":"सैषा गणे॑शवि॒द्या । गण॑क ऋ॒षिः ।","sa":"ಸೈಷಾ ಗಣೇ॑ಶವಿ॒ದ್ಯಾ । ಗಣ॑ಕ ಋ॒ಷಿಃ ।","sh":"ಸೈಷಾ ಗಣೇ॑ಶವಿ॒ದ್ಯಾ । ಗಣ॑ಕ ಋ॒ಷಿಃ ।","ia":"saiṣā gaṇeśavidyā | gaṇaka ṛṣiḥ |"},{"dev":"निचृद्गाय॑त्रीच्छ॒न्दः । गणपति॑र्देव॒ता ।","sa":"ನಿಚೃದ್ಗಾಯ॑ತ್ರೀಚ್ಛಂ॒ದಃ । ಗಣಪತಿ॑ರ್ದೇವ॒ತಾ ।","sh":"ನಿಚೃದ್ಗಾಯ॑ತ್ರೀಚ್ಛ॒ನ್ದಃ । ಗಣಪತಿ॑ರ್ದೇವ॒ತಾ ।","ia":"nicṛdgāyatrīcchandaḥ | gaṇapatirdevatā |"},{"dev":"ॐ गं ग॒णप॑तये नमः ॥ ७ ॥","sa":"ಓಂ ಗಂ ಗ॒ಣಪ॑ತಯೇ ನಮಃ ॥ ೭ ॥","sh":"ಓ-ಙ್ಗ-ಙ್ಗ॒ಣಪ॑ತಯೇ ನಮಃ ॥ ೭ ॥","ia":"oṃ gaṃ gaṇapataye namaḥ || 7 ||"}],"en":"First utter the first sound of “gaṇa” (g), then the first of the letters (a); after that the anusvāra, made radiant by the half-moon, and joined to the tāra (Om). This is the form of your mantra. “G” is its first form, “a” its middle form, the anusvāra its last form, the bindu its upper form; nāda is the joining, saṃhitā the junction. This is the Gaṇeśa-vidyā. Its seer is Gaṇaka, its metre nicṛd-gāyatrī, its deity Gaṇapati. Oṃ gaṃ gaṇapataye namaḥ.","kn":"ಮೊದಲು “ಗಣ” ಶಬ್ದದ ಮೊದಲ ಅಕ್ಷರವನ್ನು (ಗ್), ಅನಂತರ ಅಕ್ಷರಗಳಲ್ಲಿ ಮೊದಲನೆಯದನ್ನು (ಅ) ಉಚ್ಚರಿಸಿ; ಅದರ ನಂತರ ಅನುಸ್ವಾರ, ಅದು ಅರ್ಧಚಂದ್ರದಿಂದ ಶೋಭಿಸುತ್ತದೆ; ಓಂಕಾರದೊಡನೆ ಕೂಡಿಸಬೇಕು. ಇದೇ ನಿನ್ನ ಮಂತ್ರದ ಸ್ವರೂಪ. ಗಕಾರ ಮೊದಲ ರೂಪ, ಅಕಾರ ನಡುವಿನ ರೂಪ, ಅನುಸ್ವಾರ ಕೊನೆಯ ರೂಪ, ಬಿಂದು ಮೇಲಿನ ರೂಪ; ನಾದವೇ ಜೋಡಣೆ, ಸಂಹಿತೆಯೇ ಸಂಧಿ. ಇದೇ ಗಣೇಶವಿದ್ಯೆ. ಇದರ ಋಷಿ ಗಣಕ, ಛಂದಸ್ಸು ನಿಚೃದ್ಗಾಯತ್ರೀ, ದೇವತೆ ಗಣಪತಿ. ಓಂ ಗಂ ಗಣಪತಯೇ ನಮಃ.","notes":[{"kind":"editorial","text":"The section spells out the seed-mantra “gaṃ”: g (from gaṇa) + a (the first letter) + the closing nasal, crowned with the moon-shaped nāda and the bindu, preceded by Om. “Manu” here means mantra."},{"kind":"editorial","text":"The mantra names its own seer, metre and deity, as every Vedic mantra is introduced in ritual use."}],"same":null,"words":[{"sa":"ಗಣಾದಿಂ","sh":"ಗಣಾದಿಮ್","ia":"gaṇādim","m":"“ಗಣ”ದ ಮೊದಲ ಅಕ್ಷರ"},{"sa":"ಪೂರ್ವಂ","sh":"ಪೂರ್ವಮ್","ia":"pūrvam","m":"ಮೊದಲು"},{"sa":"ಉಚ್ಚಾರ್ಯ","sh":"ಉಚ್ಚಾರ್ಯ","ia":"uccārya","m":"ಉಚ್ಚರಿಸಿ"},{"sa":"ವರ್ಣಾದಿಂಸ್","sh":"ವರ್ಣಾದಿಂಸ್","ia":"varṇādiṃs","m":"ಅಕ್ಷರಗಳಲ್ಲಿ ಮೊದಲನೆಯದು"},{"sa":"ತದನಂತರಂ","sh":"ತದನನ್ತರಮ್","ia":"tadanantaram","m":"ಅದರ ನಂತರ"},{"sa":"ಅನುಸ್ವಾರಃ","sh":"ಅನುಸ್ವಾರಃ","ia":"anusvāraḥ","m":"ಅನುಸ್ವಾರ"},{"sa":"ಪರತರ","sh":"ಪರತರ","ia":"paratara","m":"ಅದರ ಮುಂದೆ"},{"sa":"ಅರ್ಧೇಂದುಲಸಿತಂ","sh":"ಅರ್ಧೇನ್ದುಲಸಿತಮ್","ia":"ardhendulasitam","m":"ಅರ್ಧಚಂದ್ರದಿಂದ ಶೋಭಿಸುವ"},{"sa":"ತಾರೇಣ","sh":"ತಾರೇಣ","ia":"tāreṇa","m":"ಓಂಕಾರದೊಡನೆ"},{"sa":"ಋದ್ಧಂ","sh":"ಋದ್ಧಮ್","ia":"ṛddham","m":"ಕೂಡಿದ"},{"sa":"ಮನುಸ್ವರೂಪಂ","sh":"ಮನುಸ್ವರೂಪಮ್","ia":"manusvarūpam","m":"ಮಂತ್ರದ ಸ್ವರೂಪ"},{"sa":"ಗಕಾರಃ","sh":"ಗಕಾರಃ","ia":"gakāraḥ","m":"ಗಕಾರ"},{"sa":"ಪೂರ್ವರೂಪಂ","sh":"ಪೂರ್ವರೂಪಮ್","ia":"pūrvarūpam","m":"ಮೊದಲ ರೂಪ"},{"sa":"ಅಕಾರಃ","sh":"ಅಕಾರಃ","ia":"akāraḥ","m":"ಅಕಾರ"},{"sa":"ಮಧ್ಯಮರೂಪಂ","sh":"ಮಧ್ಯಮರೂಪಮ್","ia":"madhyamarūpam","m":"ನಡುವಿನ ರೂಪ"},{"sa":"ಅಂತ್ಯರೂಪಂ","sh":"ಅನ್ತ್ಯರೂಪಮ್","ia":"antyarūpam","m":"ಕೊನೆಯ ರೂಪ"},{"sa":"ಬಿಂದುಃ","sh":"ಬಿನ್ದುಃ","ia":"binduḥ","m":"ಬಿಂದು"},{"sa":"ಉತ್ತರರೂಪಂ","sh":"ಉತ್ತರರೂಪಮ್","ia":"uttararūpam","m":"ಮೇಲಿನ ರೂಪ"},{"sa":"ನಾದಃ","sh":"ನಾದಃ","ia":"nādaḥ","m":"ನಾದ"},{"sa":"ಸಂಧಾನಂ","sh":"ಸನ್ಧಾನಮ್","ia":"sandhānam","m":"ಜೋಡಣೆ"},{"sa":"ಸಂಹಿತಾ","sh":"ಸಂಹಿತಾ","ia":"saṃhitā","m":"ಸಂಹಿತೆ (ಒಟ್ಟುಗೂಡಿಕೆ)"},{"sa":"ಸಂಧಿಃ","sh":"ಸನ್ಧಿಃ","ia":"sandhiḥ","m":"ಸಂಧಿ"},{"sa":"ಗಣೇಶವಿದ್ಯಾ","sh":"ಗಣೇಶವಿದ್ಯಾ","ia":"gaṇeśavidyā","m":"ಗಣೇಶವಿದ್ಯೆ"},{"sa":"ಋಷಿಃ","sh":"ಋಷಿಃ","ia":"ṛṣiḥ","m":"ಋಷಿ"},{"sa":"ನಿಚೃದ್ಗಾಯತ್ರೀ","sh":"ನಿಚೃದ್ಗಾಯತ್ರೀ","ia":"nicṛdgāyatrī","m":"ನಿಚೃದ್ಗಾಯತ್ರೀ ಛಂದಸ್ಸು"},{"sa":"ದೇವತಾ","sh":"ದೇವತಾ","ia":"devatā","m":"ದೇವತೆ"}]},{"id":"a8","key":"8","num":"೮","n":8,"label":null,"lines":[{"dev":"एकद॒न्ताय॑ वि॒द्महे॑ वक्रतु॒ण्डाय॑ धीमहि ।","sa":"ಏಕದಂ॒ತಾಯ॑ ವಿ॒ದ್ಮಹೇ॑ ವಕ್ರತುಂ॒ಡಾಯ॑ ಧೀಮಹಿ ।","sh":"ಏಕದ॒ನ್ತಾಯ॑ ವಿ॒ದ್ಮಹೇ॑ ವಕ್ರತು॒ಣ್ಡಾಯ॑ ಧೀಮಹಿ ।","ia":"ekadantāya vidmahe vakratuṇḍāya dhīmahi |"},{"dev":"तन्नो॑ दन्तिः प्रचो॒दया᳚त् ॥ ८ ॥","sa":"ತನ್ನೋ॑ ದಂತಿಃ ಪ್ರಚೋ॒ದಯಾ᳚ತ್ ॥ ೮ ॥","sh":"ತನ್ನೋ॑ ದನ್ತಿಃ ಪ್ರಚೋ॒ದಯಾ᳚ತ್ ॥ ೮ ॥","ia":"tanno dantiḥ pracodayāt || 8 ||"}],"en":"May we know the one-tusked; may we meditate on him whose trunk is curved; may that Tusker inspire us.","kn":"ಏಕದಂತನನ್ನು ತಿಳಿಯೋಣ; ವಕ್ರತುಂಡನನ್ನು ಧ್ಯಾನಿಸೋಣ; ಆ ದಂತಿಯು ನಮ್ಮನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.","notes":[{"kind":"editorial","text":"This is the Gaṇeśa-Gāyatrī, built on the pattern of the Sāvitrī (Ṛgveda 3.62.10, “tat savitur vareṇyam…”), as the Gāyatrīs of many deities are."}],"same":null,"words":[{"sa":"ಏಕದಂತಾಯ","sh":"ಏಕದನ್ತಾಯ","ia":"ekadantāya","m":"ಏಕದಂತನಿಗಾಗಿ"},{"sa":"ವಿದ್ಮಹೇ","sh":"ವಿದ್ಮಹೇ","ia":"vidmahe","m":"ತಿಳಿಯೋಣ"},{"sa":"ವಕ್ರತುಂಡಾಯ","sh":"ವಕ್ರತುಣ್ಡಾಯ","ia":"vakratuṇḍāya","m":"ವಕ್ರತುಂಡನಿಗಾಗಿ"},{"sa":"ಧೀಮಹಿ","sh":"ಧೀಮಹಿ","ia":"dhīmahi","m":"ಧ್ಯಾನಿಸೋಣ"},{"sa":"ತನ್ನಃ","sh":"ತನ್ನಃ","ia":"tannaḥ","m":"ಅವನು ನಮ್ಮನ್ನು"},{"sa":"ದಂತಿಃ","sh":"ದನ್ತಿಃ","ia":"dantiḥ","m":"ದಂತಿ (ದಂತವುಳ್ಳವನು)"},{"sa":"ಪ್ರಚೋದಯಾತ್","sh":"ಪ್ರಚೋದಯಾತ್","ia":"pracodayāt","m":"ಪ್ರೇರೇಪಿಸಲಿ"}]},{"id":"a9","key":"9","num":"೯","n":9,"label":null,"lines":[{"dev":"एकद॒न्तं च॑तुर्ह॒स्तं॒ पा॒शम॑ङ्कुश॒धारि॑णम् ।","sa":"ಏಕದಂ॒ತಂ ಚ॑ತುರ್ಹ॒ಸ್ತಂ॒ ಪಾ॒ಶಮಂ॑ಕುಶ॒ಧಾರಿ॑ಣಮ್ ।","sh":"ಏಕದ॒ನ್ತ-ಞ್ಚ॑ತುರ್ಹ॒ಸ್ತ॒-ಮ್ಪಾ॒ಶಮ॑ಙ್ಕುಶ॒ಧಾರಿ॑ಣಮ್ ।","ia":"ekadantaṃ caturhastaṃ pāśamaṅkuśadhāriṇam |"},{"dev":"रदं॑ च॒ वर॑दं ह॒स्तै॒र्बि॒भ्राणं॑ मूष॒कध्व॑जम् ।","sa":"ರದಂ॑ ಚ॒ ವರ॑ದಂ ಹ॒ಸ್ತೈ॒ರ್ಬಿ॒ಭ್ರಾಣಂ॑ ಮೂಷ॒ಕಧ್ವ॑ಜಮ್ ।","sh":"ರದ॑-ಞ್ಚ॒ ವರ॑ದಂ ಹ॒ಸ್ತೈ॒ರ್ಬಿ॒ಭ್ರಾಣ॑-ಮ್ಮೂಷ॒ಕಧ್ವ॑ಜಮ್ ।","ia":"radaṃ ca varadaṃ hastairbibhrāṇaṃ mūṣakadhvajam |"},{"dev":"रक्तं॑ ल॒म्बोद॑रं शू॒र्प॒क॒र्णकं॑ रक्त॒वास॑सम् ।","sa":"ರಕ್ತಂ॑ ಲಂ॒ಬೋದ॑ರಂ ಶೂ॒ರ್ಪ॒ಕ॒ರ್ಣಕಂ॑ ರಕ್ತ॒ವಾಸ॑ಸಮ್ ।","sh":"ರಕ್ತಂ॑ ಲ॒ಮ್ಬೋದ॑ರಂ ಶೂ॒ರ್ಪ॒ಕ॒ರ್ಣಕಂ॑ ರಕ್ತ॒ವಾಸ॑ಸಮ್ ।","ia":"raktaṃ lambodaraṃ śūrpakarṇakaṃ raktavāsasam |"},{"dev":"रक्त॑ग॒न्धानु॑लिप्ता॒ङ्गं॒ र॒क्तपु॑ष्पैः सु॒पूजि॑तम् ।","sa":"ರಕ್ತ॑ಗಂ॒ಧಾನು॑ಲಿಪ್ತಾಂ॒ಗಂ॒ ರ॒ಕ್ತಪು॑ಷ್ಪೈಃ ಸು॒ಪೂಜಿ॑ತಮ್ ।","sh":"ರಕ್ತ॑ಗ॒ನ್ಧಾನು॑ಲಿಪ್ತಾ॒ಙ್ಗಂ॒ ರ॒ಕ್ತಪು॑ಷ್ಪೈಃ ಸು॒ಪೂಜಿ॑ತಮ್ ।","ia":"raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam |"},{"dev":"भक्ता॑नु॒कम्पि॑नं दे॒वं॒ ज॒गत्का॑रण॒मच्यु॑तम् ।","sa":"ಭಕ್ತಾ॑ನು॒ಕಂಪಿ॑ನಂ ದೇ॒ವಂ॒ ಜ॒ಗತ್ಕಾ॑ರಣ॒ಮಚ್ಯು॑ತಮ್ ।","sh":"ಭಕ್ತಾ॑ನು॒ಕಮ್ಪಿ॑ನ-ನ್ದೇ॒ವ॒-ಞ್ಜ॒ಗತ್ಕಾ॑ರಣ॒ಮಚ್ಯು॑ತಮ್ ।","ia":"bhaktānukampinaṃ devaṃ jagatkāraṇamacyutam |"},{"dev":"आवि॑र्भू॒तं च॑ सृ॒ष्ट्या॒दौ॒ प्र॒कृतेः᳚ पुरु॒षात्प॑रम् ।","sa":"ಆವಿ॑ರ್ಭೂ॒ತಂ ಚ॑ ಸೃ॒ಷ್ಟ್ಯಾ॒ದೌ॒ ಪ್ರ॒ಕೃತೇಃ᳚ ಪುರು॒ಷಾತ್ಪ॑ರಮ್ ।","sh":"ಆವಿ॑ರ್ಭೂ॒ತ-ಞ್ಚ॑ ಸೃ॒ಷ್ಟ್ಯಾ॒ದೌ॒ ಪ್ರ॒ಕೃತೇಃ᳚ ಪುರು॒ಷಾತ್ಪ॑ರಮ್ ।","ia":"āvirbhūtaṃ ca sṛṣṭyādau prakṛteḥ puruṣātparam |"},{"dev":"एवं॑ ध्या॒यति॑ यो नि॒त्यं॒ स॒ योगी॑ योगि॒नां व॑रः ॥ ९ ॥","sa":"ಏವಂ॑ ಧ್ಯಾ॒ಯತಿ॑ ಯೋ ನಿ॒ತ್ಯಂ॒ ಸ॒ ಯೋಗೀ॑ ಯೋಗಿ॒ನಾಂ ವ॑ರಃ ॥ ೯ ॥","sh":"ಏವ॑-ನ್ಧ್ಯಾ॒ಯತಿ॑ ಯೋ ನಿ॒ತ್ಯಂ॒ ಸ॒ ಯೋಗೀ॑ ಯೋಗಿ॒ನಾಂ ವ॑ರಃ ॥ ೯ ॥","ia":"evaṃ dhyāyati yo nityaṃ sa yogī yogināṃ varaḥ || 9 ||"}],"en":"One-tusked, four-armed, holding the noose and the goad, bearing in his hands the tusk and the boon-giving gesture, with the mouse on his banner; red, great-bellied, with ears like winnowing fans, clad in red; his limbs anointed with red sandal paste, worshipped well with red flowers; compassionate to his devotees, the divine cause of the world, the imperishable, who appeared at the beginning of creation, beyond Prakṛti and Puruṣa: whoever meditates on him thus, always, is a yogi, the best among yogis.","kn":"ಏಕದಂತನು, ನಾಲ್ಕು ಕೈಗಳವನು, ಪಾಶ ಅಂಕುಶಗಳನ್ನು ಧರಿಸಿದವನು, ಕೈಗಳಲ್ಲಿ ದಂತವನ್ನೂ ವರಮುದ್ರೆಯನ್ನೂ ಹಿಡಿದವನು, ಇಲಿಯನ್ನು ಧ್ವಜದ ಚಿಹ್ನೆಯಾಗಿ ಉಳ್ಳವನು; ಕೆಂಪು ಬಣ್ಣದವನು, ದೊಡ್ಡ ಹೊಟ್ಟೆಯವನು, ಮೊರದಂತಹ ಕಿವಿಗಳವನು, ಕೆಂಪು ವಸ್ತ್ರ ಧರಿಸಿದವನು; ಕೆಂಪು ಗಂಧ ಲೇಪಿಸಿದ ಅಂಗಗಳವನು, ಕೆಂಪು ಹೂವುಗಳಿಂದ ಚೆನ್ನಾಗಿ ಪೂಜಿಸಲ್ಪಟ್ಟವನು; ಭಕ್ತರಲ್ಲಿ ಕರುಣೆಯುಳ್ಳವನು, ಜಗತ್ತಿಗೆ ಕಾರಣನಾದ ದೇವನು, ಅಚ್ಯುತನು, ಸೃಷ್ಟಿಯ ಆದಿಯಲ್ಲಿ ಆವಿರ್ಭವಿಸಿದವನು, ಪ್ರಕೃತಿ ಪುರುಷರಿಗಿಂತ ಆಚೆ ಇರುವವನು: ಹೀಗೆ ಅವನನ್ನು ನಿತ್ಯವೂ ಧ್ಯಾನಿಸುವವನು ಯೋಗಿ, ಯೋಗಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠನು.","notes":[{"kind":"editorial","text":"This is the dhyāna, the picture held in the mind before worship. Red, the colour of the rising sun and of kumkuma, runs through every line."}],"same":null,"words":[{"sa":"ಏಕದಂತಂ","sh":"ಏಕದನ್ತಮ್","ia":"ekadantam","m":"ಏಕದಂತನನ್ನು"},{"sa":"ಚತುರ್ಹಸ್ತಂ","sh":"ಚತುರ್ಹಸ್ತಮ್","ia":"caturhastam","m":"ನಾಲ್ಕು ಕೈಗಳವನನ್ನು"},{"sa":"ಪಾಶಂ","sh":"ಪಾಶಮ್","ia":"pāśam","m":"ಪಾಶ (ಹಗ್ಗ)"},{"sa":"ಅಂಕುಶ","sh":"ಅಙ್ಕುಶ","ia":"aṅkuśa","m":"ಅಂಕುಶ"},{"sa":"ಧಾರಿಣಂ","sh":"ಧಾರಿಣಮ್","ia":"dhāriṇam","m":"ಧರಿಸಿದವನನ್ನು"},{"sa":"ರದಂ","sh":"ರದಮ್","ia":"radam","m":"ದಂತ"},{"sa":"ವರದಂ","sh":"ವರದಮ್","ia":"varadam","m":"ವರಮುದ್ರೆ"},{"sa":"ಹಸ್ತೈಃ","sh":"ಹಸ್ತೈಃ","ia":"hastaiḥ","m":"ಕೈಗಳಿಂದ"},{"sa":"ಬಿಭ್ರಾಣಂ","sh":"ಬಿಭ್ರಾಣಮ್","ia":"bibhrāṇam","m":"ಹಿಡಿದವನನ್ನು"},{"sa":"ಮೂಷಕಧ್ವಜಂ","sh":"ಮೂಷಕಧ್ವಜಮ್","ia":"mūṣakadhvajam","m":"ಇಲಿಯ ಧ್ವಜವುಳ್ಳವನನ್ನು"},{"sa":"ರಕ್ತಂ","sh":"ರಕ್ತಮ್","ia":"raktam","m":"ಕೆಂಪು ಬಣ್ಣದವನನ್ನು"},{"sa":"ಲಂಬೋದರಂ","sh":"ಲಮ್ಬೋದರಮ್","ia":"lambodaram","m":"ದೊಡ್ಡ ಹೊಟ್ಟೆಯವನನ್ನು"},{"sa":"ಶೂರ್ಪಕರ್ಣಕಂ","sh":"ಶೂರ್ಪಕರ್ಣಕಮ್","ia":"śūrpakarṇakam","m":"ಮೊರದಂತಹ ಕಿವಿಗಳವನನ್ನು"},{"sa":"ರಕ್ತವಾಸಸಂ","sh":"ರಕ್ತವಾಸಸಮ್","ia":"raktavāsasam","m":"ಕೆಂಪು ವಸ್ತ್ರ ಧರಿಸಿದವನನ್ನು"},{"sa":"ರಕ್ತಗಂಧ","sh":"ರಕ್ತಗನ್ಧ","ia":"raktagandha","m":"ಕೆಂಪು ಗಂಧ"},{"sa":"ಅನುಲಿಪ್ತಾಂಗಂ","sh":"ಅನುಲಿಪ್ತಾಙ್ಗಮ್","ia":"anuliptāṅgam","m":"ಲೇಪಿಸಿದ ಅಂಗಗಳವನನ್ನು"},{"sa":"ರಕ್ತಪುಷ್ಪೈಃ","sh":"ರಕ್ತಪುಷ್ಪೈಃ","ia":"raktapuṣpaiḥ","m":"ಕೆಂಪು ಹೂವುಗಳಿಂದ"},{"sa":"ಸುಪೂಜಿತಂ","sh":"ಸುಪೂಜಿತಮ್","ia":"supūjitam","m":"ಚೆನ್ನಾಗಿ ಪೂಜಿಸಲ್ಪಟ್ಟವನನ್ನು"},{"sa":"ಭಕ್ತಾನುಕಂಪಿನಂ","sh":"ಭಕ್ತಾನುಕಮ್ಪಿನಮ್","ia":"bhaktānukampinam","m":"ಭಕ್ತರಲ್ಲಿ ಕರುಣೆಯುಳ್ಳವನನ್ನು"},{"sa":"ಜಗತ್ಕಾರಣಂ","sh":"ಜಗತ್ಕಾರಣಮ್","ia":"jagatkāraṇam","m":"ಜಗತ್ತಿನ ಕಾರಣನನ್ನು"},{"sa":"ಅಚ್ಯುತಂ","sh":"ಅಚ್ಯುತಮ್","ia":"acyutam","m":"ಅಚ್ಯುತನನ್ನು (ನಾಶವಿಲ್ಲದವನನ್ನು)"},{"sa":"ಆವಿರ್ಭೂತಂ","sh":"ಆವಿರ್ಭೂತಮ್","ia":"āvirbhūtam","m":"ಆವಿರ್ಭವಿಸಿದವನನ್ನು"},{"sa":"ಸೃಷ್ಟ್ಯಾದೌ","sh":"ಸೃಷ್ಟ್ಯಾದೌ","ia":"sṛṣṭyādau","m":"ಸೃಷ್ಟಿಯ ಆದಿಯಲ್ಲಿ"},{"sa":"ಪ್ರಕೃತೇಃ","sh":"ಪ್ರಕೃತೇಃ","ia":"prakṛteḥ","m":"ಪ್ರಕೃತಿಗಿಂತ"},{"sa":"ಪುರುಷಾತ್","sh":"ಪುರುಷಾತ್","ia":"puruṣāt","m":"ಪುರುಷನಿಗಿಂತ"},{"sa":"ಪರಂ","sh":"ಪರಮ್","ia":"param","m":"ಆಚೆ ಇರುವವನನ್ನು"},{"sa":"ಧ್ಯಾಯತಿ","sh":"ಧ್ಯಾಯತಿ","ia":"dhyāyati","m":"ಧ್ಯಾನಿಸುತ್ತಾನೆ"},{"sa":"ಯೋಗೀ","sh":"ಯೋಗೀ","ia":"yogī","m":"ಯೋಗಿ"},{"sa":"ಯೋಗಿನಾಂ","sh":"ಯೋಗಿನಾಮ್","ia":"yoginām","m":"ಯೋಗಿಗಳಲ್ಲಿ"},{"sa":"ವರಃ","sh":"ವರಃ","ia":"varaḥ","m":"ಶ್ರೇಷ್ಠ"}]},{"id":"a10","key":"10","num":"೧೦","n":10,"label":null,"lines":[{"dev":"नमो व्रातपतये । नमो गणपतये । नमः प्रमथपतये ।","sa":"ನಮೋ ವ್ರಾತಪತಯೇ । ನಮೋ ಗಣಪತಯೇ । ನಮಃ ಪ್ರಮಥಪತಯೇ ।","sh":"ನಮೋ ವ್ರಾತಪತಯೇ । ನಮೋ ಗಣಪತಯೇ । ನಮಃ ಪ್ರಮಥಪತಯೇ ।","ia":"namo vrātapataye | namo gaṇapataye | namaḥ pramathapataye |"},{"dev":"नमस्तेऽस्तु लम्बोदरायैकदन्ताय विघ्नविनाशिने शिवसुताय श्रीवरदमूर्तये॒ नमः॑ ॥ १० ॥","sa":"ನಮಸ್ತೇಽಸ್ತು ಲಂಬೋದರಾಯೈಕದಂತಾಯ ವಿಘ್ನವಿನಾಶಿನೇ ಶಿವಸುತಾಯ ಶ್ರೀವರದಮೂರ್ತಯೇ॒ ನಮಃ॑ ॥ ೧೦ ॥","sh":"ನಮಸ್ತೇಽಸ್ತು ಲಮ್ಬೋದರಾಯೈಕದನ್ತಾಯ ವಿಘ್ನವಿನಾಶಿನೇ ಶಿವಸುತಾಯ ಶ್ರೀವರದಮೂರ್ತಯೇ॒ ನಮಃ॑ ॥ ೧೦ ॥","ia":"namaste'stu lambodarāyaikadantāya vighnavināśine śivasutāya śrīvaradamūrtaye namaḥ || 10 ||"}],"en":"Salutation to the lord of the hosts (vrātas); salutation to Gaṇapati; salutation to the lord of the Pramathas. Salutation to you, the great-bellied, the one-tusked, the destroyer of obstacles, the son of Śiva, the gracious boon-giving form: salutation.","kn":"ವ್ರಾತಗಳ (ಸಮೂಹಗಳ) ಒಡೆಯನಿಗೆ ನಮಸ್ಕಾರ; ಗಣಪತಿಗೆ ನಮಸ್ಕಾರ; ಪ್ರಮಥಗಣಗಳ ಒಡೆಯನಿಗೆ ನಮಸ್ಕಾರ. ಲಂಬೋದರನೂ ಏಕದಂತನೂ ವಿಘ್ನನಾಶಕನೂ ಶಿವನ ಮಗನೂ ವರ ನೀಡುವ ಶ್ರೀಮೂರ್ತಿಯೂ ಆದ ನಿನಗೆ ನಮಸ್ಕಾರ.","notes":[{"kind":"editorial","text":"“Vrāta” and “gaṇa” are both old words for a band or host. Śrī Rudram (anuvāka 4) salutes the gaṇas and their lords and the vrātas and their lords in the same way."}],"same":null,"words":[{"sa":"ನಮಃ","sh":"ನಮಃ","ia":"namaḥ","m":"ನಮಸ್ಕಾರ"},{"sa":"ವ್ರಾತಪತಯೇ","sh":"ವ್ರಾತಪತಯೇ","ia":"vrātapataye","m":"ವ್ರಾತಗಳ ಒಡೆಯನಿಗೆ"},{"sa":"ಗಣಪತಯೇ","sh":"ಗಣಪತಯೇ","ia":"gaṇapataye","m":"ಗಣಪತಿಗೆ"},{"sa":"ಪ್ರಮಥಪತಯೇ","sh":"ಪ್ರಮಥಪತಯೇ","ia":"pramathapataye","m":"ಪ್ರಮಥಗಣಗಳ ಒಡೆಯನಿಗೆ"},{"sa":"ಅಸ್ತು","sh":"ಅಸ್ತು","ia":"astu","m":"ಆಗಲಿ"},{"sa":"ಲಂಬೋದರಾಯ","sh":"ಲಮ್ಬೋದರಾಯ","ia":"lambodarāya","m":"ಲಂಬೋದರನಿಗೆ"},{"sa":"ಏಕದಂತಾಯ","sh":"ಏಕದನ್ತಾಯ","ia":"ekadantāya","m":"ಏಕದಂತನಿಗೆ"},{"sa":"ವಿಘ್ನವಿನಾಶಿನೇ","sh":"ವಿಘ್ನವಿನಾಶಿನೇ","ia":"vighnavināśine","m":"ವಿಘ್ನಗಳನ್ನು ನಾಶಮಾಡುವವನಿಗೆ"},{"sa":"ಶಿವಸುತಾಯ","sh":"ಶಿವಸುತಾಯ","ia":"śivasutāya","m":"ಶಿವನ ಮಗನಿಗೆ"},{"sa":"ಶ್ರೀವರದಮೂರ್ತಯೇ","sh":"ಶ್ರೀವರದಮೂರ್ತಯೇ","ia":"śrīvaradamūrtaye","m":"ವರ ನೀಡುವ ಶ್ರೀಮೂರ್ತಿಗೆ"}]},{"id":"a11","key":"11","num":"೧೧","n":11,"label":null,"lines":[{"dev":"एतदथर्वशीर्षं॑ योऽधी॒ते । स ब्रह्मभूया॑य क॒ल्पते ।","sa":"ಏತದಥರ್ವಶೀರ್ಷಂ॑ ಯೋಽಧೀ॒ತೇ । ಸ ಬ್ರಹ್ಮಭೂಯಾ॑ಯ ಕ॒ಲ್ಪತೇ ।","sh":"ಏತದಥರ್ವಶೀರ್ಷಂ॑ ಯೋಽಧೀ॒ತೇ । ಸ ಬ್ರಹ್ಮಭೂಯಾ॑ಯ ಕ॒ಲ್ಪತೇ ।","ia":"etadatharvaśīrṣaṃ yo'dhīte | sa brahmabhūyāya kalpate |"},{"dev":"स सर्वविघ्नै᳚र्न बा॒ध्यते । स सर्वतः सुख॑मेध॒ते ।","sa":"ಸ ಸರ್ವವಿಘ್ನೈ᳚ರ್ನ ಬಾ॒ಧ್ಯತೇ । ಸ ಸರ್ವತಃ ಸುಖ॑ಮೇಧ॒ತೇ ।","sh":"ಸ ಸರ್ವವಿಘ್ನೈ᳚ರ್ನ ಬಾ॒ಧ್ಯತೇ । ಸ ಸರ್ವತಃ ಸುಖ॑ಮೇಧ॒ತೇ ।","ia":"sa sarvavighnairna bādhyate | sa sarvataḥ sukhamedhate |"},{"dev":"स पञ्चमहापापा᳚त् प्रमु॒च्यते ।","sa":"ಸ ಪಂಚಮಹಾಪಾಪಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","sh":"ಸ ಪಞ್ಚಮಹಾಪಾಪಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","ia":"sa pañcamahāpāpāt pramucyate |"},{"dev":"सा॒यम॑धीया॒नो॒ दिवसकृतं पापं॑ नाश॒यति ।","sa":"ಸಾ॒ಯಮ॑ಧೀಯಾ॒ನೋ॒ ದಿವಸಕೃತಂ ಪಾಪಂ॑ ನಾಶ॒ಯತಿ ।","sh":"ಸಾ॒ಯಮ॑ಧೀಯಾ॒ನೋ॒ ದಿವಸಕೃತ-ಮ್ಪಾಪ॑-ನ್ನಾಶ॒ಯತಿ ।","ia":"sāyamadhīyāno divasakṛtaṃ pāpaṃ nāśayati |"},{"dev":"प्रा॒तर॑धीया॒नो॒ रात्रिकृतं पापं॑ नाश॒यति ।","sa":"ಪ್ರಾ॒ತರ॑ಧೀಯಾ॒ನೋ॒ ರಾತ್ರಿಕೃತಂ ಪಾಪಂ॑ ನಾಶ॒ಯತಿ ।","sh":"ಪ್ರಾ॒ತರ॑ಧೀಯಾ॒ನೋ॒ ರಾತ್ರಿಕೃತ-ಮ್ಪಾಪ॑-ನ್ನಾಶ॒ಯತಿ ।","ia":"prātaradhīyāno rātrikṛtaṃ pāpaṃ nāśayati |"},{"dev":"सायं प्रातः प्र॑युञ्जा॒नो॒ पापोऽपा॑पो भ॒वति ।","sa":"ಸಾಯಂ ಪ್ರಾತಃ ಪ್ರ॑ಯುಂಜಾ॒ನೋ॒ ಪಾಪೋಽಪಾ॑ಪೋ ಭ॒ವತಿ ।","sh":"ಸಾಯ-ಮ್ಪ್ರಾತಃ ಪ್ರ॑ಯುಞ್ಜಾ॒ನೋ॒ ಪಾಪೋಽಪಾ॑ಪೋ ಭ॒ವತಿ ।","ia":"sāyaṃ prātaḥ prayuñjāno pāpo'pāpo bhavati |"},{"dev":"सर्वत्राधीयानोऽपवि॑घ्नो भ॒वति । धर्मार्थकाममोक्षं॑ च वि॒न्दति ।","sa":"ಸರ್ವತ್ರಾಧೀಯಾನೋಽಪವಿ॑ಘ್ನೋ ಭ॒ವತಿ । ಧರ್ಮಾರ್ಥಕಾಮಮೋಕ್ಷಂ॑ ಚ ವಿಂ॒ದತಿ ।","sh":"ಸರ್ವತ್ರಾಧೀಯಾನೋಽಪವಿ॑ಘ್ನೋ ಭ॒ವತಿ । ಧರ್ಮಾರ್ಥಕಾಮಮೋಕ್ಷ॑-ಞ್ಚ ವಿ॒ನ್ದತಿ ।","ia":"sarvatrādhīyāno'pavighno bhavati | dharmārthakāmamokṣaṃ ca vindati |"},{"dev":"इदमथर्वशीर्षमशिष्याय॑ न दे॒यम् ।","sa":"ಇದಮಥರ್ವಶೀರ್ಷಮಶಿಷ್ಯಾಯ॑ ನ ದೇ॒ಯಮ್ ।","sh":"ಇದಮಥರ್ವಶೀರ್ಷಮಶಿಷ್ಯಾಯ॑ ನ ದೇ॒ಯಮ್ ।","ia":"idamatharvaśīrṣamaśiṣyāya na deyam |"},{"dev":"यो यदि मो॑हाद् दा॒स्यति स पापी॑यान् भ॒वति ।","sa":"ಯೋ ಯದಿ ಮೋ॑ಹಾದ್ ದಾ॒ಸ್ಯತಿ ಸ ಪಾಪೀ॑ಯಾನ್ ಭ॒ವತಿ ।","sh":"ಯೋ ಯದಿ ಮೋ॑ಹಾದ್ ದಾ॒ಸ್ಯತಿ ಸ ಪಾಪೀ॑ಯಾನ್ ಭ॒ವತಿ ।","ia":"yo yadi mohād dāsyati sa pāpīyān bhavati |"},{"dev":"सहस्रावर्तनाद्यं यं काम॑मधी॒ते तं तमने॑न सा॒धयेत् ॥ ११ ॥","sa":"ಸಹಸ್ರಾವರ್ತನಾದ್ಯಂ ಯಂ ಕಾಮ॑ಮಧೀ॒ತೇ ತಂ ತಮನೇ॑ನ ಸಾ॒ಧಯೇತ್ ॥ ೧೧ ॥","sh":"ಸಹಸ್ರಾವರ್ತನಾದ್ಯಂ ಯ-ಙ್ಕಾಮ॑ಮಧೀ॒ತೇ ತ-ನ್ತಮನೇ॑ನ ಸಾ॒ಧಯೇತ್ ॥ ೧೧ ॥","ia":"sahasrāvartanādyaṃ yaṃ kāmamadhīte taṃ tamanena sādhayet || 11 ||"}],"en":"Whoever studies this Atharvaśīrṣa becomes fit to become Brahman. He is not held back by any obstacle; he prospers in happiness on every side; he is freed from the five great sins. Studying it in the evening, he destroys the sins of the day; studying it in the morning, he destroys the sins of the night; using it evening and morning, the sinner becomes sinless. Studying it everywhere, he is free of obstacles and gains dharma, artha, kāma and mokṣa. This Atharvaśīrṣa is not to be given to one who is not a disciple; whoever gives it out of delusion becomes the greater sinner. By a thousand repetitions, whatever wish one studies it for, one accomplishes by it.","kn":"ಈ ಅಥರ್ವಶೀರ್ಷವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವವನು ಬ್ರಹ್ಮಭಾವಕ್ಕೆ ಯೋಗ್ಯನಾಗುತ್ತಾನೆ. ಯಾವ ವಿಘ್ನಗಳೂ ಅವನನ್ನು ಬಾಧಿಸುವುದಿಲ್ಲ; ಎಲ್ಲೆಡೆ ಸುಖವಾಗಿ ಏಳಿಗೆ ಹೊಂದುತ್ತಾನೆ; ಐದು ಮಹಾಪಾಪಗಳಿಂದ ಬಿಡುಗಡೆ ಹೊಂದುತ್ತಾನೆ. ಸಂಜೆ ಅಧ್ಯಯನ ಮಾಡಿದರೆ ಹಗಲಿನ ಪಾಪಗಳನ್ನು ನಾಶಮಾಡುತ್ತಾನೆ; ಬೆಳಿಗ್ಗೆ ಅಧ್ಯಯನ ಮಾಡಿದರೆ ರಾತ್ರಿಯ ಪಾಪಗಳನ್ನು ನಾಶಮಾಡುತ್ತಾನೆ; ಸಂಜೆ ಬೆಳಿಗ್ಗೆ ಎರಡೂ ಹೊತ್ತು ಅನುಸಂಧಾನ ಮಾಡುವ ಪಾಪಿಯೂ ಪಾಪರಹಿತನಾಗುತ್ತಾನೆ. ಎಲ್ಲೆಡೆ ಅಧ್ಯಯನ ಮಾಡುವವನು ವಿಘ್ನರಹಿತನಾಗಿ ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ, ಮೋಕ್ಷಗಳನ್ನು ಪಡೆಯುತ್ತಾನೆ. ಈ ಅಥರ್ವಶೀರ್ಷವನ್ನು ಶಿಷ್ಯನಲ್ಲದವನಿಗೆ ಕೊಡಬಾರದು; ಮೋಹದಿಂದ ಕೊಡುವವನು ಹೆಚ್ಚಿನ ಪಾಪಿಯಾಗುತ್ತಾನೆ. ಸಾವಿರ ಆವರ್ತನಗಳಿಂದ ಯಾವ ಬಯಕೆಗಾಗಿ ಇದನ್ನು ಅಧ್ಯಯನ ಮಾಡುತ್ತಾನೋ ಅದನ್ನು ಇದರಿಂದಲೇ ಸಾಧಿಸುತ್ತಾನೆ.","notes":[{"kind":"traditional","text":"The five great sins are the gravest wrongs listed in the Dharmaśāstra (such as killing a brāhmaṇa and theft), with association with those who commit them."},{"kind":"editorial","text":"“… prayuñjāno pāpo ’pāpo bhavati” is the reading of the Mantrapuṣpam edition followed here; other editions read “… prayuñjāno ’pāpo bhavati” (see Textual notes)."}],"same":null,"words":[{"sa":"ಏತತ್","sh":"ಏತತ್","ia":"etat","m":"ಈ"},{"sa":"ಅಥರ್ವಶೀರ್ಷಂ","sh":"ಅಥರ್ವಶೀರ್ಷಮ್","ia":"atharvaśīrṣam","m":"ಅಥರ್ವಶೀರ್ಷ"},{"sa":"ಅಧೀತೇ","sh":"ಅಧೀತೇ","ia":"adhīte","m":"ಅಧ್ಯಯನ ಮಾಡುತ್ತಾನೆ"},{"sa":"ಬ್ರಹ್ಮಭೂಯಾಯ","sh":"ಬ್ರಹ್ಮಭೂಯಾಯ","ia":"brahmabhūyāya","m":"ಬ್ರಹ್ಮಭಾವಕ್ಕೆ"},{"sa":"ಕಲ್ಪತೇ","sh":"ಕಲ್ಪತೇ","ia":"kalpate","m":"ಯೋಗ್ಯನಾಗುತ್ತಾನೆ"},{"sa":"ಸರ್ವವಿಘ್ನೈಃ","sh":"ಸರ್ವವಿಘ್ನೈಃ","ia":"sarvavighnaiḥ","m":"ಎಲ್ಲ ವಿಘ್ನಗಳಿಂದ"},{"sa":"ಬಾಧ್ಯತೇ","sh":"ಬಾಧ್ಯತೇ","ia":"bādhyate","m":"ಬಾಧಿಸಲ್ಪಡುತ್ತಾನೆ"},{"sa":"ಸುಖಂ","sh":"ಸುಖಮ್","ia":"sukham","m":"ಸುಖವಾಗಿ"},{"sa":"ಏಧತೇ","sh":"ಏಧತೇ","ia":"edhate","m":"ಏಳಿಗೆ ಹೊಂದುತ್ತಾನೆ"},{"sa":"ಪಂಚಮಹಾಪಾಪಾತ್","sh":"ಪಞ್ಚಮಹಾಪಾಪಾತ್","ia":"pañcamahāpāpāt","m":"ಐದು ಮಹಾಪಾಪಗಳಿಂದ"},{"sa":"ಪ್ರಮುಚ್ಯತೇ","sh":"ಪ್ರಮುಚ್ಯತೇ","ia":"pramucyate","m":"ಬಿಡುಗಡೆ ಹೊಂದುತ್ತಾನೆ"},{"sa":"ಸಾಯಂ","sh":"ಸಾಯಮ್","ia":"sāyam","m":"ಸಂಜೆ"},{"sa":"ಅಧೀಯಾನಃ","sh":"ಅಧೀಯಾನಃ","ia":"adhīyānaḥ","m":"ಅಧ್ಯಯನ ಮಾಡುವವನು"},{"sa":"ದಿವಸಕೃತಂ","sh":"ದಿವಸಕೃತಮ್","ia":"divasakṛtam","m":"ಹಗಲಿನಲ್ಲಿ ಮಾಡಿದ"},{"sa":"ಪಾಪಂ","sh":"ಪಾಪಮ್","ia":"pāpam","m":"ಪಾಪ"},{"sa":"ನಾಶಯತಿ","sh":"ನಾಶಯತಿ","ia":"nāśayati","m":"ನಾಶಮಾಡುತ್ತಾನೆ"},{"sa":"ಪ್ರಾತಃ","sh":"ಪ್ರಾತಃ","ia":"prātaḥ","m":"ಬೆಳಿಗ್ಗೆ"},{"sa":"ರಾತ್ರಿಕೃತಂ","sh":"ರಾತ್ರಿಕೃತಮ್","ia":"rātrikṛtam","m":"ರಾತ್ರಿಯಲ್ಲಿ ಮಾಡಿದ"},{"sa":"ಪ್ರಯುಂಜಾನಃ","sh":"ಪ್ರಯುಞ್ಜಾನಃ","ia":"prayuñjānaḥ","m":"ಅನುಸಂಧಾನ ಮಾಡುವವನು"},{"sa":"ಅಪಾಪಃ","sh":"ಅಪಾಪಃ","ia":"apāpaḥ","m":"ಪಾಪರಹಿತನು"},{"sa":"ಅಪವಿಘ್ನಃ","sh":"ಅಪವಿಘ್ನಃ","ia":"apavighnaḥ","m":"ವಿಘ್ನರಹಿತನು"},{"sa":"ಧರ್ಮಾರ್ಥಕಾಮಮೋಕ್ಷಂ","sh":"ಧರ್ಮಾರ್ಥಕಾಮಮೋಕ್ಷಮ್","ia":"dharmārthakāmamokṣam","m":"ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ, ಮೋಕ್ಷ"},{"sa":"ವಿಂದತಿ","sh":"ವಿನ್ದತಿ","ia":"vindati","m":"ಪಡೆಯುತ್ತಾನೆ"},{"sa":"ಅಶಿಷ್ಯಾಯ","sh":"ಅಶಿಷ್ಯಾಯ","ia":"aśiṣyāya","m":"ಶಿಷ್ಯನಲ್ಲದವನಿಗೆ"},{"sa":"ದೇಯಂ","sh":"ದೇಯಮ್","ia":"deyam","m":"ಕೊಡತಕ್ಕದ್ದು"},{"sa":"ಮೋಹಾತ್","sh":"ಮೋಹಾತ್","ia":"mohāt","m":"ಮೋಹದಿಂದ"},{"sa":"ದಾಸ್ಯತಿ","sh":"ದಾಸ್ಯತಿ","ia":"dāsyati","m":"ಕೊಡುತ್ತಾನೋ"},{"sa":"ಪಾಪೀಯಾನ್","sh":"ಪಾಪೀಯಾನ್","ia":"pāpīyān","m":"ಹೆಚ್ಚಿನ ಪಾಪಿ"},{"sa":"ಸಹಸ್ರಾವರ್ತನಾತ್","sh":"ಸಹಸ್ರಾವರ್ತನಾತ್","ia":"sahasrāvartanāt","m":"ಸಾವಿರ ಆವರ್ತನಗಳಿಂದ"},{"sa":"ಕಾಮಂ","sh":"ಕಾಮಮ್","ia":"kāmam","m":"ಬಯಕೆ"},{"sa":"ಸಾಧಯೇತ್","sh":"ಸಾಧಯೇತ್","ia":"sādhayet","m":"ಸಾಧಿಸುತ್ತಾನೆ"}]},{"id":"a12","key":"12","num":"೧೨","n":12,"label":null,"lines":[{"dev":"अनेन गणपतिम॑भिषि॒ञ्चति स वा॑ग्मी भ॒वति ।","sa":"ಅನೇನ ಗಣಪತಿಮ॑ಭಿಷಿಂ॒ಚತಿ ಸ ವಾ॑ಗ್ಮೀ ಭ॒ವತಿ ।","sh":"ಅನೇನ ಗಣಪತಿಮ॑ಭಿಷಿ॒ಞ್ಚತಿ ಸ ವಾ॑ಗ್ಮೀ ಭ॒ವತಿ ।","ia":"anena gaṇapatimabhiṣiñcati sa vāgmī bhavati |"},{"dev":"चतुर्थ्यामन॑श्नन् ज॒पति स विद्या॑वान् भ॒वति ।","sa":"ಚತುರ್ಥ್ಯಾಮನ॑ಶ್ನನ್ ಜ॒ಪತಿ ಸ ವಿದ್ಯಾ॑ವಾನ್ ಭ॒ವತಿ ।","sh":"ಚತುರ್ಥ್ಯಾಮನ॑ಶ್ನನ್ ಜ॒ಪತಿ ಸ ವಿದ್ಯಾ॑ವಾನ್ ಭ॒ವತಿ ।","ia":"caturthyāmanaśnan japati sa vidyāvān bhavati |"},{"dev":"इत्यथर्व॑णवा॒क्यम् ।","sa":"ಇತ್ಯಥರ್ವ॑ಣವಾ॒ಕ್ಯಮ್ ।","sh":"ಇತ್ಯಥರ್ವ॑ಣವಾ॒ಕ್ಯಮ್ ।","ia":"ityatharvaṇavākyam |"},{"dev":"ब्रह्माद्यावर॑णं वि॒द्यान्न बिभेति कदा॑चने॒ति ॥ १२ ॥","sa":"ಬ್ರಹ್ಮಾದ್ಯಾವರ॑ಣಂ ವಿ॒ದ್ಯಾನ್ನ ಬಿಭೇತಿ ಕದಾ॑ಚನೇ॒ತಿ ॥ ೧೨ ॥","sh":"ಬ್ರಹ್ಮಾದ್ಯಾವರ॑ಣಂ ವಿ॒ದ್ಯಾನ್ನ ಬಿಭೇತಿ ಕದಾ॑ಚನೇ॒ತಿ ॥ ೧೨ ॥","ia":"brahmādyāvaraṇaṃ vidyānna bibheti kadācaneti || 12 ||"}],"en":"Whoever bathes Gaṇapati with this (in abhiṣeka) becomes eloquent. Whoever recites it fasting on the Caturthī day becomes learned. This is the word of the Atharvaṇa (seer). Whoever knows the enclosure (of deities) beginning with Brahmā is never afraid.","kn":"ಇದರಿಂದ ಗಣಪತಿಗೆ ಅಭಿಷೇಕ ಮಾಡುವವನು ವಾಗ್ಮಿಯಾಗುತ್ತಾನೆ. ಚತುರ್ಥಿಯಂದು ಉಪವಾಸವಿದ್ದು ಜಪಿಸುವವನು ವಿದ್ಯಾವಂತನಾಗುತ್ತಾನೆ. ಇದು ಅಥರ್ವಣ ಋಷಿಯ ವಾಕ್ಯ. ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳ ಆವರಣವನ್ನು ತಿಳಿದವನು ಎಂದಿಗೂ ಹೆದರುವುದಿಲ್ಲ.","notes":[{"kind":"editorial","text":"Editions differ here (āvaraṇa “enclosure”, or ācaraṇa “conduct”), and so do explanations; a literal rendering of the Mantrapuṣpam reading is given."}],"same":null,"words":[{"sa":"ಅನೇನ","sh":"ಅನೇನ","ia":"anena","m":"ಇದರಿಂದ"},{"sa":"ಗಣಪತಿಂ","sh":"ಗಣಪತಿಮ್","ia":"gaṇapatim","m":"ಗಣಪತಿಯನ್ನು"},{"sa":"ಅಭಿಷಿಂಚತಿ","sh":"ಅಭಿಷಿಞ್ಚತಿ","ia":"abhiṣiñcati","m":"ಅಭಿಷೇಕ ಮಾಡುತ್ತಾನೆ"},{"sa":"ವಾಗ್ಮೀ","sh":"ವಾಗ್ಮೀ","ia":"vāgmī","m":"ವಾಗ್ಮಿ"},{"sa":"ಚತುರ್ಥ್ಯಾಂ","sh":"ಚತುರ್ಥ್ಯಾಮ್","ia":"caturthyām","m":"ಚತುರ್ಥಿಯಂದು"},{"sa":"ಅನಶ್ನನ್","sh":"ಅನಶ್ನನ್","ia":"anaśnan","m":"ಉಪವಾಸವಿದ್ದು"},{"sa":"ಜಪತಿ","sh":"ಜಪತಿ","ia":"japati","m":"ಜಪಿಸುತ್ತಾನೆ"},{"sa":"ವಿದ್ಯಾವಾನ್","sh":"ವಿದ್ಯಾವಾನ್","ia":"vidyāvān","m":"ವಿದ್ಯಾವಂತ"},{"sa":"ಅಥರ್ವಣವಾಕ್ಯಂ","sh":"ಅಥರ್ವಣವಾಕ್ಯಮ್","ia":"atharvaṇavākyam","m":"ಅಥರ್ವಣ ಋಷಿಯ ವಾಕ್ಯ"},{"sa":"ಬ್ರಹ್ಮಾದ್ಯಾವರಣಂ","sh":"ಬ್ರಹ್ಮಾದ್ಯಾವರಣಮ್","ia":"brahmādyāvaraṇam","m":"ಬ್ರಹ್ಮಾದಿ ದೇವತೆಗಳ ಆವರಣ"},{"sa":"ವಿದ್ಯಾತ್","sh":"ವಿದ್ಯಾತ್","ia":"vidyāt","m":"ತಿಳಿದವನು"},{"sa":"ಬಿಭೇತಿ","sh":"ಬಿಭೇತಿ","ia":"bibheti","m":"ಹೆದರುತ್ತಾನೆ"},{"sa":"ಕದಾಚನ","sh":"ಕದಾಚನ","ia":"kadācana","m":"ಎಂದಿಗೂ"}]},{"id":"a13","key":"13","num":"೧೩","n":13,"label":null,"lines":[{"dev":"यो दूर्वाङ्कु॑रैर्य॒जति स वैश्रवणोप॑मो भ॒वति ।","sa":"ಯೋ ದೂರ್ವಾಂಕು॑ರೈರ್ಯ॒ಜತಿ ಸ ವೈಶ್ರವಣೋಪ॑ಮೋ ಭ॒ವತಿ ।","sh":"ಯೋ ದೂರ್ವಾಙ್ಕು॑ರೈರ್ಯ॒ಜತಿ ಸ ವೈಶ್ರವಣೋಪ॑ಮೋ ಭ॒ವತಿ ।","ia":"yo dūrvāṅkurairyajati sa vaiśravaṇopamo bhavati |"},{"dev":"यो ला॑जैर्य॒जति स यशो॑वान् भ॒वति । स मेधा॑वान् भ॒वति ।","sa":"ಯೋ ಲಾ॑ಜೈರ್ಯ॒ಜತಿ ಸ ಯಶೋ॑ವಾನ್ ಭ॒ವತಿ । ಸ ಮೇಧಾ॑ವಾನ್ ಭ॒ವತಿ ।","sh":"ಯೋ ಲಾ॑ಜೈರ್ಯ॒ಜತಿ ಸ ಯಶೋ॑ವಾನ್ ಭ॒ವತಿ । ಸ ಮೇಧಾ॑ವಾನ್ ಭ॒ವತಿ ।","ia":"yo lājairyajati sa yaśovān bhavati | sa medhāvān bhavati |"},{"dev":"यो मोदकसहस्रे॑ण य॒जति स वाञ्छितफलम॑वाप्नो॒ति ।","sa":"ಯೋ ಮೋದಕಸಹಸ್ರೇ॑ಣ ಯ॒ಜತಿ ಸ ವಾಂಛಿತಫಲಮ॑ವಾಪ್ನೋ॒ತಿ ।","sh":"ಯೋ ಮೋದಕಸಹಸ್ರೇ॑ಣ ಯ॒ಜತಿ ಸ ವಾಞ್ಛಿತಫಲಮ॑ವಾಪ್ನೋ॒ತಿ ।","ia":"yo modakasahasreṇa yajati sa vāñchitaphalamavāpnoti |"},{"dev":"यः साज्य समि॑द्भिर्य॒जति स सर्वं लभते स स॑र्वं ल॒भते ॥ १३ ॥","sa":"ಯಃ ಸಾಜ್ಯ ಸಮಿ॑ದ್ಭಿರ್ಯ॒ಜತಿ ಸ ಸರ್ವಂ ಲಭತೇ ಸ ಸ॑ರ್ವಂ ಲ॒ಭತೇ ॥ ೧೩ ॥","sh":"ಯಃ ಸಾಜ್ಯ ಸಮಿ॑ದ್ಭಿರ್ಯ॒ಜತಿ ಸ ಸರ್ವಂ ಲಭತೇ ಸ ಸ॑ರ್ವಂ ಲ॒ಭತೇ ॥ ೧೩ ॥","ia":"yaḥ sājya samidbhiryajati sa sarvaṃ labhate sa sarvaṃ labhate || 13 ||"}],"en":"Whoever worships with dūrvā sprouts becomes like Vaiśravaṇa, the lord of wealth. Whoever worships with parched rice becomes renowned; he becomes wise. Whoever worships with a thousand modakas gains the fruit he desires. Whoever worships with samidh sticks and ghee gains everything, everything.","kn":"ದೂರ್ವೆಯ ಚಿಗುರುಗಳಿಂದ ಪೂಜಿಸುವವನು ಕುಬೇರನಿಗೆ ಸಮಾನನಾಗುತ್ತಾನೆ. ಅರಳುಗಳಿಂದ ಪೂಜಿಸುವವನು ಕೀರ್ತಿವಂತನಾಗುತ್ತಾನೆ, ಮೇಧಾವಿಯಾಗುತ್ತಾನೆ. ಸಾವಿರ ಮೋದಕಗಳಿಂದ ಪೂಜಿಸುವವನು ಬಯಸಿದ ಫಲವನ್ನು ಪಡೆಯುತ್ತಾನೆ. ತುಪ್ಪದೊಡನೆ ಸಮಿತ್ತುಗಳಿಂದ ಹವನ ಮಾಡುವವನು ಎಲ್ಲವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ, ಎಲ್ಲವನ್ನೂ ಪಡೆಯುತ್ತಾನೆ.","notes":[{"kind":"traditional","text":"Dūrvā grass is held to be the offering most dear to Gaṇeśa."}],"same":null,"words":[{"sa":"ದೂರ್ವಾಂಕುರೈಃ","sh":"ದೂರ್ವಾಙ್ಕುರೈಃ","ia":"dūrvāṅkuraiḥ","m":"ದೂರ್ವೆಯ ಚಿಗುರುಗಳಿಂದ"},{"sa":"ಯಜತಿ","sh":"ಯಜತಿ","ia":"yajati","m":"ಪೂಜಿಸುತ್ತಾನೆ"},{"sa":"ವೈಶ್ರವಣೋಪಮಃ","sh":"ವೈಶ್ರವಣೋಪಮಃ","ia":"vaiśravaṇopamaḥ","m":"ಕುಬೇರನಿಗೆ ಸಮಾನ"},{"sa":"ಭವತಿ","sh":"ಭವತಿ","ia":"bhavati","m":"ಆಗುತ್ತಾನೆ"},{"sa":"ಲಾಜೈಃ","sh":"ಲಾಜೈಃ","ia":"lājaiḥ","m":"ಅರಳುಗಳಿಂದ"},{"sa":"ಯಶೋವಾನ್","sh":"ಯಶೋವಾನ್","ia":"yaśovān","m":"ಕೀರ್ತಿವಂತ"},{"sa":"ಮೇಧಾವಾನ್","sh":"ಮೇಧಾವಾನ್","ia":"medhāvān","m":"ಮೇಧಾವಿ"},{"sa":"ಮೋದಕಸಹಸ್ರೇಣ","sh":"ಮೋದಕಸಹಸ್ರೇಣ","ia":"modakasahasreṇa","m":"ಸಾವಿರ ಮೋದಕಗಳಿಂದ"},{"sa":"ವಾಂಛಿತಫಲಂ","sh":"ವಾಞ್ಛಿತಫಲಮ್","ia":"vāñchitaphalam","m":"ಬಯಸಿದ ಫಲ"},{"sa":"ಅವಾಪ್ನೋತಿ","sh":"ಅವಾಪ್ನೋತಿ","ia":"avāpnoti","m":"ಪಡೆಯುತ್ತಾನೆ"},{"sa":"ಸಾಜ್ಯ","sh":"ಸಾಜ್ಯ","ia":"sājya","m":"ತುಪ್ಪದೊಡನೆ"},{"sa":"ಸಮಿದ್ಭಿಃ","sh":"ಸಮಿದ್ಭಿಃ","ia":"samidbhiḥ","m":"ಸಮಿತ್ತುಗಳಿಂದ"},{"sa":"ಲಭತೇ","sh":"ಲಭತೇ","ia":"labhate","m":"ಪಡೆಯುತ್ತಾನೆ"}]},{"id":"a14","key":"14","num":"೧೪","n":14,"label":null,"lines":[{"dev":"अष्टौ ब्राह्मणान् सम्यग् ग्रा॑हयि॒त्वा सूर्यवर्च॑स्वी भ॒वति ।","sa":"ಅಷ್ಟೌ ಬ್ರಾಹ್ಮಣಾನ್ ಸಮ್ಯಗ್ ಗ್ರಾ॑ಹಯಿ॒ತ್ವಾ ಸೂರ್ಯವರ್ಚ॑ಸ್ವೀ ಭ॒ವತಿ ।","sh":"ಅಷ್ಟೌ ಬ್ರಾಹ್ಮಣಾನ್ ಸಮ್ಯಗ್ ಗ್ರಾ॑ಹಯಿ॒ತ್ವಾ ಸೂರ್ಯವರ್ಚ॑ಸ್ವೀ ಭ॒ವತಿ ।","ia":"aṣṭau brāhmaṇān samyag grāhayitvā sūryavarcasvī bhavati |"},{"dev":"सूर्यग्रहे म॑हान॒द्यां प्रतिमासन्निधौ वा ज॒प्त्वा सिद्धम॑न्त्रो भ॒वति ।","sa":"ಸೂರ್ಯಗ್ರಹೇ ಮ॑ಹಾನ॒ದ್ಯಾಂ ಪ್ರತಿಮಾಸನ್ನಿಧೌ ವಾ ಜ॒ಪ್ತ್ವಾ ಸಿದ್ಧಮಂ॑ತ್ರೋ ಭ॒ವತಿ ।","sh":"ಸೂರ್ಯಗ್ರಹೇ ಮ॑ಹಾನ॒ದ್ಯಾ-ಮ್ಪ್ರತಿಮಾಸನ್ನಿಧೌ ವಾ ಜ॒ಪ್ತ್ವಾ ಸಿದ್ಧಮ॑ನ್ತ್ರೋ ಭ॒ವತಿ ।","ia":"sūryagrahe mahānadyāṃ pratimāsannidhau vā japtvā siddhamantro bhavati |"},{"dev":"महाविघ्ना᳚त् प्रमु॒च्यते । महादोषा᳚त् प्रमु॒च्यते ।","sa":"ಮಹಾವಿಘ್ನಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ । ಮಹಾದೋಷಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","sh":"ಮಹಾವಿಘ್ನಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ । ಮಹಾದೋಷಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","ia":"mahāvighnāt pramucyate | mahādoṣāt pramucyate |"},{"dev":"महापापा᳚त् प्रमु॒च्यते । महाप्रत्यवाया᳚त् प्रमु॒च्यते ।","sa":"ಮಹಾಪಾಪಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ । ಮಹಾಪ್ರತ್ಯವಾಯಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","sh":"ಮಹಾಪಾಪಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ । ಮಹಾಪ್ರತ್ಯವಾಯಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","ia":"mahāpāpāt pramucyate | mahāpratyavāyāt pramucyate |"},{"dev":"स सर्वविद्भवति स सर्व॑विद्भ॒वति ।","sa":"ಸ ಸರ್ವವಿದ್ಭವತಿ ಸ ಸರ್ವ॑ವಿದ್ಭ॒ವತಿ ।","sh":"ಸ ಸರ್ವವಿದ್ಭವತಿ ಸ ಸರ್ವ॑ವಿದ್ಭ॒ವತಿ ।","ia":"sa sarvavidbhavati sa sarvavidbhavati |"},{"dev":"य ए॑वं वे॒द । इत्यु॑प॒निष॑त् ॥ १४ ॥","sa":"ಯ ಏ॑ವಂ ವೇ॒ದ । ಇತ್ಯು॑ಪ॒ನಿಷ॑ತ್ ॥ ೧೪ ॥","sh":"ಯ ಏ॑ವಂ ವೇ॒ದ । ಇತ್ಯು॑ಪ॒ನಿಷ॑ತ್ ॥ ೧೪ ॥","ia":"ya evaṃ veda | ityupaniṣat || 14 ||"}],"en":"Having made eight brāhmaṇas grasp it well, one becomes radiant like the sun. Having recited it at a solar eclipse, on a great river, or before an image, one becomes perfected in the mantra. He is freed from great obstacles, from great faults, from great sins, from great failures of duty. He who knows thus becomes all-knowing, all-knowing. Thus the Upaniṣad.","kn":"ಎಂಟು ಬ್ರಾಹ್ಮಣರಿಗೆ ಇದನ್ನು ಸರಿಯಾಗಿ ಕಲಿಸಿದವನು ಸೂರ್ಯನಂತೆ ತೇಜಸ್ವಿಯಾಗುತ್ತಾನೆ. ಸೂರ್ಯಗ್ರಹಣದಲ್ಲಿ, ಮಹಾನದಿಯ ತೀರದಲ್ಲಿ ಅಥವಾ ದೇವರ ಮೂರ್ತಿಯ ಸನ್ನಿಧಿಯಲ್ಲಿ ಜಪಿಸಿದವನು ಮಂತ್ರಸಿದ್ಧಿಯನ್ನು ಪಡೆಯುತ್ತಾನೆ. ಮಹಾವಿಘ್ನಗಳಿಂದ, ಮಹಾದೋಷಗಳಿಂದ, ಮಹಾಪಾಪಗಳಿಂದ, ಮಹಾಪ್ರತ್ಯವಾಯಗಳಿಂದ ಬಿಡುಗಡೆ ಹೊಂದುತ್ತಾನೆ. ಹೀಗೆ ತಿಳಿದವನು ಸರ್ವಜ್ಞನಾಗುತ್ತಾನೆ, ಸರ್ವಜ್ಞನಾಗುತ್ತಾನೆ. ಇದು ಉಪನಿಷತ್ತು.","notes":[{"kind":"editorial","text":"“Pratyavāya” is the fault incurred by leaving a prescribed duty undone."}],"same":null,"words":[{"sa":"ಅಷ್ಟೌ","sh":"ಅಷ್ಟೌ","ia":"aṣṭau","m":"ಎಂಟು"},{"sa":"ಬ್ರಾಹ್ಮಣಾನ್","sh":"ಬ್ರಾಹ್ಮಣಾನ್","ia":"brāhmaṇān","m":"ಬ್ರಾಹ್ಮಣರನ್ನು"},{"sa":"ಸಮ್ಯಕ್","sh":"ಸಮ್ಯಕ್","ia":"samyak","m":"ಸರಿಯಾಗಿ"},{"sa":"ಗ್ರಾಹಯಿತ್ವಾ","sh":"ಗ್ರಾಹಯಿತ್ವಾ","ia":"grāhayitvā","m":"ಗ್ರಹಿಸುವಂತೆ ಮಾಡಿ (ಕಲಿಸಿ)"},{"sa":"ಸೂರ್ಯವರ್ಚಸ್ವೀ","sh":"ಸೂರ್ಯವರ್ಚಸ್ವೀ","ia":"sūryavarcasvī","m":"ಸೂರ್ಯನಂತೆ ತೇಜಸ್ವಿ"},{"sa":"ಸೂರ್ಯಗ್ರಹೇ","sh":"ಸೂರ್ಯಗ್ರಹೇ","ia":"sūryagrahe","m":"ಸೂರ್ಯಗ್ರಹಣದಲ್ಲಿ"},{"sa":"ಮಹಾನದ್ಯಾಂ","sh":"ಮಹಾನದ್ಯಾಮ್","ia":"mahānadyām","m":"ಮಹಾನದಿಯಲ್ಲಿ"},{"sa":"ಪ್ರತಿಮಾಸನ್ನಿಧೌ","sh":"ಪ್ರತಿಮಾಸನ್ನಿಧೌ","ia":"pratimāsannidhau","m":"ಮೂರ್ತಿಯ ಸನ್ನಿಧಿಯಲ್ಲಿ"},{"sa":"ಜಪ್ತ್ವಾ","sh":"ಜಪ್ತ್ವಾ","ia":"japtvā","m":"ಜಪಿಸಿ"},{"sa":"ಸಿದ್ಧಮಂತ್ರಃ","sh":"ಸಿದ್ಧಮನ್ತ್ರಃ","ia":"siddhamantraḥ","m":"ಮಂತ್ರಸಿದ್ಧಿ ಪಡೆದವನು"},{"sa":"ಮಹಾವಿಘ್ನಾತ್","sh":"ಮಹಾವಿಘ್ನಾತ್","ia":"mahāvighnāt","m":"ಮಹಾವಿಘ್ನದಿಂದ"},{"sa":"ಮಹಾದೋಷಾತ್","sh":"ಮಹಾದೋಷಾತ್","ia":"mahādoṣāt","m":"ಮಹಾದೋಷದಿಂದ"},{"sa":"ಮಹಾಪಾಪಾತ್","sh":"ಮಹಾಪಾಪಾತ್","ia":"mahāpāpāt","m":"ಮಹಾಪಾಪದಿಂದ"},{"sa":"ಮಹಾಪ್ರತ್ಯವಾಯಾತ್","sh":"ಮಹಾಪ್ರತ್ಯವಾಯಾತ್","ia":"mahāpratyavāyāt","m":"ಮಹಾ ಕರ್ತವ್ಯಲೋಪದ ದೋಷದಿಂದ"},{"sa":"ಸರ್ವವಿತ್","sh":"ಸರ್ವವಿತ್","ia":"sarvavit","m":"ಸರ್ವಜ್ಞ"},{"sa":"ಏವಂ","sh":"ಏವಮ್","ia":"evam","m":"ಹೀಗೆ"},{"sa":"ವೇದ","sh":"ವೇದ","ia":"veda","m":"ತಿಳಿಯುತ್ತಾನೆ"},{"sa":"ಉಪನಿಷತ್","sh":"ಉಪನಿಷತ್","ia":"upaniṣat","m":"ಉಪನಿಷತ್ತು"}]},{"id":"aclose-1","key":"close-1","num":null,"n":null,"label":{"dev":"शान्तिः","sa":"ಶಾಂತಿಃ","sh":"ಶಾನ್ತಿಃ","ia":"śāntiḥ"},"lines":[{"dev":"ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥","sa":"ಓಂ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॑ ॥","sh":"ಓಂ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॑ ॥","ia":"oṃ śāntiḥ śāntiḥ śāntiḥ ||"}],"en":"Om, peace, peace, peace.","kn":"ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.","notes":[],"same":null,"words":[{"sa":"ಶಾಂತಿಃ","sh":"ಶಾನ್ತಿಃ","ia":"śāntiḥ","m":"ಶಾಂತಿ"}]},{"id":"aclose-2","key":"close-2","num":null,"n":null,"label":{"dev":"शान्तिमन्त्रः","sa":"ಶಾಂತಿಮಂತ್ರಃ","sh":"ಶಾನ್ತಿಮನ್ತ್ರಃ","ia":"śāntimantraḥ"},"lines":[{"dev":"ॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु ।","sa":"ಓಂ ಸ॒ಹ ನಾ॑ವವತು । ಸ॒ಹ ನೌ॑ ಭುನಕ್ತು ।","sh":"ಓಂ ಸ॒ಹ ನಾ॑ವವತು । ಸ॒ಹ ನೌ॑ ಭುನಕ್ತು ।","ia":"oṃ saha nāvavatu | saha nau bhunaktu |"},{"dev":"स॒ह वी॒र्यं॑ करवावहै ।","sa":"ಸ॒ಹ ವೀ॒ರ್ಯಂ॑ ಕರವಾವಹೈ ।","sh":"ಸ॒ಹ ವೀ॒ರ್ಯ॑-ಙ್ಕರವಾವಹೈ ।","ia":"saha vīryaṃ karavāvahai |"},{"dev":"ते॒ज॒स्विना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ।","sa":"ತೇ॒ಜ॒ಸ್ವಿನಾ॒ವಧೀ॑ತಮಸ್ತು॒ ಮಾ ವಿ॑ದ್ವಿಷಾ॒ವಹೈ᳚ ।","sh":"ತೇ॒ಜ॒ಸ್ವಿನಾ॒ವಧೀ॑ತಮಸ್ತು॒ ಮಾ ವಿ॑ದ್ವಿಷಾ॒ವಹೈ᳚ ।","ia":"tejasvināvadhītamastu mā vidviṣāvahai |"},{"dev":"ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥","sa":"ಓಂ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॑ ॥","sh":"ಓಂ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॑ ॥","ia":"oṃ śāntiḥ śāntiḥ śāntiḥ ||"}],"en":"May he protect us both together; may he nourish us both together; may we work together with vigour; may our study be full of light; may we not hate each other. Om, peace, peace, peace.","kn":"ಅವನು ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ರಕ್ಷಿಸಲಿ; ನಮ್ಮಿಬ್ಬರನ್ನೂ ಒಟ್ಟಿಗೆ ಪೋಷಿಸಲಿ; ನಾವು ಒಟ್ಟಿಗೆ ಸಾಮರ್ಥ್ಯದಿಂದ ಶ್ರಮಿಸೋಣ; ನಾವು ಕಲಿತದ್ದು ತೇಜಸ್ವಿಯಾಗಲಿ; ನಾವು ಪರಸ್ಪರ ದ್ವೇಷಿಸದಿರೋಣ. ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.","notes":[{"kind":"traditional","text":"The peace-chant of teacher and student, from the Taittirīya and Kaṭha Upaniṣads."}],"same":null,"words":[{"sa":"ಸಹ","sh":"ಸಹ","ia":"saha","m":"ಒಟ್ಟಿಗೆ"},{"sa":"ಅವತು","sh":"ಅವತು","ia":"avatu","m":"ರಕ್ಷಿಸಲಿ"},{"sa":"ನೌ","sh":"ನೌ","ia":"nau","m":"ನಮ್ಮಿಬ್ಬರನ್ನು"},{"sa":"ಭುನಕ್ತು","sh":"ಭುನಕ್ತು","ia":"bhunaktu","m":"ಪೋಷಿಸಲಿ"},{"sa":"ವೀರ್ಯಂ","sh":"ವೀರ್ಯಮ್","ia":"vīryam","m":"ಸಾಮರ್ಥ್ಯ"},{"sa":"ಕರವಾವಹೈ","sh":"ಕರವಾವಹೈ","ia":"karavāvahai","m":"ಮಾಡೋಣ"},{"sa":"ತೇಜಸ್ವಿ","sh":"ತೇಜಸ್ವಿ","ia":"tejasvi","m":"ತೇಜಸ್ವಿಯಾಗಿ"},{"sa":"ಅಧೀತಂ","sh":"ಅಧೀತಮ್","ia":"adhītam","m":"ಕಲಿತದ್ದು"},{"sa":"ಅಸ್ತು","sh":"ಅಸ್ತು","ia":"astu","m":"ಆಗಲಿ"},{"sa":"ಮಾ","sh":"ಮಾ","ia":"mā","m":"ಬೇಡ"},{"sa":"ವಿದ್ವಿಷಾವಹೈ","sh":"ವಿದ್ವಿಷಾವಹೈ","ia":"vidviṣāvahai","m":"ದ್ವೇಷಿಸೋಣ"}]},{"id":"aclose-3","key":"close-3","num":null,"n":null,"label":{"dev":"शान्तिपाठः","sa":"ಶಾಂತಿಪಾಠಃ","sh":"ಶಾನ್ತಿಪಾಠಃ","ia":"śāntipāṭhaḥ"},"lines":[{"dev":"ॐ भ॒द्रं कर्णे॑भिः शृणु॒याम॑ देवाः ।","sa":"ಓಂ ಭ॒ದ್ರಂ ಕರ್ಣೇ॑ಭಿಃ ಶೃಣು॒ಯಾಮ॑ ದೇವಾಃ ।","sh":"ಓ-ಮ್ಭ॒ದ್ರ-ಙ್ಕರ್ಣೇ॑ಭಿಃ ಶೃಣು॒ಯಾಮ॑ ದೇವಾಃ ।","ia":"oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ |"},{"dev":"भ॒द्रं प॑श्येमा॒क्षभि॒र्यज॑त्राः ।","sa":"ಭ॒ದ್ರಂ ಪ॑ಶ್ಯೇಮಾ॒ಕ್ಷಭಿ॒ರ್ಯಜ॑ತ್ರಾಃ ।","sh":"ಭ॒ದ್ರ-ಮ್ಪ॑ಶ್ಯೇಮಾ॒ಕ್ಷಭಿ॒ರ್ಯಜ॑ತ್ರಾಃ ।","ia":"bhadraṃ paśyemākṣabhiryajatrāḥ |"},{"dev":"स्थि॒रैरङ्गै᳚स्तुष्टु॒वाꣳ स॑स्त॒नूभिः॑ ।","sa":"ಸ್ಥಿ॒ರೈರಂಗೈ᳚ಸ್ತುಷ್ಟು॒ವಾಗ್ಂ ಸ॑ಸ್ತ॒ನೂಭಿಃ॑ ।","sh":"ಸ್ಥಿ॒ರೈರಙ್ಗೈ᳚ಸ್ತುಷ್ಟು॒ವಾಗ್ಂ ಸ॑ಸ್ತ॒ನೂಭಿಃ॑ ।","ia":"sthirairaṅgaistuṣṭuvāgṃ sastanūbhiḥ |"},{"dev":"व्यशे॑म दे॒वहि॑तं॒ यदायुः॑ ।","sa":"ವ್ಯಶೇ॑ಮ ದೇ॒ವಹಿ॑ತಂ॒ ಯದಾಯುಃ॑ ।","sh":"ವ್ಯಶೇ॑ಮ ದೇ॒ವಹಿ॑ತಂ॒ ಯದಾಯುಃ॑ ।","ia":"vyaśema devahitaṃ yadāyuḥ |"}],"en":"O gods, may we hear with our ears what is auspicious; O you who are worthy of worship, may we see with our eyes what is auspicious. With steady limbs and bodies, singing your praise, may we live the full span of life the gods have granted.","kn":"ದೇವತೆಗಳೇ, ನಾವು ಕಿವಿಗಳಿಂದ ಮಂಗಳಕರವಾದುದನ್ನೇ ಕೇಳುವಂತಾಗಲಿ; ಪೂಜ್ಯರೇ, ಕಣ್ಣುಗಳಿಂದ ಮಂಗಳಕರವಾದುದನ್ನೇ ನೋಡುವಂತಾಗಲಿ. ದೃಢವಾದ ಅಂಗಗಳು, ದೇಹಗಳಿಂದ ನಿಮ್ಮನ್ನು ಸ್ತುತಿಸುತ್ತಾ, ದೇವತೆಗಳು ಕರುಣಿಸಿದ ಆಯುಷ್ಯವನ್ನು ಪೂರ್ಣವಾಗಿ ಅನುಭವಿಸುವಂತಾಗಲಿ.","notes":[{"kind":"traditional","text":"This verse and the next are from the Ṛgveda (1.89.8 and 1.89.6), a hymn to all the gods; together they are the peace-chant of the Upaniṣads of the Atharvaveda."},{"kind":"editorial","text":"tuṣṭuvāꣳsaḥ: ꣳ (ಗ್ಂ in Kannada) is how the Taittirīya recitation tradition writes this anusvāra before s; it is read “guṃ”."}],"same":"open-1","words":[{"sa":"ಭದ್ರಂ","sh":"ಭದ್ರಮ್","ia":"bhadram","m":"ಮಂಗಳಕರವಾದುದನ್ನು"},{"sa":"ಕರ್ಣೇಭಿಃ","sh":"ಕರ್ಣೇಭಿಃ","ia":"karṇebhiḥ","m":"ಕಿವಿಗಳಿಂದ"},{"sa":"ಶೃಣುಯಾಮ","sh":"ಶೃಣುಯಾಮ","ia":"śṛṇuyāma","m":"ಕೇಳುವಂತಾಗಲಿ"},{"sa":"ದೇವಾಃ","sh":"ದೇವಾಃ","ia":"devāḥ","m":"ದೇವತೆಗಳೇ"},{"sa":"ಪಶ್ಯೇಮ","sh":"ಪಶ್ಯೇಮ","ia":"paśyema","m":"ನೋಡುವಂತಾಗಲಿ"},{"sa":"ಅಕ್ಷಭಿಃ","sh":"ಅಕ್ಷಭಿಃ","ia":"akṣabhiḥ","m":"ಕಣ್ಣುಗಳಿಂದ"},{"sa":"ಯಜತ್ರಾಃ","sh":"ಯಜತ್ರಾಃ","ia":"yajatrāḥ","m":"ಪೂಜ್ಯರೇ"},{"sa":"ಸ್ಥಿರೈಃ","sh":"ಸ್ಥಿರೈಃ","ia":"sthiraiḥ","m":"ದೃಢವಾದ"},{"sa":"ಅಂಗೈಃ","sh":"ಅಙ್ಗೈಃ","ia":"aṅgaiḥ","m":"ಅಂಗಗಳಿಂದ"},{"sa":"ತುಷ್ಟುವಾಂಸಃ","sh":"ತುಷ್ಟುವಾಂಸಃ","ia":"tuṣṭuvāṃsaḥ","m":"ಸ್ತುತಿಸುತ್ತಾ"},{"sa":"ತನೂಭಿಃ","sh":"ತನೂಭಿಃ","ia":"tanūbhiḥ","m":"ದೇಹಗಳಿಂದ"},{"sa":"ವ್ಯಶೇಮ","sh":"ವ್ಯಶೇಮ","ia":"vyaśema","m":"ಅನುಭವಿಸುವಂತಾಗಲಿ"},{"sa":"ದೇವಹಿತಂ","sh":"ದೇವಹಿತಮ್","ia":"devahitam","m":"ದೇವತೆಗಳು ಕರುಣಿಸಿದ"},{"sa":"ಆಯುಃ","sh":"ಆಯುಃ","ia":"āyuḥ","m":"ಆಯುಷ್ಯ"}]},{"id":"aclose-4","key":"close-4","num":null,"n":null,"label":{"dev":"शान्तिपाठः","sa":"ಶಾಂತಿಪಾಠಃ","sh":"ಶಾನ್ತಿಪಾಠಃ","ia":"śāntipāṭhaḥ"},"lines":[{"dev":"स्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನ॒ ಇಂದ್ರೋ॑ ವೃ॒ದ್ಧಶ್ರ॑ವಾಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನ॒ ಇನ್ದ್ರೋ॑ ವೃ॒ದ್ಧಶ್ರ॑ವಾಃ ।","ia":"svasti na indro vṛddhaśravāḥ |"},{"dev":"स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನಃ॑ ಪೂ॒ಷಾ ವಿ॒ಶ್ವವೇ॑ದಾಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನಃ॑ ಪೂ॒ಷಾ ವಿ॒ಶ್ವವೇ॑ದಾಃ ।","ia":"svasti naḥ pūṣā viśvavedāḥ |"},{"dev":"स्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः ।","sa":"ಸ್ವ॒ಸ್ತಿ ನ॒ಸ್ತಾರ್ಕ್ಷ್ಯೋ॒ ಅರಿ॑ಷ್ಟನೇಮಿಃ ।","sh":"ಸ್ವ॒ಸ್ತಿ ನ॒ಸ್ತಾರ್ಕ್ಷ್ಯೋ॒ ಅರಿ॑ಷ್ಟನೇಮಿಃ ।","ia":"svasti nastārkṣyo ariṣṭanemiḥ |"},{"dev":"स्व॒स्ति नो॒ बृह॒स्पति॑र्दधातु ॥","sa":"ಸ್ವ॒ಸ್ತಿ ನೋ॒ ಬೃಹ॒ಸ್ಪತಿ॑ರ್ದಧಾತು ॥","sh":"ಸ್ವ॒ಸ್ತಿ ನೋ॒ ಬೃಹ॒ಸ್ಪತಿ॑ರ್ದಧಾತು ॥","ia":"svasti no bṛhaspatirdadhātu ||"},{"dev":"ॐ शान्तिः॒ शान्तिः॒ शान्तिः॑ ॥","sa":"ಓಂ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॒ ಶಾಂತಿಃ॑ ॥","sh":"ಓಂ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॒ ಶಾನ್ತಿಃ॑ ॥","ia":"oṃ śāntiḥ śāntiḥ śāntiḥ ||"}],"en":"May Indra of great renown grant us well-being; may Pūṣan, who knows all, grant us well-being; may Tārkṣya, whose wheel-rim is never harmed, grant us well-being; may Bṛhaspati grant us well-being. Om, peace, peace, peace.","kn":"ಮಹಾಕೀರ್ತಿಯುಳ್ಳ ಇಂದ್ರನು ನಮಗೆ ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಎಲ್ಲವನ್ನೂ ಬಲ್ಲ ಪೂಷನು ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಅರಿಷ್ಟನೇಮಿಯಾದ ತಾರ್ಕ್ಷ್ಯನು (ಗರುಡನು) ಕ್ಷೇಮವನ್ನು ಕೊಡಲಿ; ಬೃಹಸ್ಪತಿಯು ನಮಗೆ ಕ್ಷೇಮವನ್ನು ಕರುಣಿಸಲಿ. ಓಂ ಶಾಂತಿಃ ಶಾಂತಿಃ ಶಾಂತಿಃ.","notes":[{"kind":"traditional","text":"Peace is said three times, traditionally for the three kinds of affliction: from oneself, from other beings, and from the powers of nature (ādhyātmika, ādhibhautika, ādhidaivika)."}],"same":"open-2","words":[{"sa":"ಸ್ವಸ್ತಿ","sh":"ಸ್ವಸ್ತಿ","ia":"svasti","m":"ಕ್ಷೇಮ, ಮಂಗಳ"},{"sa":"ಇಂದ್ರಃ","sh":"ಇನ್ದ್ರಃ","ia":"indraḥ","m":"ಇಂದ್ರ"},{"sa":"ವೃದ್ಧಶ್ರವಾಃ","sh":"ವೃದ್ಧಶ್ರವಾಃ","ia":"vṛddhaśravāḥ","m":"ಮಹಾಕೀರ್ತಿಯುಳ್ಳವನು"},{"sa":"ನಃ","sh":"ನಃ","ia":"naḥ","m":"ನಮಗೆ"},{"sa":"ಪೂಷಾ","sh":"ಪೂಷಾ","ia":"pūṣā","m":"ಪೂಷಾ, ಪೋಷಿಸುವ ದೇವತೆ"},{"sa":"ವಿಶ್ವವೇದಾಃ","sh":"ವಿಶ್ವವೇದಾಃ","ia":"viśvavedāḥ","m":"ಎಲ್ಲವನ್ನೂ ಬಲ್ಲವನು"},{"sa":"ತಾರ್ಕ್ಷ್ಯಃ","sh":"ತಾರ್ಕ್ಷ್ಯಃ","ia":"tārkṣyaḥ","m":"ತಾರ್ಕ್ಷ್ಯ (ಗರುಡ)"},{"sa":"ಅರಿಷ್ಟನೇಮಿಃ","sh":"ಅರಿಷ್ಟನೇಮಿಃ","ia":"ariṣṭanemiḥ","m":"ಚಕ್ರದ ಅಂಚಿಗೆ ಹಾನಿಯಿಲ್ಲದವನು"},{"sa":"ಬೃಹಸ್ಪತಿಃ","sh":"ಬೃಹಸ್ಪತಿಃ","ia":"bṛhaspatiḥ","m":"ಬೃಹಸ್ಪತಿ"},{"sa":"ದಧಾತು","sh":"ದಧಾತು","ia":"dadhātu","m":"ಕರುಣಿಸಲಿ"},{"sa":"ಶಾಂತಿಃ","sh":"ಶಾನ್ತಿಃ","ia":"śāntiḥ","m":"ಶಾಂತಿ"}]}],"vedic":true,"variants":[{"unit":"open-1","kind":"reading","text_reading":"स्तुष्टु॒वाꣳ","variant":"स्तुष्ठु॒वाꣳ","witnesses_variant":"W1","note":"tuṣṭuvāṃsaḥ (perfect participle of stu); ṣṭh is a typing error in W1.","text_kn":{"sa":"ಸ್ತುಷ್ಟು॒ವಾಗ್ಂ","sh":"ಸ್ತುಷ್ಟು॒ವಾಗ್ಮ್"},"variant_kn":{"sa":"ಸ್ತುಷ್ಠು॒ವಾಗ್ಂ","sh":"ಸ್ತುಷ್ಠು॒ವಾಗ್ಮ್"}},{"unit":"1","kind":"order","text_reading":"कर्ता॑ऽसि · धर्ता॑ऽसि · हर्ता॑ऽसि","variant":"कर्ता॑ऽसि · हर्ता॑ऽसि · धर्ता॑ऽसि","witnesses_variant":"W1","note":"Creator, sustainer, destroyer in W2, W3, W4; W1 has destroyer before sustainer.","text_kn":{"sa":"ಕರ್ತಾ॑ಽಸಿ · ಧರ್ತಾ॑ಽಸಿ · ಹರ್ತಾ॑ಽಸಿ","sh":"ಕರ್ತಾ॑ಽಸಿ · ಧರ್ತಾ॑ಽಸಿ · ಹರ್ತಾ॑ಽಸಿ"},"variant_kn":{"sa":"ಕರ್ತಾ॑ಽಸಿ · ಹರ್ತಾ॑ಽಸಿ · ಧರ್ತಾ॑ಽಸಿ","sh":"ಕರ್ತಾ॑ಽಸಿ · ಹರ್ತಾ॑ಽಸಿ · ಧರ್ತಾ॑ಽಸಿ"}},{"unit":"1","kind":"reading","text_reading":"ॐ नम॑स्ते","variant":"हरिः ॐ नमस्ते","witnesses_variant":"W3 W4","note":"Maharashtrian recitation opens with हरिः ॐ.","text_kn":{"sa":"ಓಂ ನಮ॑ಸ್ತೇ","sh":"ಓ-ನ್ನಮ॑ಸ್ತೇ"},"variant_kn":{"sa":"ಹರಿಃ ಓಂ ನಮಸ್ತೇ","sh":"ಹರಿಃ ಓ-ನ್ನಮಸ್ತೇ"}},{"unit":"3","kind":"svara","text_reading":"अव॑ दक्षि॒णात्ता᳚त्","variant":"अव॑ द॒क्षिणात्ता᳚त्","witnesses_variant":"W1","note":"Anudātta on क्षि in W2, on द in W1.","text_kn":{"sa":"ಅವ॑ ದಕ್ಷಿ॒ಣಾತ್ತಾ᳚ತ್","sh":"ಅವ॑ ದಕ್ಷಿ॒ಣಾತ್ತಾ᳚ತ್"},"variant_kn":{"sa":"ಅವ॑ ದ॒ಕ್ಷಿಣಾತ್ತಾ᳚ತ್","sh":"ಅವ॑ ದ॒ಕ್ಷಿಣಾತ್ತಾ᳚ತ್"}},{"unit":"5","kind":"svara","text_reading":"त्वयि ल॑यमेष्य॒ति","variant":"त्वयि लय॑मेष्य॒ति","witnesses_variant":"W1","note":"Svarita on ल (W2) or on य (W1).","text_kn":{"sa":"ತ್ವಯಿ ಲ॑ಯಮೇಷ್ಯ॒ತಿ","sh":"ತ್ವಯಿ ಲ॑ಯಮೇಷ್ಯ॒ತಿ"},"variant_kn":{"sa":"ತ್ವಯಿ ಲಯ॑ಮೇಷ್ಯ॒ತಿ","sh":"ತ್ವಯಿ ಲಯ॑ಮೇಷ್ಯ॒ತಿ"}},{"unit":"6","kind":"sandhi","text_reading":"त्वं अवस्थात्र॑याती॒तः","variant":"त्वमवस्थात्रयातीतः","witnesses_variant":"W3 W4","note":"W1 and W2 keep the anusvāra before a vowel; regular sandhi gives त्वमवस्था-.","text_kn":{"sa":"ತ್ವಂ ಅವಸ್ಥಾತ್ರ॑ಯಾತೀ॒ತಃ","sh":"ತ್ವಂ ಅವಸ್ಥಾತ್ರ॑ಯಾತೀ॒ತಃ"},"variant_kn":{"sa":"ತ್ವಮವಸ್ಥಾತ್ರಯಾತೀತಃ","sh":"ತ್ವಮವಸ್ಥಾತ್ರಯಾತೀತಃ"}},{"unit":"7","kind":"reading","text_reading":"व॒र्णादिं᳚स्तदन॒न्तरम्","variant":"व॒र्णादीं᳚ स्तदन॒न्तरम्","witnesses_variant":"W1","note":"varṇādiṃs (accusative plural of varṇādi, joined to tad) in W2; long ī and a split word in W1.","text_kn":{"sa":"ವ॒ರ್ಣಾದಿಂ᳚ಸ್ತದನಂ॒ತರಮ್","sh":"ವ॒ರ್ಣಾದಿಂ᳚ಸ್ತದನ॒ನ್ತರಮ್"},"variant_kn":{"sa":"ವ॒ರ್ಣಾದೀಂ᳚ ಸ್ತದನಂ॒ತರಮ್","sh":"ವ॒ರ್ಣಾದೀಂ᳚ ಸ್ತದನ॒ನ್ತರಮ್"}},{"unit":"7","kind":"reading","text_reading":"गणपति॑र्देव॒ता","variant":"श्री महागणपति॑र्देवता","witnesses_variant":"W1","note":"W1 adds श्री महा- and has no anudātta on व.","text_kn":{"sa":"ಗಣಪತಿ॑ರ್ದೇವ॒ತಾ","sh":"ಗಣಪತಿ॑ರ್ದೇವ॒ತಾ"},"variant_kn":{"sa":"ಶ್ರೀ ಮಹಾಗಣಪತಿ॑ರ್ದೇವತಾ","sh":"ಶ್ರೀ ಮಹಾಗಣಪತಿ॑ರ್ದೇವತಾ"}},{"unit":"8","kind":"reading","text_reading":"तन्नो॑ दन्तिः","variant":"तन्नो दन्ती","witnesses_variant":"W3 (noted as a variant there)","note":"W1, W2 and W4 read दन्तिः.","text_kn":{"sa":"ತನ್ನೋ॑ ದಂತಿಃ","sh":"ತನ್ನೋ॑ ದನ್ತಿಃ"},"variant_kn":{"sa":"ತನ್ನೋ ದಂತೀ","sh":"ತನ್ನೋ ದನ್ತೀ"}},{"unit":"9","kind":"svara","text_reading":"शू॒र्प॒क॒र्णकं॑","variant":"शू॒र्प॒कर्णकं॑","witnesses_variant":"W1","note":"W2 has an extra anudātta on क.","text_kn":{"sa":"ಶೂ॒ರ್ಪ॒ಕ॒ರ್ಣಕಂ॑","sh":"ಶೂ॒ರ್ಪ॒ಕ॒ರ್ಣಕಮ್॑"},"variant_kn":{"sa":"ಶೂ॒ರ್ಪ॒ಕರ್ಣಕಂ॑","sh":"ಶೂ॒ರ್ಪ॒ಕರ್ಣಕಮ್॑"}},{"unit":"10","kind":"punctuation","text_reading":"नमो व्रातपतये । नमो गणपतये । नमः प्रमथपतये ।","variant":"no daṇḍas","witnesses_variant":"W1","note":"—","text_kn":{"sa":"ನಮೋ ವ್ರಾತಪತಯೇ । ನಮೋ ಗಣಪತಯೇ । ನಮಃ ಪ್ರಮಥಪತಯೇ ।","sh":"ನಮೋ ವ್ರಾತಪತಯೇ । ನಮೋ ಗಣಪತಯೇ । ನಮಃ ಪ್ರಮಥಪತಯೇ ।"},"variant_kn":{"sa":"no daṇḍas","sh":"no daṇḍas"}},{"unit":"10","kind":"reading","text_reading":"विघ्नविनाशिने … श्रीवरदमूर्तये॒ नमः॑","variant":"विघ्ननाशिने … श्रीवरदमूर्तये नमो नमः","witnesses_variant":"W3 W4","note":"W1 agrees with W2 except that it has no svarita on the final नमः.","text_kn":{"sa":"ವಿಘ್ನವಿನಾಶಿನೇ … ಶ್ರೀವರದಮೂರ್ತಯೇ॒ ನಮಃ॑","sh":"ವಿಘ್ನವಿನಾಶಿನೇ … ಶ್ರೀವರದಮೂರ್ತಯೇ॒ ನಮಃ॑"},"variant_kn":{"sa":"ವಿಘ್ನನಾಶಿನೇ … ಶ್ರೀವರದಮೂರ್ತಯೇ ನಮೋ ನಮಃ","sh":"ವಿಘ್ನನಾಶಿನೇ … ಶ್ರೀವರದಮೂರ್ತಯೇ ನಮೋ ನಮಃ"}},{"unit":"11","kind":"svara","text_reading":"एतदथर्वशीर्षं॑ योऽधी॒ते","variant":"एतदथर्वशीर्षं योऽधी॒ते","witnesses_variant":"W1","note":"W1 has no svarita after षं (and writes the nasalised-semivowel form षं-योँ).","text_kn":{"sa":"ಏತದಥರ್ವಶೀರ್ಷಂ॑ ಯೋಽಧೀ॒ತೇ","sh":"ಏತದಥರ್ವಶೀರ್ಷಂ॑ ಯೋಽಧೀ॒ತೇ"},"variant_kn":{"sa":"ಏತದಥರ್ವಶೀರ್ಷಂ ಯೋಽಧೀ॒ತೇ","sh":"ಏತದಥರ್ವಶೀರ್ಷಂ ಯೋಽಧೀ॒ತೇ"}},{"unit":"11","kind":"order","text_reading":"स सर्वविघ्नै᳚र्न बा॒ध्यते । स सर्वतः सुख॑मेध॒ते ।","variant":"the two clauses reversed","witnesses_variant":"W3 W4","note":"—","text_kn":{"sa":"ಸ ಸರ್ವವಿಘ್ನೈ᳚ರ್ನ ಬಾ॒ಧ್ಯತೇ । ಸ ಸರ್ವತಃ ಸುಖ॑ಮೇಧ॒ತೇ ।","sh":"ಸ ಸರ್ವವಿಘ್ನೈ᳚ರ್ನ ಬಾ॒ಧ್ಯತೇ । ಸ ಸರ್ವತಃ ಸುಖ॑ಮೇಧ॒ತೇ ।"},"variant_kn":{"sa":"the two clauses reversed","sh":"the two clauses reversed"}},{"unit":"11","kind":"reading","text_reading":"प्र॑युञ्जा॒नो॒ पापोऽपा॑पो भ॒वति","variant":"प्रयुञ्जानो अपापो भवति","witnesses_variant":"W3 W4","note":"—","text_kn":{"sa":"ಪ್ರ॑ಯುಂಜಾ॒ನೋ॒ ಪಾಪೋಽಪಾ॑ಪೋ ಭ॒ವತಿ","sh":"ಪ್ರ॑ಯುಞ್ಜಾ॒ನೋ॒ ಪಾಪೋಽಪಾ॑ಪೋ ಭ॒ವತಿ"},"variant_kn":{"sa":"ಪ್ರಯುಂಜಾನೋ ಅಪಾಪೋ ಭವತಿ","sh":"ಪ್ರಯುಞ್ಜಾನೋ ಅಪಾಪೋ ಭವತಿ"}},{"unit":"11","kind":"svara","text_reading":"सर्वत्राधीयानोऽपवि॑घ्नो भ॒वति","variant":"… भवति","witnesses_variant":"W1","note":"W1 has no anudātta on भ.","text_kn":{"sa":"ಸರ್ವತ್ರಾಧೀಯಾನೋಽಪವಿ॑ಘ್ನೋ ಭ॒ವತಿ","sh":"ಸರ್ವತ್ರಾಧೀಯಾನೋಽಪವಿ॑ಘ್ನೋ ಭ॒ವತಿ"},"variant_kn":{"sa":"… ಭವತಿ","sh":"… ಭವತಿ"}},{"unit":"12","kind":"reading","text_reading":"ब्रह्माद्यावर॑णं","variant":"ब्रह्माद्या॒चर॑णं","witnesses_variant":"W1 W4","note":"āvaraṇa (W2, W3) versus ācaraṇa (W1, W4).","text_kn":{"sa":"ಬ್ರಹ್ಮಾದ್ಯಾವರ॑ಣಂ","sh":"ಬ್ರಹ್ಮಾದ್ಯಾವರ॑ಣಮ್"},"variant_kn":{"sa":"ಬ್ರಹ್ಮಾದ್ಯಾ॒ಚರ॑ಣಂ","sh":"ಬ್ರಹ್ಮಾದ್ಯಾ॒ಚರ॑ಣಮ್"}},{"unit":"12","kind":"reading","text_reading":"(absent)","variant":"स यशोवान् भवति","witnesses_variant":"W3 W4","note":"W3 and W4 also have this clause in §12; W1 and W2 have it only in §13.","text_kn":{"sa":"(absent)","sh":"(absent)"},"variant_kn":{"sa":"ಸ ಯಶೋವಾನ್ ಭವತಿ","sh":"ಸ ಯಶೋವಾನ್ ಭವತಿ"}},{"unit":"12","kind":"svara","text_reading":"स वा॑ग्मी भ॒वति","variant":"स वा᳚ग्मी भ॒वति","witnesses_variant":"W1","note":"Svarita (W2) or double svarita (W1).","text_kn":{"sa":"ಸ ವಾ॑ಗ್ಮೀ ಭ॒ವತಿ","sh":"ಸ ವಾ॑ಗ್ಮೀ ಭ॒ವತಿ"},"variant_kn":{"sa":"ಸ ವಾ᳚ಗ್ಮೀ ಭ॒ವತಿ","sh":"ಸ ವಾ᳚ಗ್ಮೀ ಭ॒ವತಿ"}},{"unit":"14","kind":"reading","text_reading":"महाप्रत्यवाया᳚त् प्रमु॒च्यते ।","variant":"the same, in square brackets","witnesses_variant":"W1","note":"Absent in W3 and W4.","text_kn":{"sa":"ಮಹಾಪ್ರತ್ಯವಾಯಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।","sh":"ಮಹಾಪ್ರತ್ಯವಾಯಾ᳚ತ್ ಪ್ರಮು॒ಚ್ಯತೇ ।"},"variant_kn":{"sa":"the same, in square brackets","sh":"the same, in square brackets"}},{"unit":"14","kind":"svara","text_reading":"स सर्वविद्भवति स सर्व॑विद्भ॒वति","variant":"स सर्व॑विद्भवति …","witnesses_variant":"W1","note":"W1 marks the first सर्व॑ too.","text_kn":{"sa":"ಸ ಸರ್ವವಿದ್ಭವತಿ ಸ ಸರ್ವ॑ವಿದ್ಭ॒ವತಿ","sh":"ಸ ಸರ್ವವಿದ್ಭವತಿ ಸ ಸರ್ವ॑ವಿದ್ಭ॒ವತಿ"},"variant_kn":{"sa":"ಸ ಸರ್ವ॑ವಿದ್ಭವತಿ …","sh":"ಸ ಸರ್ವ॑ವಿದ್ಭವತಿ …"}},{"unit":"close-1…close-4","kind":"structure","text_reading":"ॐ शान्तिः ×3 · सह नाववतु … · भद्रं कर्णेभिः … · ॐ शान्तिः ×3","variant":"भद्रं कर्णेभिः … · ॐ शान्तिः ×3 only","witnesses_variant":"W1","note":"W1 closes with the opening śānti only; W3 also has सह नाववतु.","text_kn":{"sa":"ಓಂ ಶಾಂತಿಃ ×3 · ಸಹ ನಾವವತು … · ಭದ್ರಂ ಕರ್ಣೇಭಿಃ … · ಓಂ ಶಾಂತಿಃ ×3","sh":"ಓಂ ಶಾನ್ತಿಃ ×3 · ಸಹ ನಾವವತು … · ಭದ್ರ-ಙ್ಕರ್ಣೇಭಿಃ … · ಓಂ ಶಾನ್ತಿಃ ×3"},"variant_kn":{"sa":"ಭದ್ರಂ ಕರ್ಣೇಭಿಃ … · ಓಂ ಶಾಂತಿಃ ×3 only","sh":"ಭದ್ರ-ಙ್ಕರ್ಣೇಭಿಃ … · ಓಂ ಶಾನ್ತಿಃ ×3 only"}}]}]};
+</script>
+<script>
+"use strict";
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const KN = "೦೧೨೩೪೫೬೭೮೯";
+  const knNum = n => String(n).replace(/\d/g, d => KN[d]);
+  const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wide = () => window.matchMedia("(min-width: 900px)").matches;
+
+  /* ---------- data ---------- */
+  const TEXTS = DATA.texts;
+  const units = [];                                    // recitation order across both texts
+  for (const t of TEXTS) for (const u of t.units) { u.text = t; u.idx = units.length; u.tIdx = t.units.indexOf(u); units.push(u); }
+  const byId = Object.fromEntries(units.map(u => [u.id, u]));
+  const TEXT = Object.fromEntries(TEXTS.map(t => [t.id, t]));
+  const ref = u => u.text.id === "ash" ? `ನಾಮ ${u.num}` : (u.num ? `ಅಥರ್ವಶೀರ್ಷ ${u.num}` : L(u.label));
+  const refRm = u => u.text.id === "ash" ? `name ${u.n}` : (u.num ? `Atharvaśīrṣa § ${u.n}` : u.label.ia.replace(/ḥ$/, ""));
+
+  /* ---------- storage (guarded) ---------- */
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+    del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+  };
+  const SIZES = [0.8, 0.9, 1, 1.1, 1.22, 1.36, 1.52];
+  const SPACING = { compact: [1.8, 1.55], normal: [2.05, 1.7], airy: [2.4, 1.95] };
+  const prefs = Object.assign({ size: 2, spacing: "normal", theme: "light", iast: true, dev: false, focus: false, mode: "read", lipi: "sa" }, store.get("sgp.prefs", {}));
+  if (!["sa", "sh"].includes(prefs.lipi)) prefs.lipi = "sa";
+  let pos = store.get("sgp.pos", null);
+  let resumeTarget = pos && pos.id;                  // captured at load (see the Vishnu lesson)
+  const savePrefs = () => store.set("sgp.prefs", prefs);
+  const L = f => f ? f[prefs.lipi] : "";              // the Kannada form in the chosen spelling
+
+  /* =================================================================
+     Rendering. Every Kannada string carries data-k so the ಸರಳ/ಶುದ್ಧ
+     switch can swap it in place without rebuilding the page.
+     ================================================================= */
+  const textRoot = $("#text");
+  const formReg = [];                                  // [node, formObject]
+  const knSpan = (f, cls = "") => `<span class="${cls}" data-k="${formReg.push(f) - 1}">${esc(f[prefs.lipi])}</span>`;
+
+  function closing(line, isRm) {
+    // Keep a closing ॥ n ॥ with its last word (WORD JOINER + nowrap), as in printed books.
+    const m = isRm ? line.match(/^(.*?)\s*(\|\|\s*\d+\s*\|\|)\s*$/) : line.match(/^(.*?)\s*(॥\s*[೦-೯]+\s*॥)\s*$/);
+    if (!m) return null;
+    return [m[1], m[2]];
+  }
+  const closingDev = line => { const m = line.match(/^(.*?)\s*(॥\s*[०-९]+\s*॥)\s*$/); return m ? [m[1], m[2]] : null; };
+  function lineHTML(f, kind) {
+    if (kind === "kn") {
+      const sa = closing(f.sa), sh = closing(f.sh);
+      if (sa && sh) {
+        const body = { sa: sa[0], sh: sh[0] };
+        return `<span class="ln">${knSpan(body)}⁠<span class="nowrap"> ${esc(sa[1])}</span></span>`;
+      }
+      return `<span class="ln">${knSpan(f)}</span>`;
+    }
+    const src = kind === "rm" ? f.ia : f.dev;
+    const c = kind === "rm" ? closing(src, true) : closingDev(src);
+    if (c) return `<span class="ln">${esc(c[0])}⁠<span class="nowrap"> ${esc(c[1])}</span></span>`;
+    return `<span class="ln">${esc(src)}</span>`;
+  }
+
+  function opener(t) {
+    const o = el("header", "opener");
+    o.id = "t-" + t.id;
+    const intro = t.intro ? `<div class="o-note"><p lang="en">${esc(t.intro.en)}</p><p class="kn-p" lang="kn">${esc(t.intro.kn)}</p>` +
+      t.intro.notes.map(n => `<p lang="en"><em>${n.kind === "traditional" ? "Tradition" : "Note"}:</em> ${esc(n.text)}</p>`).join("") + `</div>` : "";
+    o.innerHTML = `<h2 lang="sa-Knda">${t.titleParts.map(p => knSpan(p)).join("<wbr>")}</h2><p class="o-rm" lang="sa-Latn">${esc(t.en)}</p><div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>${intro}`;
+    return o;
+  }
+
+  function unitNode(u) {
+    const a = el("article", u.label ? "unit labeled" : "unit");
+    a.id = "u-" + u.id;
+    a.dataset.id = u.id;
+    a.setAttribute("aria-label", refRm(u));
+    let h = `<div class="num" aria-hidden="true">${u.num || ""}<i class="grain"></i><i class="dot"></i><svg class="durva"><use href="#i-durva"/></svg></div>`;
+    if (u.label) h += `<p class="u-label" lang="sa-Knda">${knSpan(u.label)}</p>`;
+    h += `<div class="lines"><div class="kn" lang="sa-Knda">${u.lines.map(l => lineHTML(l, "kn")).join("")}</div>` +
+         `<div class="dev" lang="sa-Deva">${u.lines.map(l => lineHTML(l, "dev")).join("")}</div>` +
+         `<div class="rm" lang="sa-Latn">${u.lines.map(l => lineHTML(l, "rm")).join("")}</div></div>`;
+    a.innerHTML = h;
+    return a;
+  }
+
+  function renderText() {
+    const frag = document.createDocumentFragment();
+    TEXTS.forEach((t, ti) => {
+      if (ti) frag.appendChild(el("div", "text-sep"));
+      const sec = el("section", t.id);
+      sec.appendChild(opener(t));
+      t.units.forEach((u, i) => {
+        if (t.id === "ash" && i && i % 10 === 0) sec.appendChild(el("div", "tick", "<i></i>"));
+        sec.appendChild(unitNode(u));
+      });
+      frag.appendChild(sec);
+    });
+    textRoot.appendChild(frag);
+  }
+
+  function applyLipi() {
+    for (const n of $$("[data-k]")) n.textContent = formReg[+n.dataset.k][prefs.lipi];
+    $$(".lipi button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lipi === prefs.lipi)));
+  }
+
+  /* =================================================================
+     Rail: contents and the progress plate
+     ================================================================= */
+  const TOC = [
+    { key: "ash", kn: () => L(TEXT.ash.short), rm: "Gaṇeśa Aṣṭottara", n: "೧೦೮", target: () => "t-ash" },
+    { key: "ath", kn: () => L(TEXT.ath.short), rm: "Gaṇapati Atharvaśīrṣa", n: "", target: () => "t-ath" },
+    { key: "ath-open", sub: true, kn: () => L(byId["aopen-1"].label), rm: "Opening peace-chant", target: () => "u-aopen-1" },
+    { key: "ath-body", sub: true, kn: () => "ಉಪನಿಷತ್ ೧–೧೪", rm: "The Upaniṣad, §1–14", target: () => "u-a1" },
+    { key: "ath-close", sub: true, kn: () => L(byId["aclose-2"].label), rm: "Closing peace-chants", target: () => "u-aclose-1" },
+  ];
+  function renderToc() {
+    const ul = $("#toc");
+    ul.innerHTML = "";
+    for (const it of TOC) {
+      const li = el("li", it.sub ? "sub" : "");
+      li.innerHTML = `<button type="button" data-target="${it.target()}" data-key="${it.key}"><span class="t-kn" lang="sa-Knda">${esc(it.kn())}</span>` +
+        `<span class="t-n">${it.n || ""}</span><span class="t-rm">${esc(it.rm)}</span></button>`;
+      ul.appendChild(li);
+    }
+  }
+  const tocKeyFor = u => u.text.id === "ash" ? "ash" : (u.key.startsWith("open") ? "ath-open" : u.key.startsWith("close") ? "ath-close" : "ath-body");
+
+  function drawPlate(t) {
+    const svg = $("#plate");
+    const NS = "http://www.w3.org/2000/svg";
+    svg.innerHTML = `<circle class="rim-a" cx="80" cy="80" r="78"/><circle class="rim-b" cx="80" cy="80" r="74"/><circle class="well" cx="80" cy="80" r="61"/>` +
+      `<circle class="dot" cx="80" cy="56" r="5"/><text id="plate-n" x="80" y="86" text-anchor="middle" font-size="23"></text><text id="plate-of" x="80" y="106" text-anchor="middle" font-size="12.5"></text>`;
+    const N = t.units.length;
+    const r = 68, w = N > 50 ? 1.45 : 2.6, hgt = N > 50 ? 3.2 : 5.2;
+    for (let i = 0; i < N; i++) {
+      const a = (i + .5) / N * 360;                    // grains laid round the rim, starting at the top
+      const g = document.createElementNS(NS, "ellipse");
+      g.setAttribute("cx", "80"); g.setAttribute("cy", String(80 - r));
+      g.setAttribute("rx", String(w)); g.setAttribute("ry", String(hgt));
+      g.setAttribute("transform", `rotate(${a.toFixed(2)} 80 80)`);
+      g.setAttribute("class", "g");
+      svg.appendChild(g);
+    }
+    svg.dataset.text = t.id;
+  }
+
+  /* =================================================================
+     Position: current unit, progress, location
+     ================================================================= */
+  let currentId = null, selectedId = null;
+
+  function setCurrent(id, { save = true } = {}) {
+    if (!id || id === currentId) return;
+    const u = byId[id];
+    const prev = currentId && byId[currentId];
+    currentId = id;
+    // marks: grains on every earlier unit of this text, the kumkuma dot here
+    $$(".unit.current").forEach(n => n.classList.remove("current"));
+    document.getElementById("u-" + id).classList.add("current");
+    if (!prev || prev.text !== u.text || Math.abs(prev.tIdx - u.tIdx) > 1) {
+      for (const x of units) document.getElementById("u-" + x.id).classList.toggle("passed", x.text === u.text && x.tIdx < u.tIdx);
+    } else {
+      const lo = Math.min(prev.tIdx, u.tIdx), hi = Math.max(prev.tIdx, u.tIdx);
+      for (let i = lo; i <= hi; i++) { const x = u.text.units[i]; document.getElementById("u-" + x.id).classList.toggle("passed", i < u.tIdx); }
+    }
+    $("#loc").innerHTML = `<b>${esc(L(u.text.short))}</b> · ${esc(ref(u))}`;
+    $$("#toc button").forEach(b => b.setAttribute("aria-current", String(b.dataset.key === tocKeyFor(u) || (b.dataset.key === "ath" && u.text.id === "ath"))));
+    updateProgress(u);
+    if (save) { pos = { id, at: Date.now() }; queueSave(); }
+    if (resumeTarget && id === resumeTarget) {         // reached the saved place by reading: nothing left to resume
+      resumeTarget = null; $("#rail-resume").hidden = true; $("#resume-bar").hidden = true;
+    }
+    if (prefs.mode === "study" && id !== selectedId) followSelection(id);
+  }
+
+  function updateProgress(u) {
+    const t = u.text;
+    if ($("#plate").dataset.text !== t.id) drawPlate(t);
+    const N = t.units.length, k = u.tIdx + 1;
+    $$("#plate .g").forEach((g, i) => { g.classList.toggle("on", i < k - 1); g.classList.toggle("now", i === k - 1); });
+    const done = k === N;
+    $("#plate").classList.toggle("done", done);
+    $("#plate-n").textContent = done ? "ಸಂಪೂರ್ಣ" : knNum(k);
+    $("#plate-n").setAttribute("font-size", done ? "17" : "23");
+    $("#plate-of").textContent = done ? "" : "/ " + knNum(N);
+    $("#progress-text").innerHTML = `<strong>${esc(L(t.short))}</strong><br>${t.id === "ash" ? `name ${k} of ${N}` : `part ${k} of ${N} · ${esc(refRm(u))}`}`;
+  }
+
+  let saveT = 0;
+  function queueSave() { clearTimeout(saveT); saveT = setTimeout(() => store.set("sgp.pos", pos), 400); }
+
+  // A monotonic lock: programmatic scrolls pause tracking; a shorter request never shortens a longer one.
+  let lockUntil = 0;
+  const locked = () => Date.now() < lockUntil;
+  const lock = ms => { lockUntil = Math.max(lockUntil, Date.now() + ms); };
+  // A long smooth jump can outlast its lock; while locked, each scroll step extends it a little,
+  // so tracking resumes only once the page has settled where it was sent.
+  window.addEventListener("scroll", () => { if (locked()) lock(180); }, { passive: true });
+  function observe() {
+    const io = new IntersectionObserver(entries => {
+      if (locked()) return;
+      for (const e of entries) if (e.isIntersecting) setCurrent(e.target.dataset.id);
+    }, { rootMargin: "-30% 0px -65% 0px", threshold: 0 });
+    $$(".unit").forEach(n => io.observe(n));
+    window.addEventListener("scroll", () => {          // the last units never reach the reading line
+      if (locked()) return;
+      if (window.innerHeight + window.scrollY < document.documentElement.scrollHeight - 4) return;
+      const vis = $$(".unit").filter(n => n.getBoundingClientRect().top < window.innerHeight * .85);
+      if (vis.length) setCurrent(vis[vis.length - 1].dataset.id);
+    }, { passive: true });
+    let rzTop = null, rzT = 0;
+    window.addEventListener("resize", () => {
+      const node = currentId && document.getElementById("u-" + currentId);
+      if (!node) return;
+      if (rzTop === null) rzTop = node.getBoundingClientRect().top;
+      lock(600); clearTimeout(rzT);
+      rzT = setTimeout(() => { window.scrollBy(0, node.getBoundingClientRect().top - rzTop); rzTop = null; lock(300); }, 150);
+    });
+  }
+
+  function goTo(id, { flash = false, smooth = true } = {}) {
+    const node = document.getElementById("u-" + id);
+    if (!node) return;
+    lock(1400);
+    if (prefs.mode === "study") select(id, { scroll: false });
+    node.scrollIntoView({ behavior: smooth && !reduceMotion() ? "smooth" : "auto", block: "start" });
+    setCurrent(id);
+    if (flash) { node.classList.add("flash"); setTimeout(() => node.classList.remove("flash"), 60); }
+  }
+
+  // Re-layouts (size, spacing, script lines, spelling) keep the current unit where it was.
+  function withAnchor(fn) {
+    lock(500);
+    const node = currentId && document.getElementById("u-" + currentId);
+    const top = node ? node.getBoundingClientRect().top : 0;
+    fn();
+    if (node) window.scrollBy(0, node.getBoundingClientRect().top - top);
+  }
+
+  /* =================================================================
+     Modes and the ಸರಳ/ಶುದ್ಧ switch
+     ================================================================= */
+  function setMode(mode) {
+    withAnchor(() => {
+      prefs.mode = mode; savePrefs();
+      document.body.dataset.mode = mode;
+      $$(".modes button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+      if (mode === "study") select(currentId || units[0].id, { scroll: false });
+      else { clearInline(); $$(".unit.selected").forEach(n => n.classList.remove("selected")); selectedId = null; }
+      prepareA11y();
+    });
+  }
+  function setLipi(lipi) {
+    if (lipi === prefs.lipi) return;
+    withAnchor(() => {
+      prefs.lipi = lipi; savePrefs();
+      applyLipi(); renderToc();
+      const u = currentId && byId[currentId];
+      if (u) { $("#loc").innerHTML = `<b>${esc(L(u.text.short))}</b> · ${esc(ref(u))}`; updateProgress(u); markToc(u); }
+      if (prefs.mode === "study" && selectedId) renderStudy(byId[selectedId]);
+    });
+  }
+  const markToc = u => $$("#toc button").forEach(b => b.setAttribute("aria-current", String(b.dataset.key === tocKeyFor(u) || (b.dataset.key === "ath" && u.text.id === "ath"))));
+
+  /* =================================================================
+     Study: selection, panel (≥900px) and inline notes (phones)
+     ================================================================= */
+  function studyHTML(u) {
+    const t = u.text, prev = units[u.idx - 1], next = units[u.idx + 1];
+    let h = `<div class="study-head"><div class="s-title"><span class="s-kn" lang="sa-Knda">${esc(ref(u))}</span><span class="s-rm">${t.id === "ash" ? "Gaṇeśa Aṣṭottara" : "Gaṇapati Atharvaśīrṣa"} · ${esc(refRm(u))}</span></div>` +
+      `<button class="icon-btn" type="button" data-act="prev" aria-label="Previous"${prev ? "" : " disabled"}><svg class="icon"><use href="#i-prev"/></svg></button>` +
+      `<button class="icon-btn" type="button" data-act="next" aria-label="Next"${next ? "" : " disabled"}><svg class="icon"><use href="#i-next"/></svg></button>` +
+      `<button class="icon-btn" type="button" data-act="close" aria-label="Close study, back to ಪಾರಾಯಣ" title="Back to ಪಾರಾಯಣ"><svg class="icon"><use href="#i-close"/></svg></button></div><div class="study-body">`;
+    if (u.same) h += `<p class="hint">The same verses as the opening peace-chant; the notes are repeated here.</p>`;
+    h += `<section class="s-sec"><h3><span class="h-kn">ಅರ್ಥ</span>Meaning</h3><p class="s-en" lang="en">${esc(u.en)}</p><p class="s-knm" lang="kn">${esc(u.kn)}</p></section>`;
+    if (u.words.length) h += `<section class="s-sec"><h3><span class="h-kn">ಪದಗಳ ಅರ್ಥ</span>Word by word</h3><dl class="words">` +
+      u.words.map(w => `<div class="word"><dt><span lang="sa-Knda">${esc(w[prefs.lipi])}</span><span class="w-rm" lang="sa-Latn">${esc(w.ia)}</span></dt><dd lang="kn">${esc(w.m)}</dd></div>`).join("") + `</dl></section>`;
+    if (u.notes.length) h += `<section class="s-sec"><h3><span class="h-kn">ಟಿಪ್ಪಣಿ</span>Notes</h3>` + u.notes.map(n =>
+      `<div class="note ${n.kind}"><span class="k">${n.kind === "traditional" ? "Traditional interpretation" : "Editorial note"}</span><p lang="en">${esc(n.text)}</p></div>`).join("") + `</section>`;
+    if (u.reading) h += `<section class="s-sec reading"><h3><span class="h-kn">ಪಾಠ</span>Reading</h3>` +
+      `<p>Vaidika Vignanam prints <span class="kn-in" lang="sa-Knda">${esc(L(u.reading.vv))}</span>; this edition reads the name as above (${u.reading.status}).</p><p>${esc(u.reading.basis)}</p></section>`;
+    const vars = t.variants ? t.variants.filter(v => v.unit === u.key) : [];
+    if (vars.length) h += `<section class="s-sec reading"><h3><span class="h-kn">ಪಾಠಭೇದ</span>Other readings</h3>` + vars.map(v =>
+      `<p><span class="kn-in" lang="sa-Knda">${esc(L(v.variant_kn))}</span> (${esc(v.witnesses_variant)}): ${esc(v.note)}</p>`).join("") + `</section>`;
+    h += `<nav class="study-nav" aria-label="Move">` +
+      (prev ? `<button class="btn-leaf nav-prev" type="button" data-act="prev"><svg class="icon"><use href="#i-prev"/></svg><span><small>Previous</small><span lang="sa-Knda">${esc(ref(prev))}</span></span></button>` : `<span></span>`) +
+      (next ? `<button class="btn-leaf nav-next" type="button" data-act="next"><span><small>Next</small><span lang="sa-Knda">${esc(ref(next))}</span></span><svg class="icon"><use href="#i-next"/></svg></button>` : `<span></span>`) +
+      `</nav></div>`;
+    return h;
+  }
+  function clearInline() { $$(".inline-study").forEach(n => n.remove()); }
+  function renderStudy(u, { notes = true } = {}) {
+    $("#study").innerHTML = studyHTML(u);
+    clearInline();
+    if (!wide() && notes) {
+      lock(400);                                       // the inserted notes push the text below down
+      const box = el("div", "inline-study", studyHTML(u));
+      document.getElementById("u-" + u.id).appendChild(box);
+    }
+  }
+  function select(id, { scroll = true, notes = true } = {}) {
+    const u = byId[id];
+    if (!u) return;
+    $$(".unit.selected").forEach(n => { n.classList.remove("selected"); n.setAttribute("aria-expanded", "false"); });
+    selectedId = id;                                   // set before setCurrent: no re-entry
+    setCurrent(id);
+    const node = document.getElementById("u-" + id);
+    node.classList.add("selected"); node.setAttribute("aria-expanded", "true");
+    renderStudy(u, { notes });
+    $("#study").scrollTop = 0;
+    if (scroll) {
+      const r = node.getBoundingClientRect();
+      const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--mast-h")) * 16 || 60;
+      if (r.top < top + 8 || r.top > window.innerHeight * .6) { lock(1400); node.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); }
+    }
+  }
+  // Scrolling in Study carries the selection: the panel follows on wide screens; on phones the
+  // open notes close without the page jumping, and reopen with a tap.
+  function followSelection(id) {
+    if (wide()) { select(id, { scroll: false }); return; }
+    const node = document.getElementById("u-" + id);
+    const before = node.getBoundingClientRect().top;
+    clearInline();
+    const shift = node.getBoundingClientRect().top - before;
+    if (shift) { lock(250); window.scrollBy(0, shift); }
+    select(id, { scroll: false, notes: false });
+  }
+  function step(dir) {
+    const base = byId[selectedId || currentId] || units[0];
+    const next = units[base.idx + dir];
+    if (!next) return;
+    lock(1400);
+    select(next.id, { scroll: false });
+    document.getElementById("u-" + next.id).scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
+  }
+  function studyAction(act) {
+    if (act === "prev") step(-1);
+    else if (act === "next") step(1);
+    else if (act === "close") { setMode("read"); $('.modes [data-mode="read"]').focus({ preventScroll: true }); }
+  }
+  function prepareA11y() {
+    const s = prefs.mode === "study";
+    $$(".unit").forEach(n => { n.tabIndex = s ? 0 : -1; if (s) n.setAttribute("role", "button"); else { n.removeAttribute("role"); n.removeAttribute("aria-expanded"); } });
+  }
+
+  /* =================================================================
+     Find: names, words and numbers; either spelling, either script
+     ================================================================= */
+  const fold = s => s.toLowerCase().normalize("NFC")
+    .replace(/ṛ|ṝ/g, "ri").replace(/ḷ/g, "li").replace(/[śṣ]/g, "s").replace(/sh/g, "s")
+    .replace(/[ṃṁṅñṇ]/g, "n").replace(/ch/g, "c").replace(/ee/g, "i").replace(/oo/g, "u").replace(/aa/g, "a")
+    .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z]/g, "");
+  // Kannada: one key for both spellings: a nasal + virama before a consonant ≡ ಂ; svaras, hyphens, ಃ ignored.
+  const foldKn = s => s.replace(/[॒॑᳚‌‍⁠\s\-।॥ಃಽ]/g, "").replace(/[ಙಞಣನಮ]್(?=[ಕ-ಹ])/g, "ಂ").replace(/ಮ್$/, "ಂ").replace(/ಗ್ಂ/g, "ಂ");
+  const index = [];
+  for (const u of units) {
+    if (u.text.id === "ash") {
+      index.push({ u, kn: foldKn(u.lines[0].sa.replace(/^ಓಂ |ನಮಃ$/g, "")), rm: fold(u.lines[0].ia.replace(/^oṃ |namaḥ$/g, "")), show: u.lines[0], name: true });
+    }
+    for (const w of u.words) index.push({ u, kn: foldKn(w.sa), rm: fold(w.ia), show: { sa: w.sa, sh: w.sh, ia: w.ia } });
+  }
+  function runSearch(q) {
+    const out = $("#search-results");
+    out.innerHTML = "";
+    q = q.trim();
+    if (!q) return;
+    const digits = q.replace(/[೦-೯]/g, d => KN.indexOf(d));
+    const num = digits.match(/^(a|ಅ)?\s*§?\s*(\d{1,3})$/i);
+    if (num) {
+      const n = +num[2], ath = !!num[1];
+      const u = ath ? units.find(x => x.text.id === "ath" && x.n === n) : units.find(x => x.text.id === "ash" && x.n === n);
+      if (u) { const li = el("li"); li.innerHTML = `<button type="button" data-id="${u.id}"><span class="r-kn" lang="sa-Knda">${esc(L(u.lines[0]).slice(0, 60))}</span><span class="r-ref">${esc(ref(u))}</span><span class="r-rm">Go to ${esc(refRm(u))}</span></button>`; out.appendChild(li); }
+      else out.appendChild(el("li", "empty", ath ? "The Atharvaśīrṣa has §1 to §14." : "Names run from 1 to 108. For the Atharvaśīrṣa type a and the section, e.g. a7."));
+      return;
+    }
+    const isKn = /[ಀ-೿]/.test(q);
+    const key = isKn ? foldKn(q) : fold(q);
+    if (!key) return;
+    const hits = [];
+    for (const it of index) {
+      const at = (isKn ? it.kn : it.rm).indexOf(key);
+      if (at < 0) continue;
+      hits.push({ it, score: (at === 0 ? 0 : 2) + (it.name ? 0 : 1) });
+    }
+    hits.sort((a, b) => a.score - b.score || a.it.u.idx - b.it.u.idx);
+    const seen = new Set(), top = [];
+    for (const h of hits) { const k = h.it.u.id + h.it.rm; if (!seen.has(k)) { seen.add(k); top.push(h); } if (top.length >= 40) break; }
+    if (!top.length) { out.appendChild(el("li", "empty", `Nothing matches “${esc(q)}”. Try fewer letters or the other script.`)); return; }
+    for (const { it } of top) {
+      const li = el("li");
+      li.innerHTML = `<button type="button" data-id="${it.u.id}"><span class="r-kn" lang="sa-Knda">${esc(it.show[prefs.lipi] || L(it.show))}</span><span class="r-ref">${esc(ref(it.u))}</span><span class="r-rm" lang="sa-Latn">${esc(it.show.ia)}</span></button>`;
+      out.appendChild(li);
+    }
+  }
+
+  /* =================================================================
+     Popovers, drawer, settings, resume
+     ================================================================= */
+  let openPop = null;
+  function togglePop(id, force) {
+    const want = force != null ? force : openPop !== id;
+    if (openPop) { $("#" + openPop).hidden = true; $(`[data-pop="${openPop}"]`).setAttribute("aria-expanded", "false"); }
+    openPop = null;
+    if (want && id) {
+      const p = $("#" + id); p.hidden = false; openPop = id;
+      $(`[data-pop="${id}"]`).setAttribute("aria-expanded", "true");
+      const f = p.querySelector("input, button"); if (f) setTimeout(() => f.focus(), 0);
+    }
+  }
+  const openRail = () => { document.body.classList.add("rail-open"); $("#scrim").hidden = false; $("#menu-btn").setAttribute("aria-expanded", "true"); };
+  const closeRail = () => { document.body.classList.remove("rail-open"); $("#scrim").hidden = true; $("#menu-btn").setAttribute("aria-expanded", "false"); };
+
+  function applyPrefs() {
+    const root = document.documentElement;
+    root.dataset.theme = prefs.theme;
+    root.style.setProperty("--kn-scale", SIZES[prefs.size]);
+    root.style.setProperty("--lh-kn", SPACING[prefs.spacing][0]);
+    root.style.setProperty("--lh-rm", SPACING[prefs.spacing][1]);
+    document.body.classList.toggle("no-iast", !prefs.iast);
+    document.body.classList.toggle("show-dev", prefs.dev);
+    document.body.classList.toggle("focus", prefs.focus);
+    $("#size-val").textContent = Math.round(SIZES[prefs.size] * 100) + "%";
+    $("#size-dn").disabled = prefs.size === 0;
+    $("#size-up").disabled = prefs.size === SIZES.length - 1;
+    $$("#seg-spacing button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === prefs.spacing)));
+    $$("#seg-theme button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === prefs.theme)));
+    $("#opt-iast").checked = prefs.iast; $("#opt-dev").checked = prefs.dev; $("#opt-focus").checked = prefs.focus;
+    document.querySelector('meta[name="theme-color"]').content = prefs.theme === "dark" ? "#2A0D09" : "#7A1A12";
+  }
+
+  const describe = id => { const u = byId[id]; return u ? `${L(u.text.short)} · ${ref(u)}` : ""; };
+  function showResume() {
+    const u = resumeTarget && byId[resumeTarget];
+    const has = u && u.idx > 0;
+    $("#rail-resume").hidden = !has;
+    if (!has) return;
+    $("#rail-resume span").textContent = "Resume · " + refRm(u);
+    $("#resume-text").innerHTML = `<span class="kn-in" lang="kn">ನೀವು ಕೊನೆಯದಾಗಿ ಓದಿದ್ದು</span> <strong class="kn-in" lang="sa-Knda">${esc(describe(resumeTarget))}</strong>`;
+    $("#resume-bar").hidden = false;
+  }
+
+  function wire() {
+    $$(".modes button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+    $$(".lipi button").forEach(b => b.addEventListener("click", () => setLipi(b.dataset.lipi)));
+
+    // Study clicks are delegated from the text root, inline notes included (the Vishnu lesson:
+    // stopping propagation in the notes swallowed their own buttons on phones).
+    textRoot.addEventListener("click", e => {
+      if (prefs.mode !== "study") return;
+      const act = e.target.closest("[data-act]");
+      if (act) return studyAction(act.dataset.act);
+      if (e.target.closest(".inline-study")) return;
+      const n = e.target.closest(".unit");
+      if (!n) return;
+      if (String(window.getSelection && window.getSelection()).length > 0) return;
+      // Opening or closing the notes moves the text below; tracking must not read that as scrolling.
+      if (n.dataset.id === selectedId && !wide() && n.querySelector(".inline-study")) { lock(400); clearInline(); return; }
+      if (n.dataset.id === selectedId && !wide()) { lock(400); renderStudy(byId[selectedId]); return; }
+      select(n.dataset.id, { scroll: !wide() });
+    });
+    textRoot.addEventListener("keydown", e => {
+      if (prefs.mode !== "study") return;
+      const n = e.target.closest(".unit");
+      if (n && e.target === n && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(n.dataset.id); }
+    });
+    $("#study").addEventListener("click", e => { const a = e.target.closest("[data-act]"); if (a) studyAction(a.dataset.act); });
+
+    $("#toc").addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      const target = document.getElementById(b.dataset.target);
+      closeRail();
+      if (!target) return;
+      lock(1400);
+      target.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
+      const first = target.classList.contains("unit") ? target : target.parentElement.querySelector(".unit");
+      if (first) { setCurrent(first.dataset.id); if (prefs.mode === "study") select(first.dataset.id, { scroll: false }); }
+    });
+    $("#menu-btn").addEventListener("click", () => document.body.classList.contains("rail-open") ? closeRail() : openRail());
+    $("#scrim").addEventListener("click", () => { closeRail(); togglePop(null, false); });
+    $$("[data-pop]").forEach(b => b.addEventListener("click", e => { e.stopPropagation(); togglePop(b.dataset.pop); }));
+    document.addEventListener("click", e => { if (openPop && !e.target.closest(".pop") && !e.target.closest("[data-pop]")) togglePop(openPop, false); });
+
+    $("#search-input").addEventListener("input", e => runSearch(e.target.value));
+    $("#search-input").addEventListener("keydown", e => { if (e.key === "Enter") { const b = $("#search-results button"); if (b) b.click(); } });
+    $("#search-results").addEventListener("click", e => {
+      const b = e.target.closest("button[data-id]"); if (!b) return;
+      togglePop(openPop, false);
+      goTo(b.dataset.id, { flash: true });
+    });
+
+    $("#size-dn").addEventListener("click", () => { if (prefs.size > 0) { withAnchor(() => { prefs.size--; applyPrefs(); }); savePrefs(); } });
+    $("#size-up").addEventListener("click", () => { if (prefs.size < SIZES.length - 1) { withAnchor(() => { prefs.size++; applyPrefs(); }); savePrefs(); } });
+    $("#seg-spacing").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { withAnchor(() => { prefs.spacing = b.dataset.v; applyPrefs(); }); savePrefs(); } });
+    $("#seg-theme").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { prefs.theme = b.dataset.v; applyPrefs(); savePrefs(); } });
+    $("#opt-iast").addEventListener("change", e => { withAnchor(() => { prefs.iast = e.target.checked; applyPrefs(); }); savePrefs(); });
+    $("#opt-dev").addEventListener("change", e => { withAnchor(() => { prefs.dev = e.target.checked; applyPrefs(); }); savePrefs(); });
+    $("#opt-focus").addEventListener("change", e => { prefs.focus = e.target.checked; applyPrefs(); savePrefs(); });
+
+    const resume = () => {
+      $("#resume-bar").hidden = true; closeRail();
+      const id = resumeTarget; resumeTarget = null; $("#rail-resume").hidden = true;
+      if (id) goTo(id, { flash: true });
+    };
+    $("#resume-go").addEventListener("click", resume);
+    $("#rail-resume").addEventListener("click", resume);
+    $("#resume-dismiss").addEventListener("click", () => { $("#resume-bar").hidden = true; });
+    $("#reset-progress").addEventListener("click", () => {
+      if (!confirm("Reset your reading progress? Your saved place is cleared; settings are kept.")) return;
+      store.del("sgp.pos"); pos = null; resumeTarget = null;
+      $("#resume-bar").hidden = true; $("#rail-resume").hidden = true;
+      closeRail(); window.scrollTo({ top: 0, behavior: "auto" });
+      currentId = null; setCurrent(units[0].id, { save: false });
+    });
+    $("#goto-notes").addEventListener("click", () => { closeRail(); const n = $("#notes"); n.open = true; lock(1200); n.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth" }); });
+
+    document.addEventListener("keydown", e => {
+      const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName);
+      if (e.key === "Escape") { if (openPop) { const b = $(`[data-pop="${openPop}"]`); togglePop(openPop, false); b.focus(); } closeRail(); return; }
+      if (typing) return;
+      if (e.key === "/") { e.preventDefault(); togglePop("pop-search", true); return; }
+      if (prefs.mode === "study" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        if (e.key === "j" || e.key === "ArrowDown") { e.preventDefault(); step(1); }
+        if (e.key === "k" || e.key === "ArrowUp") { e.preventDefault(); step(-1); }
+      }
+    });
+    window.matchMedia("(min-width: 900px)").addEventListener("change", () => { if (prefs.mode === "study" && selectedId) renderStudy(byId[selectedId]); });
+    window.addEventListener("pagehide", () => { if (pos) store.set("sgp.pos", pos); });
+  }
+
+  /* =================================================================
+     Boot
+     ================================================================= */
+  applyPrefs();
+  renderText();
+  renderToc();
+  applyLipi();
+  document.body.dataset.mode = prefs.mode;
+  $$(".modes button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === prefs.mode)));
+  prepareA11y();
+  wire();
+  observe();
+  setCurrent(units[0].id, { save: false });            // the saved place is offered via Resume, not jumped to
+  if (prefs.mode === "study") select(currentId, { scroll: false });
+  showResume();
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if (location.hash.startsWith("#u-") && byId[location.hash.slice(3)]) { $("#resume-bar").hidden = true; goTo(location.hash.slice(3), { flash: true, smooth: false }); }
+})();
+</script>
+</body>
+</html>
